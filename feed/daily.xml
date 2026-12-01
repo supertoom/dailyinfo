@@ -9,6 +9,21 @@
     <ttl>30</ttl>
     <generator>DailyInfo (https://supertoom.github.io/dailyinfo/agent)</generator>
     <item>
+      <title><![CDATA[DailyInfo 日报 · 2026-12-01 — 银狐类活动滥用 RdViewer 与 ScreenConnect 实现合法签名远控与深层驻留]]></title>
+      <link>https://supertoom.github.io/dailyinfo/daily/2026-12-01</link>
+      <description><![CDATA[<p>腾讯安全威胁情报中心分析 2026 年 10 月到 11 月捕获的两批银狐类样本，发现攻击者利用正版 RdViewer V6.8.8、V6.6.8.0 与 ScreenConnect 24.1.6，通过加密配置改写回连地址，并借 Microsoft 真签名宿主侧加载无签名的 SqlSetupBootstrapper.dll 静默安装远控。</p>
+<p><strong>漏洞与在野利用</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/btzyqlmvbxdqljqmgui1tgsrp">Ubuntu 修复 rsync 多项漏洞，涉及 CVE-2026-53783 至 CVE-2026-70464 及 CVE-2026-119741</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/gusxjv17xmlb0f7zktqmsgb70">Node2Shell 漏洞 CVE-2026-111497 分析：Brotli 解码错误可导致 Node.js 内存破坏</a></li></ul>
+<p><strong>攻击与威胁</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/pgvtdqeheoi1uypo3mqg3ax61">银狐类活动滥用 RdViewer 与 ScreenConnect 实现合法签名远控与深层驻留</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/lxx9ljyn2y5o2kq7ih719rh50">CloudSEK 发现 React2Keys 攻击活动，利用 React2Shell 窃取 400 家组织 5 万余条凭据</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/ij5nol9bhkpx8pyhprc1vdcv8">CloudSEK 披露 Godfather Tech Android 欺诈工具链，含 182 家银行假页面与 38 个加密平台</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/mu48a2xq5f51p0cxcwt10abat">TrojanPony 利用伪造 AI 技能和 Notepad++ 更新器投放 MopsStealer</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/yhcw6cbecb2pszvgxrhzy6uhp">奇安信XLab披露GreedyRat僵尸网络，利用Android电视盒子月入约50万元</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/dpdj715w604m63xxu40c2wczo">easyDNS 遭入侵，约 100,000 名用户个人信息和 AWS 密钥外泄</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/b2o2rj3ux958mu4y9acu2uss9">New Balance Japan 披露网络事件，374 万条客户记录遭窃取</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/kbhhvwrtkc6iig0ivs8k5udt4">瑞士与意大利通报 AI 智能体攻陷关键基础设施，点名 ARTEX AI 等四套红队框架</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/qyroalin3kyvtubh1n8yezeqh">MadApe 钓鱼工具利用 Microsoft 365 Device Code 窃取账户访问权</a></li></ul>
+<p><strong>AI 安全</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/d6ctp61fe1a6hpuqpxooc9wsp">Cairn 智能体利用 MONAI Label CVE-2026-133968 入侵高校服务器并取得 root</a></li></ul>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/daily/2026-12-01">https://supertoom.github.io/dailyinfo/daily/2026-12-01</a></p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:19 GMT</pubDate>
+      <guid isPermaLink="false">daily-2026-12-01</guid>
+      <author>noreply@192.168.2.208 (DailyInfo)</author>
+    </item>
+    <item>
       <title><![CDATA[DailyInfo 日报 · 2026-11-30 — CISA将Drupal Core和GeoServer三项漏洞加入KEV目录]]></title>
       <link>https://supertoom.github.io/dailyinfo/daily/2026-11-30</link>
       <description><![CDATA[<p>CISA将OSGeo GeoServer的CVE-2026-120705、CVE-2026-129243和Drupal Core的CVE-2026-136716加入KEV目录，确认这些漏洞正被利用。</p>
@@ -445,21 +460,6 @@
 <p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/daily/2026-11-02">https://supertoom.github.io/dailyinfo/daily/2026-11-02</a></p>]]></description>
       <pubDate>Mon, 02 Nov 2026 00:00:29 GMT</pubDate>
       <guid isPermaLink="false">daily-2026-11-02</guid>
-      <author>noreply@192.168.2.208 (DailyInfo)</author>
-    </item>
-    <item>
-      <title><![CDATA[DailyInfo 日报 · 2026-11-01 — CNCERT 监测发现 VeilDHT 僵尸网络大范围感染 Linux 服务器与 IoT 设备]]></title>
-      <link>https://supertoom.github.io/dailyinfo/daily/2026-11-01</link>
-      <description><![CDATA[<p>CNCERT 监测发现新型僵尸网络 VeilDHT 正通过漏洞利用大范围传播，主要感染 Linux 服务器与 IoT 设备，2026年10月16日至26日境内累计感染40467台，日上线肉鸡最高15805台。</p>
-<p><strong>漏洞与在野利用</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/midioamfhtgq777zsyrovhu36">Android CVE-2026-58882“短信死亡”漏洞分析与 PoC 复现</a></li></ul>
-<p><strong>攻击与威胁</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/g1yjx90drqjyvf0az6cq04rgs">CNCERT 监测发现 VeilDHT 僵尸网络大范围感染 Linux 服务器与 IoT 设备</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/l8c38b2h5meavjepjvszce1ro">VOLTA-AUTODOXER 利用 LLM 对窃取数据进行受害者价值评估</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/cyr7bz2bmyz5ecu55k6xo4e2y">Northflank 安全 breach 导致客户 AI API 密钥被滥用</a></li></ul>
-<p><strong>研究与披露</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/dovg5xscowbmox2u6l6m2s1lp">Parameter 揭示恶意 ChatGPT 分享链接代码执行漏洞利用链</a></li></ul>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/daily/2026-11-01">https://supertoom.github.io/dailyinfo/daily/2026-11-01</a></p>]]></description>
-      <pubDate>Sun, 01 Nov 2026 00:00:13 GMT</pubDate>
-      <guid isPermaLink="false">daily-2026-11-01</guid>
       <author>noreply@192.168.2.208 (DailyInfo)</author>
     </item>
   </channel>

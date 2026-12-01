@@ -9,6 +9,23 @@
     <ttl>180</ttl>
     <generator>DailyInfo (https://supertoom.github.io/dailyinfo/agent)</generator>
     <item>
+      <title><![CDATA[DailyInfo 周报 · 2026-W48 — Drupal 安装程序远程代码执行漏洞 CVE-2026-132165 已被在野利用]]></title>
+      <link>https://supertoom.github.io/dailyinfo/weekly/2026-W48</link>
+      <description><![CDATA[<p>本周漏洞利用主线集中在 Drupal 安装程序、Cacti 和 Hex.pm 等系统，厂商同步修复 PAN-OS 与 Mitel MiCollab 已被利用的漏洞。攻击方面，GT13 入侵 Check Point，Cling 僵尸网络扩散，Azure API Management Classic 被用于窃取密钥，多起事件影响关键机构。</p>
+<p><strong>漏洞与在野利用</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/zptj6mohcgm2b6eayxup65amy">Drupal 安装程序远程代码执行漏洞 CVE-2026-132165 已被在野利用</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/nhx83jvk238i041bf7tt09eqs">GeoServer 未认证远程代码执行漏洞链 CVE-2026-129242 等已复现</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/edycapt0khpdxw9pdgw91bldq">Drupal 安装器补丁遗漏导致 CVE-2026-136716 已被在野利用</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/avypzdbdq1qojwu816bm9mjpx">Palo Alto Networks 修复已被利用的 PAN-OS Fragnesia 提权漏洞 CVE-2026-46300</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/rfirwc4gz7xd4ktjxcnwoqtre">Cacti Core 1.2.31 未授权远程代码执行漏洞 QVD-2026-117631 已公开 PoC</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/ahf6lsd45crjs7phxjmn4d0q3">CISA 警告 Danfoss AK-SM 8xxA 控制器未修复的 RCE 漏洞 CVE-2026-129713</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/xq8xakipwwrrbp544jsizje8i">Azure API Management Classic 漏洞被用于窃取挪威能源公司密钥</a></li></ul>
+<p><strong>攻击与威胁</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/er8w3435c0kdmbhxj3lap31mw">BabidiGhost 借助越狱 AI 代理攻击欧洲多行业机构并窃取 8.6 GB 档案</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/iem1v1rdf735rh87a15ydka7e">GT13 攻击活动入侵 Check Point Security Management Servers，至少影响 22 家组织</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/c9hgkghkzefw33iy1l42j3rr8">Hex.pm 遭 CVSS 10.0 漏洞 CVE-2026-129514 在野利用，6 台注册服务器被攻陷</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/jws669bernblo6zw64kxoajjw">DIVD 内网入侵复盘：Zammad 漏洞与 ARP 欺骗注入 PostgreSQL 数据包</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/kcwxcgi3mbarz9m115ch1kn3v">Mitel MiCollab 5 个零日漏洞遭在野利用，CISA 已将其纳入 KEV</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/td4h5lehjtbgithowe0l16qft">CNCERT提示Cling僵尸网络新变种大范围传播，感染设备累计5600台</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/hula7qv4z43seiug59c3dry5x">SAP 确认遭遇网络攻击，GitHub 上的源代码据称被窃取</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/wuwxqwmjofamcgppwkw7wuf5s">美国空军 Cloud One 云平台遭入侵，攻击范围与数据失窃情况不明</a></li></ul>
+<p><strong>研究与披露</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/o11ps1is398sexfm70ldsck07">Rapid7 复现 VMware vCenter SRP 认证绕过至 root 漏洞 CVE-2026-123890</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/s68hl88mb77wpvsqsv9cuf6as">Artifex Ghostscript -dSAFER 沙箱绕过漏洞 CVE-2026-125396 已复现</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/dxxqjaqglxg4apdale1xcta81">PHP-FPM FastCGI 连接复用请求走私漏洞 CVE-2026-129289 分析与复现</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/v22kkapa6wiug2zqwrfadsbo1">NGINX HTTP/2 释放后重用漏洞 CVE-2026-123633 分析与复现</a></li></ul>
+<p><strong>AI 安全</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/m2rhspo6lynif9g168qaa6ue2">Researchers uncover months of prompt theft across three AI inference providers</a></li></ul>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/weekly/2026-W48">https://supertoom.github.io/dailyinfo/weekly/2026-W48</a></p>]]></description>
+      <pubDate>Mon, 30 Nov 2026 02:00:35 GMT</pubDate>
+      <guid isPermaLink="false">weekly-2026-W48</guid>
+      <author>noreply@192.168.2.208 (DailyInfo)</author>
+    </item>
+    <item>
       <title><![CDATA[DailyInfo 周报 · 2026-W47 — NGINX HTTP/2 远程代码执行漏洞 CVE-2026-123007 已复现]]></title>
       <link>https://supertoom.github.io/dailyinfo/weekly/2026-W47</link>
       <description><![CDATA[<p>漏洞层面，已有多项漏洞遭在野利用，VMware vCenter 认证绕过、Microsoft Outlook 欺骗和 Rapid7 发现的利用最突出，CISA 同步将四项漏洞列入 KEV。攻击层面，供应链脚本与软件包、云环境及合法管理接口成为主要入侵路径，人工智能工具也被用于渗透。防御方通过发布 PHP 安全更新、列入 KEV 及复现分析漏洞，推动修复与风险处置。</p>
