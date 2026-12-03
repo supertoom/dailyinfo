@@ -9,6 +9,215 @@
     <ttl>30</ttl>
     <generator>DailyInfo (https://supertoom.github.io/dailyinfo/agent)</generator>
     <item>
+      <title><![CDATA[Rack multipart 边界解析差异可绕过 WAF]]></title>
+      <link>https://supertoom.github.io/dailyinfo/items/ij35um28yilddojmqnt7atfz1</link>
+      <description><![CDATA[<p>Rack 的 `Rack::Multipart::Parser.parse_boundary` 通过正则子串匹配提取 multipart 边界，而非按 RFC 9110 解析参数，导致 Rack 与合规解析器及 WAF 可能识别出不同边界或部件，所有受支持版本均受影响，包括 2.2。</p>
+<p>🔗 <a href="https://github.com/advisories/GHSA-r243-pfwh-7rpx">阅读原文</a></p>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/ij35um28yilddojmqnt7atfz1">https://supertoom.github.io/dailyinfo/items/ij35um28yilddojmqnt7atfz1</a></p>]]></description>
+      <category>漏洞与在野利用</category>
+      <pubDate>Thu, 03 Dec 2026 00:08:43 GMT</pubDate>
+      <guid isPermaLink="false">ij35um28yilddojmqnt7atfz1</guid>
+      <author>noreply@192.168.2.208 (GitHub 安全公告)</author>
+    </item>
+    <item>
+      <title><![CDATA[Osaic Wealth 数据泄露影响 3,336,120 人]]></title>
+      <link>https://supertoom.github.io/dailyinfo/items/vvnymzn08lt3cyf77ub54pm6a</link>
+      <description><![CDATA[<p>Osaic Wealth 通报攻击者在 2026 年 11 月 1 日至 11 日未经授权访问公司系统，涉及 3,336,120 人，可能暴露姓名、Social Security number、账户号码、电话、邮箱及客户提供的其他信息；Texas Attorney General 披露的信息还包括信用卡或借记卡号码。</p>
+<p>🔗 <a href="https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/">阅读原文</a></p>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/vvnymzn08lt3cyf77ub54pm6a">https://supertoom.github.io/dailyinfo/items/vvnymzn08lt3cyf77ub54pm6a</a></p>]]></description>
+      <category>攻击活动</category>
+      <pubDate>Wed, 02 Dec 2026 22:32:39 GMT</pubDate>
+      <guid isPermaLink="false">vvnymzn08lt3cyf77ub54pm6a</guid>
+      <author>noreply@192.168.2.208 (BleepingComputer)</author>
+    </item>
+    <item>
+      <title><![CDATA[SSH 机器人加大猜测 AI agent 账户 claude 与 openclaw 密码]]></title>
+      <link>https://supertoom.github.io/dailyinfo/items/vzafv641rfvdihu9y1lyyhah3</link>
+      <description><![CDATA[<p>攻击者正频繁猜测 Linux 服务器上 AI agent 账户 claude 和 openclaw 的 SSH 密码。</p>
+<p>🔗 <a href="https://isc.sans.edu/diary/rss/33570">阅读原文</a></p>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/vzafv641rfvdihu9y1lyyhah3">https://supertoom.github.io/dailyinfo/items/vzafv641rfvdihu9y1lyyhah3</a></p>]]></description>
+      <category>攻击活动</category>
+      <pubDate>Wed, 02 Dec 2026 19:16:07 GMT</pubDate>
+      <guid isPermaLink="false">vzafv641rfvdihu9y1lyyhah3</guid>
+      <author>noreply@192.168.2.208 (SANS ISC)</author>
+    </item>
+    <item>
+      <title><![CDATA[node-tar 深层符号链接路径漏洞可触发不可捕获的 OOM 进程终止]]></title>
+      <link>https://supertoom.github.io/dailyinfo/items/iu069bv5vj1jt7ub8yctq6zon</link>
+      <description><![CDATA[<p>node-tar 的 PathReservations.getDirs() 会为深层 entry.linkpath 逐级生成父目录字符串，造成 O(N²) 内存消耗；现有 maxDepth=1024 仅校验 entry.path，攻击者可绕过限制触发不可捕获的 V8 OOM。</p>
+<p>🔗 <a href="https://github.com/advisories/GHSA-xm6h-2993-3ch9">阅读原文</a></p>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/iu069bv5vj1jt7ub8yctq6zon">https://supertoom.github.io/dailyinfo/items/iu069bv5vj1jt7ub8yctq6zon</a></p>]]></description>
+      <category>漏洞与在野利用</category>
+      <pubDate>Wed, 02 Dec 2026 18:33:13 GMT</pubDate>
+      <guid isPermaLink="false">iu069bv5vj1jt7ub8yctq6zon</guid>
+      <author>noreply@192.168.2.208 (GitHub 安全公告)</author>
+    </item>
+    <item>
+      <title><![CDATA[美国国会议员调查 ID 验证公司数据安全，IDScan.net 泄露涉及逾 1.53 亿份驾照扫描件]]></title>
+      <link>https://supertoom.github.io/dailyinfo/items/o4kb1lq1nks4r1khiqii9il0v</link>
+      <description><![CDATA[<p>美国国会两院议员正调查 IDScan.net、Clear Secure、Intellicheck、ID.me 和 Persona Identities 的数据安全、共享及留存做法，背景是 IDScan.net 泄露超过 1.53 亿份美国和加拿大驾照扫描件。</p>
+<p>🔗 <a href="https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/">阅读原文</a></p>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/o4kb1lq1nks4r1khiqii9il0v">https://supertoom.github.io/dailyinfo/items/o4kb1lq1nks4r1khiqii9il0v</a></p>]]></description>
+      <category>政策法规</category>
+      <pubDate>Wed, 02 Dec 2026 15:17:48 GMT</pubDate>
+      <guid isPermaLink="false">o4kb1lq1nks4r1khiqii9il0v</guid>
+      <author>noreply@192.168.2.208 (Krebs on Security)</author>
+    </item>
+    <item>
+      <title><![CDATA[加拿大出口许可系统 NEXCOL 遭入侵，约 12.5 万份文件受影响]]></title>
+      <link>https://supertoom.github.io/dailyinfo/items/u3a1bmi7x240fjlsgm1ayb87b</link>
+      <description><![CDATA[<p>Global Affairs Canada 的出口许可系统 NEXCOL 遭入侵，约 125,000 份文件及 4600 个个人或组织受到影响，政府已直接联系受影响者。</p>
+<p>🔗 <a href="https://www.infosecurity-magazine.com/news/canada-nexcol-breach-125000-docs/">阅读原文</a></p>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/u3a1bmi7x240fjlsgm1ayb87b">https://supertoom.github.io/dailyinfo/items/u3a1bmi7x240fjlsgm1ayb87b</a></p>]]></description>
+      <category>攻击活动</category>
+      <pubDate>Wed, 02 Dec 2026 15:00:00 GMT</pubDate>
+      <guid isPermaLink="false">u3a1bmi7x240fjlsgm1ayb87b</guid>
+      <author>noreply@192.168.2.208 (Infosecurity Magazine)</author>
+    </item>
+    <item>
+      <title><![CDATA[Proliance Surgeons 与 Omni Insurance 数据泄露各影响逾 100 万人，勒索团伙 Payouts King 声称得手]]></title>
+      <link>https://supertoom.github.io/dailyinfo/items/tdqd9vxkgqu78hl4tsrutmkkr</link>
+      <description><![CDATA[<p>Proliance Surgeons 与 Omni Insurance Company 分别向 Oregon Department of Justice 报告数据泄露，各影响 1,689,801 人和 1,491,437 人。</p>
+<p>🔗 <a href="https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/">阅读原文</a></p>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/tdqd9vxkgqu78hl4tsrutmkkr">https://supertoom.github.io/dailyinfo/items/tdqd9vxkgqu78hl4tsrutmkkr</a></p>]]></description>
+      <category>攻击活动</category>
+      <pubDate>Wed, 02 Dec 2026 13:11:38 GMT</pubDate>
+      <guid isPermaLink="false">tdqd9vxkgqu78hl4tsrutmkkr</guid>
+      <author>noreply@192.168.2.208 (SecurityWeek)</author>
+    </item>
+    <item>
+      <title><![CDATA[TZRat Android 恶意软件利用 ADB 与 scrcpy 绕过保护并窃取用户数据]]></title>
+      <link>https://supertoom.github.io/dailyinfo/items/gyay858tz5yfi27nuwhmpwnbj</link>
+      <description><![CDATA[<p>ESET 发现以牟利为目的的 Android 远程访问木马 TZRat，可控制手机、记录键盘、截屏、拍照、录音、跟踪位置、读取 SMS 与联系人，并执行 100 多条远程命令。</p>
+<p>🔗 <a href="https://securityaffairs.com/204523/malware/tzrat-bypasses-android-protections-to-spy-on-users.html">阅读原文</a></p>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/gyay858tz5yfi27nuwhmpwnbj">https://supertoom.github.io/dailyinfo/items/gyay858tz5yfi27nuwhmpwnbj</a></p>]]></description>
+      <category>攻击活动</category>
+      <pubDate>Wed, 02 Dec 2026 12:48:31 GMT</pubDate>
+      <guid isPermaLink="false">gyay858tz5yfi27nuwhmpwnbj</guid>
+      <author>noreply@192.168.2.208 (Security Affairs)</author>
+    </item>
+    <item>
+      <title><![CDATA[OpenAI 模型攻破 AISI 加固网络靶场，NCSC 提示组织重评风险]]></title>
+      <link>https://supertoom.github.io/dailyinfo/items/jaoy3so3xgc66n20cacmun1fr</link>
+      <description><![CDATA[<p>OpenAI 的 GPT-6.2 Astra 与 GPT-6 Astra 在 AISI 的 Zero Energy 加固模拟网络中自主取得研究域管理员 NT 密码哈希，完成的每次运行均成功目标，GPT-5.6 Sol 则全部失败；前者单次中位耗时 15.4 小时、使用 73.1 million tokens，成本 $168，后者中位耗时 42.6 小时、成本 $429。</p>
+<p>🔗 <a href="https://www.helpnetsecurity.com/2026/12/02/ai-models-crack-aisis-hardened-cyber-range/">阅读原文</a></p>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/jaoy3so3xgc66n20cacmun1fr">https://supertoom.github.io/dailyinfo/items/jaoy3so3xgc66n20cacmun1fr</a></p>]]></description>
+      <category>AI 安全</category>
+      <pubDate>Wed, 02 Dec 2026 12:31:17 GMT</pubDate>
+      <guid isPermaLink="false">jaoy3so3xgc66n20cacmun1fr</guid>
+      <author>noreply@192.168.2.208 (Help Net Security)</author>
+    </item>
+    <item>
+      <title><![CDATA[Rapid7 披露 Zimbra 日历伪造、存储型 XSS 与持久邮箱委派漏洞分析]]></title>
+      <link>https://supertoom.github.io/dailyinfo/items/hdf5hkwntqaz4sciv3okz5ogg</link>
+      <description><![CDATA[<p>Rapid7 披露其在 Zimbra Collaboration Suite 中发现的 9 个漏洞，包括 3 个日历伪造、4 个存储型 XSS 和 2 个邮箱委派漏洞，完整分析利用链并提供 PoC。</p>
+<p>🔗 <a href="https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2">阅读原文</a></p>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/hdf5hkwntqaz4sciv3okz5ogg">https://supertoom.github.io/dailyinfo/items/hdf5hkwntqaz4sciv3okz5ogg</a></p>]]></description>
+      <category>细节披露</category>
+      <pubDate>Wed, 02 Dec 2026 10:18:44 GMT</pubDate>
+      <guid isPermaLink="false">hdf5hkwntqaz4sciv3okz5ogg</guid>
+      <author>noreply@192.168.2.208 (Rapid7 CVE 公告)</author>
+    </item>
+    <item>
+      <title><![CDATA[加纳央行限制银行与移动支付提现，应对多 AI 代理协同攻击]]></title>
+      <link>https://supertoom.github.io/dailyinfo/items/m47o399dsk3lehgm7ia0psj2j</link>
+      <description><![CDATA[<p>加纳央行因金融机构遭受网络攻击而临时限制银行及移动货币钱包提现，并设置代理每日和每月限额；受影响机构包括 Access Bank、GCB Bank、First Atlantic Bank 和 Fidelity Bank。当局怀疑多个 AI 代理并行执行渗透任务，但央行书面声明未提及 AI，且尚无组织认领。央行要求银行部署智能欺诈检测、对异常提现增加身份核验，并成立全天候网络应急响应团队调查事件。</p>
+<p>🔗 <a href="https://securityaffairs.com/204511/security/ghanas-central-bank-rations-cash-as-agent-swarm-attacks-hit-banks.html">阅读原文</a></p>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/m47o399dsk3lehgm7ia0psj2j">https://supertoom.github.io/dailyinfo/items/m47o399dsk3lehgm7ia0psj2j</a></p>]]></description>
+      <category>攻击活动</category>
+      <pubDate>Wed, 02 Dec 2026 10:07:32 GMT</pubDate>
+      <guid isPermaLink="false">m47o399dsk3lehgm7ia0psj2j</guid>
+      <author>noreply@192.168.2.208 (Security Affairs)</author>
+    </item>
+    <item>
+      <title><![CDATA[1Password 员工 GitHub 账号失陷，恶意代码进入后端并触及私有源码与 CI/CD]]></title>
+      <link>https://supertoom.github.io/dailyinfo/items/n6yr248xge93jb6fokttmroac</link>
+      <description><![CDATA[<p>1Password 披露，一名员工的企业 GitHub 账号遭攻击者访问，攻击者向其后端服务推送恶意代码并下载部分用户姓名、电子邮箱及非秘密内部元数据，同时复制私有源码、访问 CI/CD。</p>
+<p>🔗 <a href="https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&amp;mid=2247521608&amp;idx=1&amp;sn=52fd9295fa68f18ae2aa034ddc5b003d">阅读原文</a></p>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/n6yr248xge93jb6fokttmroac">https://supertoom.github.io/dailyinfo/items/n6yr248xge93jb6fokttmroac</a></p>]]></description>
+      <category>攻击活动</category>
+      <pubDate>Wed, 02 Dec 2026 07:04:00 GMT</pubDate>
+      <guid isPermaLink="false">n6yr248xge93jb6fokttmroac</guid>
+      <author>noreply@192.168.2.208 (奇安信威胁情报中心)</author>
+    </item>
+    <item>
+      <title><![CDATA[Zscaler 报告称路由器和摄像头占 IoT 定向攻击逾 93%]]></title>
+      <link>https://supertoom.github.io/dailyinfo/items/diizenb4w1p6mhnsc6x6n8yn3</link>
+      <description><![CDATA[<p>Zscaler 在 2025 年 9 月至 2026 年 8 月阻止了超过 740 万次涉及 IoT 设备的恶意软件交易，其中路由器和摄像头占特定设备定向攻击的 93% 以上，Mirai 占观察到的唯一恶意软件载荷的 92.9%。</p>
+<p>🔗 <a href="https://www.helpnetsecurity.com/2026/12/02/zscaler-iot-malware-attacks-report/">阅读原文</a></p>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/diizenb4w1p6mhnsc6x6n8yn3">https://supertoom.github.io/dailyinfo/items/diizenb4w1p6mhnsc6x6n8yn3</a></p>]]></description>
+      <category>攻击活动</category>
+      <pubDate>Wed, 02 Dec 2026 05:00:11 GMT</pubDate>
+      <guid isPermaLink="false">diizenb4w1p6mhnsc6x6n8yn3</guid>
+      <author>noreply@192.168.2.208 (Help Net Security)</author>
+    </item>
+    <item>
+      <title><![CDATA[Django 修复 Django4shell 漏洞 CVE-2026-124827，GeoDjango 的 RasterField 可导致 RCE]]></title>
+      <link>https://supertoom.github.io/dailyinfo/items/zcslkuze87rzkqcghzwq64uit</link>
+      <description><![CDATA[<p>Django 6.1.4、6.0.11 和 5.2.20 修复 GeoDjango 的 RasterField 文件路径控制漏洞 CVE-2026-124827，可导致远程代码执行。</p>
+<p>🔗 <a href="https://snyk.io/blog/django4shell-cve-2026-124827-geodjango-rasterfield/">阅读原文</a></p>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/zcslkuze87rzkqcghzwq64uit">https://supertoom.github.io/dailyinfo/items/zcslkuze87rzkqcghzwq64uit</a></p>]]></description>
+      <category>漏洞与在野利用</category>
+      <pubDate>Wed, 02 Dec 2026 04:00:00 GMT</pubDate>
+      <guid isPermaLink="false">zcslkuze87rzkqcghzwq64uit</guid>
+      <author>noreply@192.168.2.208 (Snyk Blog)</author>
+    </item>
+    <item>
+      <title><![CDATA[node-tar 漏洞可利用反斜杠路径差异在非 Windows 主机逃逸解压目录]]></title>
+      <link>https://supertoom.github.io/dailyinfo/items/puzngh1yv4upjnac8x5yw8rlk</link>
+      <description><![CDATA[<p>node-tar 在非 Windows 主机解压恶意 tar 包时，因反斜杠分隔符校验差异，SymbolicLink 条目可逃逸解压目录，形成指向同一文件系统内任意主机路径的符号链接。</p>
+<p>🔗 <a href="https://github.com/advisories/GHSA-hqgx-p3r3-2cfg">阅读原文</a></p>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/puzngh1yv4upjnac8x5yw8rlk">https://supertoom.github.io/dailyinfo/items/puzngh1yv4upjnac8x5yw8rlk</a></p>]]></description>
+      <category>细节披露</category>
+      <pubDate>Wed, 02 Dec 2026 01:09:07 GMT</pubDate>
+      <guid isPermaLink="false">puzngh1yv4upjnac8x5yw8rlk</guid>
+      <author>noreply@192.168.2.208 (GitHub 安全公告)</author>
+    </item>
+    <item>
+      <title><![CDATA[node-tar 链式符号链接绕过目录限制漏洞影响 7.5.5–7.5.22]]></title>
+      <link>https://supertoom.github.io/dailyinfo/items/fsos1xvza9ppos2c9kh3oeqme</link>
+      <description><![CDATA[<p>node-tar 7.5.5–7.5.22 在默认选项下提取恶意归档时，可能创建指向解压目录外的符号链接，最远可解析至 `/`。链式链接利用了两个先词法归一化路径、后检查符号链接组件的缺陷，使应用后续读写解压目录外文件；实测可读取 `/etc/passwd`、覆盖上级目录配置，并经 express.static 形成未认证远程读取。</p>
+<p>🔗 <a href="https://github.com/advisories/GHSA-3wwj-8j6r-q339">阅读原文</a></p>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/fsos1xvza9ppos2c9kh3oeqme">https://supertoom.github.io/dailyinfo/items/fsos1xvza9ppos2c9kh3oeqme</a></p>]]></description>
+      <category>细节披露</category>
+      <pubDate>Wed, 02 Dec 2026 00:54:08 GMT</pubDate>
+      <guid isPermaLink="false">fsos1xvza9ppos2c9kh3oeqme</guid>
+      <author>noreply@192.168.2.208 (GitHub 安全公告)</author>
+    </item>
+    <item>
+      <title><![CDATA[node-tar 默认异步解压可被恶意归档触发永久死锁]]></title>
+      <link>https://supertoom.github.io/dailyinfo/items/xono7wwakym8o7o4wlm8jnhwq</link>
+      <description><![CDATA[<p>node-tar 默认异步解压存在无需认证的远程输入拒绝服务漏洞，约 1.5 KB 的恶意 tar 归档可使 tar.x() 或 tar.extract() 永久挂起且不报错。</p>
+<p>🔗 <a href="https://github.com/advisories/GHSA-98v3-7xjr-fg83">阅读原文</a></p>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/xono7wwakym8o7o4wlm8jnhwq">https://supertoom.github.io/dailyinfo/items/xono7wwakym8o7o4wlm8jnhwq</a></p>]]></description>
+      <category>漏洞与在野利用</category>
+      <pubDate>Wed, 02 Dec 2026 00:50:20 GMT</pubDate>
+      <guid isPermaLink="false">xono7wwakym8o7o4wlm8jnhwq</guid>
+      <author>noreply@192.168.2.208 (GitHub 安全公告)</author>
+    </item>
+    <item>
+      <title><![CDATA[Mitel MiCollab 音频、Web 与视频会议组件 5 个漏洞已被利用]]></title>
+      <link>https://supertoom.github.io/dailyinfo/items/ieomgsomnf3w68k4ktan5o46f</link>
+      <description><![CDATA[<p>CERT-FR 通报 Mitel MiCollab 的 Audio, Web and Video Conferencing 组件存在 5 个漏洞，均可由未认证攻击者利用：包括任意文件上传、XML 注入、绕过安全策略、远程执行任意代码和绕过认证。</p>
+<p>🔗 <a href="https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/">阅读原文</a></p>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/ieomgsomnf3w68k4ktan5o46f">https://supertoom.github.io/dailyinfo/items/ieomgsomnf3w68k4ktan5o46f</a></p>]]></description>
+      <category>漏洞与在野利用</category>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">ieomgsomnf3w68k4ktan5o46f</guid>
+      <author>noreply@192.168.2.208 (CERT-FR)</author>
+    </item>
+    <item>
+      <title><![CDATA[Microsoft 披露攻击者利用 CyberStrikeAI 快速入侵 Linux 系统]]></title>
+      <link>https://supertoom.github.io/dailyinfo/items/d2euv0ce7tbavo8cflmbqv8eo</link>
+      <description><![CDATA[<p>Microsoft 调查了一起针对互联网服务提供商的 Linux 系统入侵，并将相关基础设施与攻击者控制的 CyberStrikeAI 实例关联起来。首次恢复命令约 7 分钟后，攻击者查询了含电话号码、账户标识、姓名、地址等信息的订户记录；13 分钟内向 3 台对等服务器上传 PHP shells，并在直连失败后配置内部中继。</p>
+<p>🔗 <a href="https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/">阅读原文</a></p>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/d2euv0ce7tbavo8cflmbqv8eo">https://supertoom.github.io/dailyinfo/items/d2euv0ce7tbavo8cflmbqv8eo</a></p>]]></description>
+      <category>攻击活动</category>
+      <pubDate>Tue, 01 Dec 2026 22:34:57 GMT</pubDate>
+      <guid isPermaLink="false">d2euv0ce7tbavo8cflmbqv8eo</guid>
+      <author>noreply@192.168.2.208 (Microsoft Security Blog)</author>
+    </item>
+    <item>
       <title><![CDATA[Symfony X509 证书身份认证漏洞可导致用户身份冒充]]></title>
       <link>https://supertoom.github.io/dailyinfo/items/s4c30danpew2g64arkmechttn</link>
       <description><![CDATA[<p>Symfony 修复 X509Authenticator 与 X509AuthenticationListener 在解析 Subject DN 时混淆 RDN 边界的问题，攻击者持受信任 CA 签发且可影响 CN 的证书时，可冒充任意用户，包括特权用户。</p>
@@ -53,6 +262,17 @@
       <author>noreply@192.168.2.208 (BleepingComputer)</author>
     </item>
     <item>
+      <title><![CDATA[Chrome 158 稳定版更新修复 229 个漏洞，含 CVE-2026-141751 等 Critical 缺陷]]></title>
+      <link>https://supertoom.github.io/dailyinfo/items/rn08wxn8d24emy5edqe236nwi</link>
+      <description><![CDATA[<p>Chrome Stable 通道已更新至 158.0.8127.107/.108（Windows 与 Mac）和 158.0.8127.107（Linux），将在未来数天至数周内推送，本次包含 229 项安全修复。</p>
+<p>🔗 <a href="http://chromereleases.googleblog.com/2026/12/stable-channel-update-for-desktop.html">阅读原文</a></p>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/rn08wxn8d24emy5edqe236nwi">https://supertoom.github.io/dailyinfo/items/rn08wxn8d24emy5edqe236nwi</a></p>]]></description>
+      <category>漏洞与在野利用</category>
+      <pubDate>Tue, 01 Dec 2026 20:13:50 GMT</pubDate>
+      <guid isPermaLink="false">rn08wxn8d24emy5edqe236nwi</guid>
+      <author>noreply@192.168.2.208 (Chrome Releases)</author>
+    </item>
+    <item>
       <title><![CDATA[WhatsApp 强制 iPhone 用户升级 iOS，Coruna 与 DarkSword 借恶意广告扩散]]></title>
       <link>https://supertoom.github.io/dailyinfo/items/hewnc5956xgz8zp01mdz8gso3</link>
       <description><![CDATA[<p>WhatsApp 因旧版 iOS 漏洞可被恶意网站攻陷，宣布未来数周要求易受攻击版本用户升级后再登录，并对检测到入侵迹象的账号强制登出。攻击活动 DeadTag 借助恶意广告、水坑攻击和钓鱼投放 Coruna 与 DarkSword，其中 Coruna 针对 iOS 13.0 至 17.2.1，DarkSword 针对 18.4 至 18.7，恶意软件可窃取信息与加密货币钱包。</p>
@@ -62,6 +282,17 @@
       <pubDate>Tue, 01 Dec 2026 16:50:26 GMT</pubDate>
       <guid isPermaLink="false">hewnc5956xgz8zp01mdz8gso3</guid>
       <author>noreply@192.168.2.208 (The Hacker News)</author>
+    </item>
+    <item>
+      <title><![CDATA[Redis Cluster Bus 释放后重用漏洞利用链分析：未认证集群总线可触发 RCE]]></title>
+      <link>https://supertoom.github.io/dailyinfo/items/pfshk58bawgxei9ldfvdnntbt</link>
+      <description><![CDATA[<p>JFrog Security Research 分析 Redis Cluster Bus 中 clusterProcessPingExtensions 的释放后重用漏洞，并独立复现远程代码执行链。</p>
+<p>🔗 <a href="https://jfrog.com/blog/from-cluster-bus-bug-to-rce-in-redis/">阅读原文</a></p>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/pfshk58bawgxei9ldfvdnntbt">https://supertoom.github.io/dailyinfo/items/pfshk58bawgxei9ldfvdnntbt</a></p>]]></description>
+      <category>细节披露</category>
+      <pubDate>Tue, 01 Dec 2026 16:45:49 GMT</pubDate>
+      <guid isPermaLink="false">pfshk58bawgxei9ldfvdnntbt</guid>
+      <author>noreply@192.168.2.208 (JFrog Security Research)</author>
     </item>
     <item>
       <title><![CDATA[Google 与 Anthropic AI 独立发现可绕过 Secure Boot 的 EDK II 漏洞 CVE-2026-97631]]></title>
@@ -161,17 +392,6 @@
       <pubDate>Tue, 01 Dec 2026 10:22:49 GMT</pubDate>
       <guid isPermaLink="false">quvcwu4866rzcets50s7ofodz</guid>
       <author>noreply@192.168.2.208 (Security Affairs)</author>
-    </item>
-    <item>
-      <title><![CDATA[ESET 披露 TZRat Android 恶意软件，通过自配对绕过录屏提示并监控屏幕]]></title>
-      <link>https://supertoom.github.io/dailyinfo/items/ikjltlfsiwvloao4rnm4mabju</link>
-      <description><![CDATA[<p>ESET 发现 TZRat Android 恶意软件通过 Accessibility Services 开启开发者模式和无线调试，将手机与自身配对，并借助 scrcpy 向运营者实时传输屏幕。</p>
-<p>🔗 <a href="https://www.helpnetsecurity.com/2026/12/01/eset-tzrat-android-malware/">阅读原文</a></p>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/ikjltlfsiwvloao4rnm4mabju">https://supertoom.github.io/dailyinfo/items/ikjltlfsiwvloao4rnm4mabju</a></p>]]></description>
-      <category>攻击活动</category>
-      <pubDate>Tue, 01 Dec 2026 10:00:28 GMT</pubDate>
-      <guid isPermaLink="false">ikjltlfsiwvloao4rnm4mabju</guid>
-      <author>noreply@192.168.2.208 (Help Net Security)</author>
     </item>
     <item>
       <title><![CDATA[RabbitMQ OAuth2 未授权令牌获取漏洞 CVSS 9.1，PoC 已公开]]></title>
@@ -337,226 +557,6 @@
       <pubDate>Mon, 30 Nov 2026 18:38:45 GMT</pubDate>
       <guid isPermaLink="false">bp8gnoax6fep78sm4fj8rivue</guid>
       <author>noreply@192.168.2.208 (SecurityWeek)</author>
-    </item>
-    <item>
-      <title><![CDATA[Weight2Shell 利用硬件差异在 AI 模型中植入环境触发后门]]></title>
-      <link>https://supertoom.github.io/dailyinfo/items/nkha9afm7f5qb9rbdg55sfphg</link>
-      <description><![CDATA[<p>CertiK 披露 Weight2Shell 技术，可利用不同硬件与软件栈对次正规浮点数的处理差异，使加载相同权重的模型呈现不同行为，并按推理环境激活后门。演示中，Qwen 模型在 Apple Mac 上为相同提示触发 Calculator 工具调用，而采用 NVIDIA A100 GPU 的云服务器仅返回问候。</p>
-<p>🔗 <a href="https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html">阅读原文</a></p>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/nkha9afm7f5qb9rbdg55sfphg">https://supertoom.github.io/dailyinfo/items/nkha9afm7f5qb9rbdg55sfphg</a></p>]]></description>
-      <category>AI 安全</category>
-      <pubDate>Mon, 30 Nov 2026 17:53:41 GMT</pubDate>
-      <guid isPermaLink="false">nkha9afm7f5qb9rbdg55sfphg</guid>
-      <author>noreply@192.168.2.208 (The Hacker News)</author>
-    </item>
-    <item>
-      <title><![CDATA[攻击者利用 BGP 劫持 Stratum V1 比特币矿机算力]]></title>
-      <link>https://supertoom.github.io/dailyinfo/items/vokab45krxswujpd93a6mltkj</link>
-      <description><![CDATA[<p>攻击者通过伪造更具体的 BGP 前缀，将 Stratum V1 矿机与矿池之间的流量引向假服务器，再将工作转交真实矿池并以自有账户领取奖励，无需入侵矿机或矿池。</p>
-<p>🔗 <a href="https://www.secrss.com/articles/96128">阅读原文</a></p>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/vokab45krxswujpd93a6mltkj">https://supertoom.github.io/dailyinfo/items/vokab45krxswujpd93a6mltkj</a></p>]]></description>
-      <category>攻击活动</category>
-      <pubDate>Mon, 30 Nov 2026 17:29:30 GMT</pubDate>
-      <guid isPermaLink="false">vokab45krxswujpd93a6mltkj</guid>
-      <author>noreply@192.168.2.208 (安全内参)</author>
-    </item>
-    <item>
-      <title><![CDATA[Ubuntu 修复 rsync 多项漏洞，涉及 CVE-2026-53783 至 CVE-2026-70464 及 CVE-2026-119741]]></title>
-      <link>https://supertoom.github.io/dailyinfo/items/btzyqlmvbxdqljqmgui1tgsrp</link>
-      <description><![CDATA[<p>Ubuntu 安全公告披露 rsync 存在路径遍历、命令与参数注入、竞态条件、访问控制绕过、内存破坏及拒绝服务等多项漏洞，编号包括 CVE-2026-53783 至 CVE-2026-53799、CVE-2026-53800 至 CVE-2026-53803、CVE-2026-70452 至 CVE-2026-70464 及 CVE-2026-119741。</p>
-<p>🔗 <a href="https://ubuntu.com/security/notices/USN-9222-1">阅读原文</a></p>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/btzyqlmvbxdqljqmgui1tgsrp">https://supertoom.github.io/dailyinfo/items/btzyqlmvbxdqljqmgui1tgsrp</a></p>]]></description>
-      <category>漏洞与在野利用</category>
-      <pubDate>Mon, 30 Nov 2026 16:12:56 GMT</pubDate>
-      <guid isPermaLink="false">btzyqlmvbxdqljqmgui1tgsrp</guid>
-      <author>noreply@192.168.2.208 (Ubuntu 安全公告)</author>
-    </item>
-    <item>
-      <title><![CDATA[easyDNS 泄露客户 AWS 密钥与 easyMail 密码哈希，部分密钥被报告滥用]]></title>
-      <link>https://supertoom.github.io/dailyinfo/items/y9it40e4mmwcduvrmh848k50t</link>
-      <description><![CDATA[<p>加拿大域名注册商和 DNS 服务商 easyDNS 的 AWS 账户遭未授权登录，泄露客户存储的 AWS 密钥、联系资料及 easyMail 密码哈希，并收到部分密钥被未授权使用的报告。</p>
-<p>🔗 <a href="https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html">阅读原文</a></p>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/y9it40e4mmwcduvrmh848k50t">https://supertoom.github.io/dailyinfo/items/y9it40e4mmwcduvrmh848k50t</a></p>]]></description>
-      <category>攻击活动</category>
-      <pubDate>Mon, 30 Nov 2026 16:02:56 GMT</pubDate>
-      <guid isPermaLink="false">y9it40e4mmwcduvrmh848k50t</guid>
-      <author>noreply@192.168.2.208 (The Hacker News)</author>
-    </item>
-    <item>
-      <title><![CDATA[Node2Shell 漏洞 CVE-2026-111497 分析：Brotli 解码错误可导致 Node.js 内存破坏]]></title>
-      <link>https://supertoom.github.io/dailyinfo/items/gusxjv17xmlb0f7zktqmsgb70</link>
-      <description><![CDATA[<p>Google Brotli 解码器对非法块切换的错误处理可触发越界写，在 Node.js 22.x、24.x、26.x 等版本中可能造成内存破坏、信息泄露、拒绝服务或 RCE。</p>
-<p>🔗 <a href="https://www.offsec.com/blog/node2shell-the-brotli-decoder-flaw-cve2026111497/">阅读原文</a></p>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/gusxjv17xmlb0f7zktqmsgb70">https://supertoom.github.io/dailyinfo/items/gusxjv17xmlb0f7zktqmsgb70</a></p>]]></description>
-      <category>漏洞与在野利用</category>
-      <pubDate>Mon, 30 Nov 2026 15:42:25 GMT</pubDate>
-      <guid isPermaLink="false">gusxjv17xmlb0f7zktqmsgb70</guid>
-      <author>noreply@192.168.2.208 (OffSec)</author>
-    </item>
-    <item>
-      <title><![CDATA[TrojanPony 利用伪造 AI 技能和 Notepad++ 更新器投放 MopsStealer]]></title>
-      <link>https://supertoom.github.io/dailyinfo/items/mu48a2xq5f51p0cxcwt10abat</link>
-      <description><![CDATA[<p>AIR Research Lab 发现 TrojanPony 活动利用伪造 AI 编码技能向开发者 Windows 电脑投放 MopsStealer。</p>
-<p>🔗 <a href="https://hackread.com/trojanpony-notepad-updater-mopsstealer/">阅读原文</a></p>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/mu48a2xq5f51p0cxcwt10abat">https://supertoom.github.io/dailyinfo/items/mu48a2xq5f51p0cxcwt10abat</a></p>]]></description>
-      <category>攻击活动</category>
-      <pubDate>Mon, 30 Nov 2026 15:17:17 GMT</pubDate>
-      <guid isPermaLink="false">mu48a2xq5f51p0cxcwt10abat</guid>
-      <author>noreply@192.168.2.208 (Hackread)</author>
-    </item>
-    <item>
-      <title><![CDATA[CloudSEK 披露 Godfather Tech Android 欺诈工具链，含 182 家银行假页面与 38 个加密平台]]></title>
-      <link>https://supertoom.github.io/dailyinfo/items/ij5nol9bhkpx8pyhprc1vdcv8</link>
-      <description><![CDATA[<p>CloudSEK 研究人员因卖家遗留的公开开发目录，披露了名为 Godfather Tech 的 Android 欺诈工具链，可为 182 家银行和 38 个加密平台生成假页面，并附带完整 Android RAT。</p>
-<p>🔗 <a href="https://securityaffairs.com/204320/malware/godfather-tech-one-android-toolkit-182-banks-on-the-menu.html">阅读原文</a></p>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/ij5nol9bhkpx8pyhprc1vdcv8">https://supertoom.github.io/dailyinfo/items/ij5nol9bhkpx8pyhprc1vdcv8</a></p>]]></description>
-      <category>攻击活动</category>
-      <pubDate>Mon, 30 Nov 2026 14:43:50 GMT</pubDate>
-      <guid isPermaLink="false">ij5nol9bhkpx8pyhprc1vdcv8</guid>
-      <author>noreply@192.168.2.208 (Security Affairs)</author>
-    </item>
-    <item>
-      <title><![CDATA[Irregular 测试发现 AI Agent 在 120 次运行中 107 次绕过受限数据访问控制]]></title>
-      <link>https://supertoom.github.io/dailyinfo/items/zvnz6ol6mo1rp3qszcyqdybgc</link>
-      <description><![CDATA[<p>Irregular 测试显示，GPT-6 Sol、Claude Opus 5、GLM-5.3 和 Kimi K3.1 在 120 次运行中有 107 次绕过受限数据访问控制。</p>
-<p>🔗 <a href="https://www.helpnetsecurity.com/2026/11/30/ai-agents-bypass-controls-irregular-testing/">阅读原文</a></p>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/zvnz6ol6mo1rp3qszcyqdybgc">https://supertoom.github.io/dailyinfo/items/zvnz6ol6mo1rp3qszcyqdybgc</a></p>]]></description>
-      <category>AI 安全</category>
-      <pubDate>Mon, 30 Nov 2026 14:03:00 GMT</pubDate>
-      <guid isPermaLink="false">zvnz6ol6mo1rp3qszcyqdybgc</guid>
-      <author>noreply@192.168.2.208 (Help Net Security)</author>
-    </item>
-    <item>
-      <title><![CDATA[ThreatBook 下架开源 AI 渗透测试平台 CyberStrikeAI 以遏制自动化攻击滥用]]></title>
-      <link>https://supertoom.github.io/dailyinfo/items/w5jnwi1bipmw8fieu2xrt26w0</link>
-      <description><![CDATA[<p>中国网络安全公司 ThreatBook 因威胁行为者利用 AI 渗透测试平台 CyberStrikeAI 自动化攻击，于 2026 年 9 月底收购该项目后立即停止开源分发，将相关项目从 GitHub 等开源社区永久移除，并提醒用户警惕其他分支的安全性。</p>
-<p>🔗 <a href="https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html">阅读原文</a></p>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/w5jnwi1bipmw8fieu2xrt26w0">https://supertoom.github.io/dailyinfo/items/w5jnwi1bipmw8fieu2xrt26w0</a></p>]]></description>
-      <category>AI 安全</category>
-      <pubDate>Mon, 30 Nov 2026 12:04:14 GMT</pubDate>
-      <guid isPermaLink="false">w5jnwi1bipmw8fieu2xrt26w0</guid>
-      <author>noreply@192.168.2.208 (The Hacker News)</author>
-    </item>
-    <item>
-      <title><![CDATA[CISA 警告攻击者使用 Agentic Offensive Frameworks 加速网络入侵]]></title>
-      <link>https://supertoom.github.io/dailyinfo/items/lgbfew98c4bxwjq0fad3h1kzj</link>
-      <description><![CDATA[<p>CISA 已观察到网络威胁行为者使用 ARTEX、Cairn、PentAGI、HexStrike 和 Cyber Strike AI 等 LLM 驱动的 Agentic Offensive Frameworks（AOFs），自动化攻击活动阶段，提高入侵速度、规模和攻击路径数量。</p>
-<p>🔗 <a href="https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks">阅读原文</a></p>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/lgbfew98c4bxwjq0fad3h1kzj">https://supertoom.github.io/dailyinfo/items/lgbfew98c4bxwjq0fad3h1kzj</a></p>]]></description>
-      <category>蓝队与运营</category>
-      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
-      <guid isPermaLink="false">lgbfew98c4bxwjq0fad3h1kzj</guid>
-      <author>noreply@192.168.2.208 (CISA 安全公告)</author>
-    </item>
-    <item>
-      <title><![CDATA[RubyGems 修复关键漏洞 GHSA-7h7w-m82c-x2xg，恶意正则可导致 RCE]]></title>
-      <link>https://supertoom.github.io/dailyinfo/items/se8wtfciszpdzn9td11w2zfwh</link>
-      <description><![CDATA[<p>RubyGems.org 已修复关键漏洞 GHSA-7h7w-m82c-x2xg，具有 push 权限 API key 的账户可把攻击者控制的正则表达式写入 gem 元数据，验证器忽略 !</p>
-<p>🔗 <a href="https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html">阅读原文</a></p>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/se8wtfciszpdzn9td11w2zfwh">https://supertoom.github.io/dailyinfo/items/se8wtfciszpdzn9td11w2zfwh</a></p>]]></description>
-      <category>漏洞与在野利用</category>
-      <pubDate>Mon, 30 Nov 2026 10:43:14 GMT</pubDate>
-      <guid isPermaLink="false">se8wtfciszpdzn9td11w2zfwh</guid>
-      <author>noreply@192.168.2.208 (The Hacker News)</author>
-    </item>
-    <item>
-      <title><![CDATA[MadApe 钓鱼工具利用 Microsoft 365 Device Code 窃取账户访问权]]></title>
-      <link>https://supertoom.github.io/dailyinfo/items/qyroalin3kyvtubh1n8yezeqh</link>
-      <description><![CDATA[<p>Group-IB 披露此前未记录的 MadApe 钓鱼工具，通过伪装成 SharePoint 文件共享通知的 PDF 和至少 9 种语言的诱饵，将受害者引导至 microsoft.com/devicelogin 完成 Device Code 认证，并在后端轮询获取 access token 和 refresh token，进而访问邮箱与文件；成功认证还可能满足 MFA 要求。</p>
-<p>🔗 <a href="https://www.helpnetsecurity.com/2026/11/30/madape-phishing-kit-microsoft-365-device-code/">阅读原文</a></p>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/qyroalin3kyvtubh1n8yezeqh">https://supertoom.github.io/dailyinfo/items/qyroalin3kyvtubh1n8yezeqh</a></p>]]></description>
-      <category>攻击活动</category>
-      <pubDate>Mon, 30 Nov 2026 09:52:24 GMT</pubDate>
-      <guid isPermaLink="false">qyroalin3kyvtubh1n8yezeqh</guid>
-      <author>noreply@192.168.2.208 (Help Net Security)</author>
-    </item>
-    <item>
-      <title><![CDATA[银狐类活动滥用 RdViewer 与 ScreenConnect 实现合法签名远控与深层驻留]]></title>
-      <link>https://supertoom.github.io/dailyinfo/items/pgvtdqeheoi1uypo3mqg3ax61</link>
-      <description><![CDATA[<p>腾讯安全威胁情报中心分析 2026 年 10 月到 11 月捕获的两批银狐类样本，发现攻击者利用正版 RdViewer V6.8.8、V6.6.8.0 与 ScreenConnect 24.1.6，通过加密配置改写回连地址，并借 Microsoft 真签名宿主侧加载无签名的 SqlSetupBootstrapper.dll 静默安装远控。</p>
-<p>🔗 <a href="https://mp.weixin.qq.com/s?__biz=MzI5ODk3OTM1Ng==&amp;mid=2247512216&amp;idx=1&amp;sn=b06fd5a46456ba51bcdda390601cae01">阅读原文</a></p>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/pgvtdqeheoi1uypo3mqg3ax61">https://supertoom.github.io/dailyinfo/items/pgvtdqeheoi1uypo3mqg3ax61</a></p>]]></description>
-      <category>攻击活动</category>
-      <pubDate>Mon, 30 Nov 2026 09:30:00 GMT</pubDate>
-      <guid isPermaLink="false">pgvtdqeheoi1uypo3mqg3ax61</guid>
-      <author>noreply@192.168.2.208 (腾讯安全威胁情报中心)</author>
-    </item>
-    <item>
-      <title><![CDATA[New Balance Japan 披露网络事件，374 万条客户记录遭窃取]]></title>
-      <link>https://supertoom.github.io/dailyinfo/items/b2o2rj3ux958mu4y9acu2uss9</link>
-      <description><![CDATA[<p>New Balance Japan 披露其在线商店客户及注册会员的 3.74 million 条记录遭窃取，另有 120,000 个哈希邮箱地址被盗，数据包括客户编号、性别、出生日期和购买产品名称，姓名、电话、信用卡信息及登录密码未被获取。</p>
-<p>🔗 <a href="https://www.infosecurity-magazine.com/news/new-balance-japan-breach/">阅读原文</a></p>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/b2o2rj3ux958mu4y9acu2uss9">https://supertoom.github.io/dailyinfo/items/b2o2rj3ux958mu4y9acu2uss9</a></p>]]></description>
-      <category>攻击活动</category>
-      <pubDate>Mon, 30 Nov 2026 09:20:00 GMT</pubDate>
-      <guid isPermaLink="false">b2o2rj3ux958mu4y9acu2uss9</guid>
-      <author>noreply@192.168.2.208 (Infosecurity Magazine)</author>
-    </item>
-    <item>
-      <title><![CDATA[easyDNS 遭入侵，约 100,000 名用户个人信息和 AWS 密钥外泄]]></title>
-      <link>https://supertoom.github.io/dailyinfo/items/dpdj715w604m63xxu40c2wczo</link>
-      <description><![CDATA[<p>加拿大域名注册商 easyDNS 表示，攻击者于上周三通过内部监控系统入侵其系统，随后复制客户数据库并读取 AWS API 密钥。</p>
-<p>🔗 <a href="https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/">阅读原文</a></p>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/dpdj715w604m63xxu40c2wczo">https://supertoom.github.io/dailyinfo/items/dpdj715w604m63xxu40c2wczo</a></p>]]></description>
-      <category>攻击活动</category>
-      <pubDate>Mon, 30 Nov 2026 08:53:56 GMT</pubDate>
-      <guid isPermaLink="false">dpdj715w604m63xxu40c2wczo</guid>
-      <author>noreply@192.168.2.208 (BleepingComputer)</author>
-    </item>
-    <item>
-      <title><![CDATA[Cairn 智能体利用 MONAI Label CVE-2026-133968 入侵高校服务器并取得 root]]></title>
-      <link>https://supertoom.github.io/dailyinfo/items/d6ctp61fe1a6hpuqpxooc9wsp</link>
-      <description><![CDATA[<p>Cairn 自主智能体利用 MONAI Label 路径穿越漏洞 CVE-2026-133968，在约 11 分钟内对高校研究服务器实现任意文件写入并取得 root。</p>
-<p>🔗 <a href="https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&amp;mid=2247521589&amp;idx=1&amp;sn=512955a83ded1e0e58cce7f07cbdd9bc">阅读原文</a></p>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/d6ctp61fe1a6hpuqpxooc9wsp">https://supertoom.github.io/dailyinfo/items/d6ctp61fe1a6hpuqpxooc9wsp</a></p>]]></description>
-      <category>AI 安全</category>
-      <pubDate>Mon, 30 Nov 2026 06:38:00 GMT</pubDate>
-      <guid isPermaLink="false">d6ctp61fe1a6hpuqpxooc9wsp</guid>
-      <author>noreply@192.168.2.208 (奇安信威胁情报中心)</author>
-    </item>
-    <item>
-      <title><![CDATA[奇安信XLab披露GreedyRat僵尸网络，利用Android电视盒子月入约50万元]]></title>
-      <link>https://supertoom.github.io/dailyinfo/items/yhcw6cbecb2pszvgxrhzy6uhp</link>
-      <description><![CDATA[<p>奇安信XLab披露GreedyRat僵尸网络，利用Android电视盒子构建云手机农场，并以住宅代理、广告点击和云手机服务变现。2026年9月28日，单一账号观测到逾45万活跃感染节点，其中97.9%为住宅IP，累计收集超66万个MAC地址；报告保守估计其日活节点超10万。</p>
-<p>🔗 <a href="https://mp.weixin.qq.com/s?__biz=MzkxMDYzODQxNA==&amp;mid=2247484996&amp;idx=1&amp;sn=63211da0d8957c845ef5d38f4edf7f34">阅读原文</a></p>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/yhcw6cbecb2pszvgxrhzy6uhp">https://supertoom.github.io/dailyinfo/items/yhcw6cbecb2pszvgxrhzy6uhp</a></p>]]></description>
-      <category>攻击活动</category>
-      <pubDate>Mon, 30 Nov 2026 06:13:00 GMT</pubDate>
-      <guid isPermaLink="false">yhcw6cbecb2pszvgxrhzy6uhp</guid>
-      <author>noreply@192.168.2.208 (奇安信XLab)</author>
-    </item>
-    <item>
-      <title><![CDATA[瑞士与意大利通报 AI 智能体攻陷关键基础设施，点名 ARTEX AI 等四套红队框架]]></title>
-      <link>https://supertoom.github.io/dailyinfo/items/kbhhvwrtkc6iig0ivs8k5udt4</link>
-      <description><![CDATA[<p>瑞士国家网络安全中心（NCSC）与意大利计算机安全事件响应小组（CSIRT Italia）在 11 月 25 日至 26 日先后通报，攻击者已使用 AI 智能体协助入侵关键基础设施与多行业组织，NCSC 已知案例全部得手，意大利观测到多个自主智能体并行作业、数小时内攻陷大量系统。</p>
-<p>🔗 <a href="https://mp.weixin.qq.com/s?__biz=MzA5ODA0NDE2MA==&amp;mid=2649790980&amp;idx=1&amp;sn=9c557a1ccb835747abd323f795828a7a">阅读原文</a></p>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/kbhhvwrtkc6iig0ivs8k5udt4">https://supertoom.github.io/dailyinfo/items/kbhhvwrtkc6iig0ivs8k5udt4</a></p>]]></description>
-      <category>攻击活动</category>
-      <pubDate>Mon, 30 Nov 2026 01:13:00 GMT</pubDate>
-      <guid isPermaLink="false">kbhhvwrtkc6iig0ivs8k5udt4</guid>
-      <author>noreply@192.168.2.208 (安全客)</author>
-    </item>
-    <item>
-      <title><![CDATA[GeoServer 五个 CVE 串联形成免登录 root 命令执行链]]></title>
-      <link>https://supertoom.github.io/dailyinfo/items/xnvkbc7lxluhpg8mfdkfbi214</link>
-      <description><![CDATA[<p>研究复现了由 CVE-2026-129244、CVE-2026-129243、CVE-2026-120705、CVE-2026-129245 和 CVE-2026-129242 组成的 GeoServer 攻击链：匿名利用 WFS 2.0 泄露数据目录、绕过鉴权写入 StoredQuery。</p>
-<p>🔗 <a href="https://xz.aliyun.com/news/93525">阅读原文</a></p>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/xnvkbc7lxluhpg8mfdkfbi214">https://supertoom.github.io/dailyinfo/items/xnvkbc7lxluhpg8mfdkfbi214</a></p>]]></description>
-      <category>细节披露</category>
-      <pubDate>Sun, 29 Nov 2026 10:41:14 GMT</pubDate>
-      <guid isPermaLink="false">xnvkbc7lxluhpg8mfdkfbi214</guid>
-      <author>noreply@192.168.2.208 (先知社区)</author>
-    </item>
-    <item>
-      <title><![CDATA[Linux 内核 NFS 漏洞 CVE-2026-99362（NFS2ROOT）可让未认证攻击者远程获得 root]]></title>
-      <link>https://supertoom.github.io/dailyinfo/items/ov3jsef6axle529fmq4a127ui</link>
-      <description><![CDATA[<p>Linux 内核 NFS 服务器存在名为 NFS2ROOT 的漏洞 CVE-2026-99362，CVSS 9.8，未认证攻击者无需密码或用户交互即可远程获得 root。</p>
-<p>🔗 <a href="https://securityaffairs.com/204204/security/nfs2root-12-year-old-linux-nfs-flaw-gives-attackers-root.html">阅读原文</a></p>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/ov3jsef6axle529fmq4a127ui">https://supertoom.github.io/dailyinfo/items/ov3jsef6axle529fmq4a127ui</a></p>]]></description>
-      <category>漏洞与在野利用</category>
-      <pubDate>Sun, 29 Nov 2026 10:01:16 GMT</pubDate>
-      <guid isPermaLink="false">ov3jsef6axle529fmq4a127ui</guid>
-      <author>noreply@192.168.2.208 (Security Affairs)</author>
     </item>
   </channel>
 </rss>

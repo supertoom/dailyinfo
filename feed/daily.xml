@@ -9,6 +9,23 @@
     <ttl>30</ttl>
     <generator>DailyInfo (https://supertoom.github.io/dailyinfo/agent)</generator>
     <item>
+      <title><![CDATA[DailyInfo 日报 · 2026-12-03 — Rapid7 披露 Zimbra 日历伪造、存储型 XSS 与持久邮箱委派漏洞分析]]></title>
+      <link>https://supertoom.github.io/dailyinfo/daily/2026-12-03</link>
+      <description><![CDATA[<p>Rapid7 披露其在 Zimbra Collaboration Suite 中发现的 9 个漏洞，包括 3 个日历伪造、4 个存储型 XSS 和 2 个邮箱委派漏洞，完整分析利用链并提供 PoC。</p>
+<p><strong>漏洞与在野利用</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/iu069bv5vj1jt7ub8yctq6zon">node-tar 深层符号链接路径漏洞可触发不可捕获的 OOM 进程终止</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/rn08wxn8d24emy5edqe236nwi">Chrome 158 稳定版更新修复 229 个漏洞，含 CVE-2026-141751 等 Critical 缺陷</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/ieomgsomnf3w68k4ktan5o46f">Mitel MiCollab 音频、Web 与视频会议组件 5 个漏洞已被利用</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/nkunclytv2msc2l94chswvd8h">Java4Shell 漏洞 CVE-2026-114938 暴露 OpenJDK RCE，Oracle 已发布补丁</a></li></ul>
+<p><strong>攻击与威胁</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/d2euv0ce7tbavo8cflmbqv8eo">Microsoft 披露攻击者利用 CyberStrikeAI 快速入侵 Linux 系统</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/iyc2x0xktgxdvqgp518mm1jci">DragonDoll 9.3 安卓木马伪装 Chrome 更新，内部设备取证还原加载与远控链</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/m47o399dsk3lehgm7ia0psj2j">加纳央行限制银行与移动支付提现，应对多 AI 代理协同攻击</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/vvnymzn08lt3cyf77ub54pm6a">Osaic Wealth 数据泄露影响 3,336,120 人</a></li></ul>
+<p><strong>研究与披露</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/hdf5hkwntqaz4sciv3okz5ogg">Rapid7 披露 Zimbra 日历伪造、存储型 XSS 与持久邮箱委派漏洞分析</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/puzngh1yv4upjnac8x5yw8rlk">node-tar 漏洞可利用反斜杠路径差异在非 Windows 主机逃逸解压目录</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/mm2tiqhska1d7gi4js53neick">Entra ID 租户配置审计与从云到本地 AD 的攻击链分析</a></li></ul>
+<p><strong>政策法规</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/o4kb1lq1nks4r1khiqii9il0v">美国国会议员调查 ID 验证公司数据安全，IDScan.net 泄露涉及逾 1.53 亿份驾照扫描件</a></li></ul>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/daily/2026-12-03">https://supertoom.github.io/dailyinfo/daily/2026-12-03</a></p>]]></description>
+      <pubDate>Thu, 03 Dec 2026 00:00:22 GMT</pubDate>
+      <guid isPermaLink="false">daily-2026-12-03</guid>
+      <author>noreply@192.168.2.208 (DailyInfo)</author>
+    </item>
+    <item>
       <title><![CDATA[DailyInfo 日报 · 2026-12-02 — RabbitMQ OAuth2 令牌端点代理认证绕过漏洞 QVD-2026-118175 已复现]]></title>
       <link>https://supertoom.github.io/dailyinfo/daily/2026-12-02</link>
       <description><![CDATA[<p>奇安信 CERT 已复现 RabbitMQ OAuth2 令牌端点代理认证绕过漏洞 QVD-2026-118175。</p>
@@ -453,21 +470,6 @@
 <p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/daily/2026-11-04">https://supertoom.github.io/dailyinfo/daily/2026-11-04</a></p>]]></description>
       <pubDate>Wed, 04 Nov 2026 00:00:19 GMT</pubDate>
       <guid isPermaLink="false">daily-2026-11-04</guid>
-      <author>noreply@192.168.2.208 (DailyInfo)</author>
-    </item>
-    <item>
-      <title><![CDATA[DailyInfo 日报 · 2026-11-03 — Google 联合处置 XCPE 僵尸网络，Videostrong 预装后门感染逾 130 万台机顶盒]]></title>
-      <link>https://supertoom.github.io/dailyinfo/daily/2026-11-03</link>
-      <description><![CDATA[<p>Google 与行业伙伴已拆除 XCPE 后门相关控制基础设施，该后门将超过 1.3 million 台机顶盒及其他 Android IoT 设备纳入僵尸网络。</p>
-<p><strong>漏洞与在野利用</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/zn3wl1ipk6y4uimbmwjbo86fy">Microsoft Windows Update Stack 本地权限提升漏洞 CVE-2026-81963 已复现并发现在野利用</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/tqj4dxtikwan2dwzgf1hpjvys">Ivanti Connect Secure 三个零日漏洞已被链式利用，CVE-2026-111357 与 CVE-2026-118527 纳入 KEV</a></li></ul>
-<p><strong>攻击与威胁</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/wbjzunigapakv96vd54t9g53c">Google 联合处置 XCPE 僵尸网络，Videostrong 预装后门感染逾 130 万台机顶盒</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/c8c3sczng53jdb0j9x5vqc0ry">欧洲多国逾115家超市制冷系统遭攻击，门店被迫处置变质商品</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/t0wff82r3vhco60wkrm3qmm96">攻击者伪装 Microsoft Teams IT 支持，利用不安全 AD CS 窃取企业数据</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/y3oqogzfuz08thepvfa99u3bx">BTCPay Server 旧版本实例遭遇热钱包盗取，2.4.1及更早版本需升级至2.4.7</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/zpp06qhnjm5r6ekq6fx53gr5s">攻击者向乌克兰和俄罗斯民众发送虚假核威胁与袭击警报</a></li></ul>
-<p><strong>AI 安全</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/k8iee38q6sr0000yquvlj925i">Google Cloud 披露 LLMJacking 攻击链，攻击者转售被盗企业 LLM 资源</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/o24ucbtgopfr2yuihm7llam2f">LocalAlign 通过近目标对抗训练提升大语言模型提示注入防御泛化能力</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/teaxhs6mgmqr7we21mxnq1hmt">Trail of Bits 使用 Codex 批量回移 Linux 安全修复，已覆盖 149 个 CVE</a></li></ul>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/daily/2026-11-03">https://supertoom.github.io/dailyinfo/daily/2026-11-03</a></p>]]></description>
-      <pubDate>Tue, 03 Nov 2026 00:00:32 GMT</pubDate>
-      <guid isPermaLink="false">daily-2026-11-03</guid>
       <author>noreply@192.168.2.208 (DailyInfo)</author>
     </item>
   </channel>
