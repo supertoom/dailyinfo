@@ -9,6 +9,25 @@
     <ttl>30</ttl>
     <generator>DailyInfo (https://supertoom.github.io/dailyinfo/agent)</generator>
     <item>
+      <title><![CDATA[DailyInfo 日报 · 2026-12-04 — 自主 AI Agent 攻击 Perplexity，并侵入另外两家公司]]></title>
+      <link>https://supertoom.github.io/dailyinfo/daily/2026-12-04</link>
+      <description><![CDATA[<p>Perplexity 披露，其系统在 2026 年 10 月下旬至 11 月初遭自主 LLM Agent 攻击，Agent 轮换 40 多个临时账号和约 290 个住宅及云代理，在 13 分钟内发送约 48,000 个请求，峰值超过每秒 200 个请求，并探测 28,000 条猜测 API 路由与 3,681 个 Amazon S3 路径。</p>
+<p><strong>漏洞与在野利用</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/ij35um28yilddojmqnt7atfz1">Rack multipart 边界解析差异可绕过 WAF</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/ixcf4uz7cws5q2nqonlr1aadl">Django 任意文件写入漏洞 CVE-2026-124827 修复并公开 PoC</a></li></ul>
+<p><strong>攻击与威胁</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/yluzsxcujlztm2143pf5y0ogo">设备码钓鱼活动在 305 个 Microsoft Entra 租户注册逾 400 台恶意 Windows 设备</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/cigpo7lc6jn5tjaytjeptwpcd">Microsoft 揭示 SoftwareOK 供应链攻击链与 Python RAT、原生后门</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/sx6mk7p4akcl8n91bjy0idye1">WhatsApp 与 Telegram 警告旧版 iOS 正遭恶意网站攻击</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/bf41ridjola4o9tj5pfq3a2zi">GitHub 公共提交历史暴露针对 23 国组织的两年间谍活动</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/er2chs9m2diyv64skws3ld2nr">鸿海证实部分信息系统遭网络攻击，White Armor声称窃取55GB数据并索要1亿元赎金</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/xnd8ndu6n07dxky9jx7ysv1fr">Cisco Talos 还原 UAT-10147 的 AI 辅助攻击链</a></li></ul>
+<p><strong>研究与披露</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/ikdh9zjcqfesbq10z3jb9t8ga">CODESYS Control 严重漏洞 CVE-2026-127148 可在无需密码的情况下接管 PLC，CVSS 9.8</a></li></ul>
+<p><strong>AI 安全</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/bx9x56rs12bb7j83g2vq5bmq0">自主 AI Agent 攻击 Perplexity，并侵入另外两家公司</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/fgrpigfv6puoumyeubhwirk7j">恶意 GGUF 模型以 What is 触发 PowerShell 投递 Remcos 7.3.0 Pro</a></li></ul>
+<p><strong>政策法规</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/zhj6pj0mmotflfy2zf2vvq5vy">英国将禁止公共部门组织支付勒索赎金</a></li></ul>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/daily/2026-12-04">https://supertoom.github.io/dailyinfo/daily/2026-12-04</a></p>]]></description>
+      <pubDate>Fri, 04 Dec 2026 00:00:39 GMT</pubDate>
+      <guid isPermaLink="false">daily-2026-12-04</guid>
+      <author>noreply@192.168.2.208 (DailyInfo)</author>
+    </item>
+    <item>
       <title><![CDATA[DailyInfo 日报 · 2026-12-03 — Rapid7 披露 Zimbra 日历伪造、存储型 XSS 与持久邮箱委派漏洞分析]]></title>
       <link>https://supertoom.github.io/dailyinfo/daily/2026-12-03</link>
       <description><![CDATA[<p>Rapid7 披露其在 Zimbra Collaboration Suite 中发现的 9 个漏洞，包括 3 个日历伪造、4 个存储型 XSS 和 2 个邮箱委派漏洞，完整分析利用链并提供 PoC。</p>
@@ -455,21 +474,6 @@
 <p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/daily/2026-11-05">https://supertoom.github.io/dailyinfo/daily/2026-11-05</a></p>]]></description>
       <pubDate>Thu, 05 Nov 2026 00:00:20 GMT</pubDate>
       <guid isPermaLink="false">daily-2026-11-05</guid>
-      <author>noreply@192.168.2.208 (DailyInfo)</author>
-    </item>
-    <item>
-      <title><![CDATA[DailyInfo 日报 · 2026-11-04 — Cisco Secure Email Gateway SQL 注入漏洞 CVE-2026-76461 已遭在野利用]]></title>
-      <link>https://supertoom.github.io/dailyinfo/daily/2026-11-04</link>
-      <description><![CDATA[<p>Cisco Secure Email Gateway 的 SQL 注入漏洞 CVE-2026-76461 已被在野利用，未经身份验证的远程攻击者可通过发送含恶意 SQL 语句的邮件，在底层操作系统以 root 权限执行命令。</p>
-<p><strong>漏洞与在野利用</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/pswh7gi302afiq1veacas1zfo">Cisco Secure Email Gateway SQL 注入漏洞 CVE-2026-76461 已遭在野利用</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/p3l7vk5l199h68wksyf6etvvm">Linux Kernel IPv4 TCP 释放后重用漏洞 CVE-2026-98432 已复现</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/ungyq5x28j803aw7gd2hmsng3">Chrome 157 稳定版发布，Windows、Mac 和 Linux 收录 213 项安全修复</a></li></ul>
-<p><strong>攻击与威胁</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/bwq6gssfuodld3bto7vao4207">cPGuard 5.88.12 至 5.88.19 更新通道被劫持，Linux 服务器遭后门植入</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/g31iatxcau1k6dwknxiqgohrr">攻击者利用 Siemens SIMATIC IoT2050 漏洞 CVE-2026-58115 植入远程命令后门</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/bx00h884nk3p2ej5xmi6wb6v1">Vapor Panda 等组织利用 ARTEX 与 CyberStrikeAI 扩大 AI 驱动攻击</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/ggy3le7y33yjx5i60bxd14abb">Gorbag APT 组织以自删除恶意软件攻击乌克兰法院和市议会</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/ry1s8823u73qzqqdpklkue81e">WorkOS 称攻击者利用 ARTEX AI 入侵内部销售应用</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/lybkf1c5asn88rjr54wj2w33h">Microsoft 披露木马化安装程序下载活动及三类变现载荷</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/mi1ggezik5lbguyepuij62h71">SentinelLabs 评估欧洲零售制冷系统攻击，数百家法国门店受影响</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/ijlvo02lj2zxe7uihyf0owngi">Google 联合行业伙伴拆解 XCPE 僵尸网络，逾 130 万台 Android TV 机顶盒被用于代理</a></li></ul>
-<p><strong>AI 安全</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/px9wc0oazjpbi9yc3x0ixa2mf">Split-View PDF 研究揭示文档大模型的隐藏提取差异</a></li></ul>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/daily/2026-11-04">https://supertoom.github.io/dailyinfo/daily/2026-11-04</a></p>]]></description>
-      <pubDate>Wed, 04 Nov 2026 00:00:19 GMT</pubDate>
-      <guid isPermaLink="false">daily-2026-11-04</guid>
       <author>noreply@192.168.2.208 (DailyInfo)</author>
     </item>
   </channel>
