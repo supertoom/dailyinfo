@@ -1,0 +1,993 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/><meta name="theme-color" media="(prefers-color-scheme: light)" content="#faf9f6"/><meta name="theme-color" media="(prefers-color-scheme: dark)" content="#13191c"/><meta name="apple-mobile-web-app-title" content="DailyInfo"/><title>Ubuntu Linux 内核漏洞汇总：涵盖 CVE-2020-25675 至 CVE-2026-99999 等多个漏洞 · DailyInfo</title><meta name="description" content="Ubuntu Linux 内核存在多个漏洞，涉及 CVE-2020-25675、CVE-2020-27751 至 CVE-2026-99999 等条目。"/><link rel="canonical" href="https://supertoom.github.io/dailyinfo/items/v69hsjf90lbrcm6965967bdbi"/><meta property="og:site_name" content="DailyInfo"/><meta property="og:type" content="article"/><meta property="og:title" content="Ubuntu Linux 内核漏洞汇总：涵盖 CVE-2020-25675 至 CVE-2026-99999 等多个漏洞"/><meta property="og:description" content="Ubuntu Linux 内核存在多个漏洞，涉及 CVE-2020-25675、CVE-2020-27751 至 CVE-2026-99999 等条目。"/><meta property="og:url" content="https://supertoom.github.io/dailyinfo/items/v69hsjf90lbrcm6965967bdbi"/><meta property="og:image" content="https://supertoom.github.io/dailyinfo/og/items/v69hsjf90lbrcm6965967bdbi.png"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta property="og:locale" content="zh_CN"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="Ubuntu Linux 内核漏洞汇总：涵盖 CVE-2020-25675 至 CVE-2026-99999 等多个漏洞"/><meta name="twitter:description" content="Ubuntu Linux 内核存在多个漏洞，涉及 CVE-2020-25675、CVE-2020-27751 至 CVE-2026-99999 等条目。"/><meta name="twitter:image" content="https://supertoom.github.io/dailyinfo/og/items/v69hsjf90lbrcm6965967bdbi.png"/><meta name="robots" content="noindex, follow"/><link rel="icon" href="/dailyinfo/favicon.ico" sizes="any"/><link rel="icon" type="image/png" href="/dailyinfo/icon.png"/><link rel="apple-touch-icon" href="/dailyinfo/apple-icon.png"/><link rel="manifest" href="/dailyinfo/manifest.webmanifest"/><link rel="alternate" type="application/rss+xml" title="DailyInfo — 精选" href="/dailyinfo/feed.xml"/><link rel="modulepreload" href="/dailyinfo/assets/manifest-596ca9be.js"/><link rel="modulepreload" href="/dailyinfo/assets/entry.client-D4Y8Cb0x.js"/><link rel="modulepreload" href="/dailyinfo/assets/rolldown-runtime-CbXtAM7H.js"/><link rel="modulepreload" href="/dailyinfo/assets/framework-B10oO_y4.js"/><link rel="modulepreload" href="/dailyinfo/assets/root-IRkV3UVH.js"/><link rel="modulepreload" href="/dailyinfo/assets/shared-DX3UDoYJ.js"/><link rel="modulepreload" href="/dailyinfo/assets/item-C0WkwujQ.js"/><link rel="modulepreload" href="/dailyinfo/assets/item-5m1-SR4k.js"/><link rel="modulepreload" href="/dailyinfo/assets/feed-DXeD7_km.js"/><script>(function(){var f='system';try{f=localStorage.getItem('aihot-font')==='browser'?'browser':'system'}catch(e){}document.documentElement.setAttribute('data-font',f);try{var t=localStorage.getItem('aihot-theme');if(t==='light'||t==='dark'){var c=t==='dark'?'#13191c':'#faf9f6';document.querySelectorAll('meta[name="theme-color"]').forEach(function(m){m.content=c})}else{t=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}document.documentElement.setAttribute('data-theme',t)}catch(e){document.documentElement.setAttribute('data-theme','light')}})();</script><script type="application/ld+json">[{"@context":"https://schema.org","@type":"NewsArticle","@id":"https://supertoom.github.io/dailyinfo/items/v69hsjf90lbrcm6965967bdbi#article","isPartOf":{"@id":"https://supertoom.github.io/dailyinfo/#website"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://supertoom.github.io/dailyinfo/items/v69hsjf90lbrcm6965967bdbi"},"url":"https://supertoom.github.io/dailyinfo/items/v69hsjf90lbrcm6965967bdbi","headline":"Ubuntu Linux 内核漏洞汇总：涵盖 CVE-2020-25675 至 CVE-2026-99999 等多个漏洞","description":"Ubuntu Linux 内核存在多个漏洞，涉及 CVE-2020-25675、CVE-2020-27751 至 CVE-2026-99999 等条目。","inLanguage":"zh-CN","datePublished":"2026-12-04T00:00:00.000Z","image":"https://supertoom.github.io/dailyinfo/og/items/v69hsjf90lbrcm6965967bdbi.png","isAccessibleForFree":true,"author":{"@id":"https://supertoom.github.io/dailyinfo/#organization"},"publisher":{"@id":"https://supertoom.github.io/dailyinfo/#organization"},"isBasedOn":"https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1678/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"DailyInfo","item":"https://supertoom.github.io/dailyinfo/"},{"@type":"ListItem","position":2,"name":"全部动态","item":"https://supertoom.github.io/dailyinfo/all"},{"@type":"ListItem","position":3,"name":"Ubuntu Linux 内核漏洞汇总：涵盖 CVE-2020-25675 至 CVE-2026-99999 等多个漏洞","item":"https://supertoom.github.io/dailyinfo/items/v69hsjf90lbrcm6965967bdbi"}]}]</script><link rel="stylesheet" href="/dailyinfo/assets/root-6yNt0Bcs.css"/></head><body><div class="flex min-h-dvh"><div class="pointer-events-none fixed inset-x-0 top-0 z-[60] h-[2px] overflow-hidden" aria-hidden="true"><div class="h-full origin-left bg-accent" style="transform:scaleX(1);opacity:0;transition:transform 200ms, opacity 300ms 120ms"></div></div><a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-[70] focus:rounded-control focus:bg-surface focus:px-3 focus:py-2">跳到正文</a><aside class="sticky top-0 hidden h-dvh w-[180px] shrink-0 flex-col border-r border-line bg-sidebar px-3 pb-3.5 pt-6 lg:flex"><a class="mb-4 flex h-[50px] items-center px-1 text-ink" aria-label="DailyInfo 首页" href="/dailyinfo/" data-discover="true"><span class="inline-flex items-center font-black leading-none tracking-[-0.03em] " style="font-size:24px" aria-label="DailyInfo" role="img"><span aria-hidden="true" class="mr-[0.3em] inline-block size-[0.42em] rounded-full bg-accent"></span><span aria-hidden="true">DailyInfo</span></span></a><nav class="scrollbar-thin -mx-1 flex-1 overflow-y-auto px-1" aria-label="主导航"><div><div class="px-2.5 pb-1 pt-3.5 text-[11px] text-ink-4">内容</div><div class="flex flex-col gap-1"><a class="flex h-10 items-center gap-2.5 rounded-control px-2.5 text-[14px] transition-colors duration-150 font-medium text-ink-3 hover:bg-bg-sunk hover:text-ink" href="/dailyinfo/" data-discover="true"><span class="flex w-[22px] shrink-0 justify-center "><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2.5L4.5 13.5H11l-1 8L19.5 10.5H13z"></path></svg></span><span class="min-w-0 truncate">精选</span></a><a class="flex h-10 items-center gap-2.5 rounded-control px-2.5 text-[14px] transition-colors duration-150 font-medium text-ink-3 hover:bg-bg-sunk hover:text-ink" href="/dailyinfo/all" data-discover="true"><span class="flex w-[22px] shrink-0 justify-center "><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13"></path><circle cx="3.5" cy="6" r="1"></circle><circle cx="3.5" cy="12" r="1"></circle><circle cx="3.5" cy="18" r="1"></circle></svg></span><span class="min-w-0 truncate">全部安全动态</span></a><a class="flex h-10 items-center gap-2.5 rounded-control px-2.5 text-[14px] transition-colors duration-150 font-medium text-ink-3 hover:bg-bg-sunk hover:text-ink" href="/dailyinfo/hot" data-discover="true"><span class="flex w-[22px] shrink-0 justify-center "><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22c4 0 7-2.7 7-7 0-3.6-2.4-6.2-4-8-.5 2-1.6 3.4-3 4 .3-3-1-6-4-8 0 4-4 6.5-4 11 0 4.3 3 8 8 8z"></path></svg></span><span class="min-w-0 truncate">热点榜</span></a><a class="flex h-10 items-center gap-2.5 rounded-control px-2.5 text-[14px] transition-colors duration-150 font-medium text-ink-3 hover:bg-bg-sunk hover:text-ink" href="/dailyinfo/daily" data-discover="true"><span class="flex w-[22px] shrink-0 justify-center "><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3.5" width="14" height="17" rx="2"></rect><path d="M8.5 8h7M8.5 12h7M8.5 16h4"></path></svg></span><span class="min-w-0 truncate">安全日报</span></a><a class="flex h-10 items-center gap-2.5 rounded-control px-2.5 text-[14px] transition-colors duration-150 font-medium text-ink-3 hover:bg-bg-sunk hover:text-ink" href="/dailyinfo/topics" data-discover="true"><span class="flex w-[22px] shrink-0 justify-center "><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"></rect><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"></rect><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"></rect><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"></rect></svg></span><span class="min-w-0 truncate">主题</span></a><a class="flex h-10 items-center gap-2.5 rounded-control px-2.5 text-[14px] transition-colors duration-150 font-medium text-ink-3 hover:bg-bg-sunk hover:text-ink" href="/dailyinfo/starred" data-discover="true"><span class="flex w-[22px] shrink-0 justify-center "><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5h12v17l-6-4-6 4z" fill="none"></path></svg></span><span class="min-w-0 truncate">收藏</span></a></div></div><div><div class="px-2.5 pb-1 pt-3.5 text-[11px] text-ink-4">更多</div><div class="flex flex-col gap-1"><a class="flex h-10 items-center gap-2.5 rounded-control px-2.5 text-[14px] transition-colors duration-150 font-medium text-ink-3 hover:bg-bg-sunk hover:text-ink" href="/dailyinfo/about" data-discover="true"><span class="flex w-[22px] shrink-0 justify-center "><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0112 7.3a4.3 4.3 0 017.5 2.5C19.5 15.4 12 20 12 20z"></path></svg></span><span class="min-w-0 truncate">关于</span></a><a class="flex h-10 items-center gap-2.5 rounded-control px-2.5 text-[14px] transition-colors duration-150 font-medium text-ink-3 hover:bg-bg-sunk hover:text-ink" href="/dailyinfo/changelog" data-discover="true"><span class="flex w-[22px] shrink-0 justify-center "><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 12a8.5 8.5 0 102.5-6"></path><path d="M3.5 4v4h4"></path><path d="M12 8v4l2.5 2"></path></svg></span><span class="min-w-0 truncate">更新日志</span></a></div></div></nav><div class="mt-2 space-y-2.5 px-1 pt-1"><div role="radiogroup" aria-label="外观" class="relative grid h-[34px] grid-cols-3 rounded-full border border-line bg-bg-sunk p-[3px] mx-1"><span aria-hidden="true" class="absolute inset-y-[3px] left-[3px] w-[calc((100%-6px)/3)] rounded-full border border-line bg-surface shadow-[var(--shadow-card)] transition-transform duration-200 ease-[var(--ease-out-quart)]" style="transform:translateX(100%)"></span><button type="button" role="radio" aria-checked="false" title="深色" class="relative z-10 flex items-center justify-center rounded-full transition-colors duration-150 text-ink-4 hover:text-ink-2"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 019.5 4a8 8 0 1010.5 10.5z"></path></svg><span class="sr-only">深色</span></button><button type="button" role="radio" aria-checked="true" title="跟随系统" class="relative z-10 flex items-center justify-center rounded-full transition-colors duration-150 text-ink"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"></rect><path d="M8 20h8M12 16v4"></path></svg><span class="sr-only">跟随系统</span></button><button type="button" role="radio" aria-checked="false" title="浅色" class="relative z-10 flex items-center justify-center rounded-full transition-colors duration-150 text-ink-4 hover:text-ink-2"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4"></path></svg><span class="sr-only">浅色</span></button></div><div class="-mx-1 flex flex-col items-center gap-1.5"></div></div></aside><main id="main" class="min-w-0 flex-1 pb-[calc(72px+env(safe-area-inset-bottom))] lg:px-7 lg:pb-[72px] lg:pt-6"><div class="mx-auto w-full max-w-[640px] pl-[var(--gutter-l)] pr-[var(--gutter-r)] lg:max-w-[var(--page-max-wide)] lg:px-0"><div class="mx-auto max-w-[var(--page-max-reading)] pb-8"><div aria-hidden="true" class="fixed inset-x-0 top-0 z-50 h-[2px] origin-left scale-x-0 bg-accent transition-transform duration-150 ease-out"></div><header data-phone-bar="" class="bleed sticky top-0 z-40 bg-bg/85 backdrop-blur-xl backdrop-saturate-150 transition-shadow duration-200 lg:hidden "><div class="-mx-2.5 grid h-[var(--bar-h)] items-center grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)]"><div class="flex min-w-0 items-center"><button type="button" class="flex h-11 min-w-11 items-center pl-1 pr-2 text-[16px] text-accent transition-opacity active:opacity-50"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg><span class="max-w-[7em] truncate">全部</span></button></div><div class="flex min-w-0 justify-center max-w-[calc(100vw-184px)]" style="max-width:0"><span aria-hidden="true" class="truncate text-[15.5px] font-semibold text-ink transition-[opacity,transform] duration-200 translate-y-1 opacity-0">Ubuntu Linux 内核漏洞汇总：涵盖 CVE-2020-25675 至 CVE-2026-99999 等多个漏洞</span></div><div class="flex min-w-0 items-center justify-end"><button type="button" aria-label="更多操作" title="更多操作" class="relative grid size-11 shrink-0 place-items-center rounded-full transition-colors active:bg-bg-sunk text-ink-2 "><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="5.5" cy="12" r="1.6"></circle><circle cx="12" cy="12" r="1.6"></circle><circle cx="18.5" cy="12" r="1.6"></circle></svg></button></div></div></header><div class="mx-auto grid max-w-[var(--page-max-reading)] grid-cols-[minmax(0,1fr)] lg:grid-cols-[minmax(0,1fr)_240px] lg:gap-x-12 2xl:grid-cols-[minmax(200px,1fr)_minmax(0,760px)_minmax(200px,1fr)] 2xl:gap-x-12"><aside class="hidden 2xl:block"><div class="scrollbar-thin sticky top-6 flex max-h-[calc(100vh-3rem)] max-w-[260px] flex-col space-y-8 overflow-y-auto "><button type="button" class="-ml-1.5 inline-flex h-8 shrink-0 items-center gap-1.5 self-start rounded-full px-1.5 text-[13px] text-ink-3 transition-colors hover:text-ink"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"></path></svg> 返回</button><section class="border-t border-line pt-3.5 "><h2 class="text-[12px] font-semibold text-ink-3">来源</h2><div class="mt-2.5 "><div class="text-[14px] font-semibold leading-snug text-ink">CERT-FR</div><div class="mt-1 text-[12.5px] leading-relaxed text-ink-3">cert.cyber.gouv.fr</div><div class="mt-3 text-[12px] text-ink-4">发布时间</div><time dateTime="2026-12-04T00:00:00.000Z" class="mono mt-0.5 block text-[12.5px] text-ink-2">2026-12-04 08:00</time><div class="mt-0.5 text-[12px] text-ink-4">1 天前</div></div></section></div></aside><div class="min-w-0"><div class="mx-auto max-w-[760px]"><div class="sticky top-0 z-20 -mx-2 hidden bg-bg/95 px-2 py-1.5 backdrop-blur lg:block 2xl:hidden"><button type="button" class="-ml-1.5 inline-flex h-8 shrink-0 items-center gap-1.5 self-start rounded-full px-1.5 text-[13px] text-ink-3 transition-colors hover:text-ink"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"></path></svg> 返回</button></div><article class="pb-6 pt-3 lg:pt-2 2xl:pt-1"><div class="flex flex-wrap items-center gap-x-1.5 gap-y-1 text-[13px] text-ink-3 2xl:hidden mb-3"><span class="font-semibold text-ink-2">CERT-FR</span><span>·</span><time dateTime="2026-12-04T00:00:00.000Z" class="mono">2026-12-04 08:00</time><span>· <!-- -->1 天前</span><span class="ml-1 lg:hidden"><span title="AI 评分 28/100" aria-label="AI 评分 28 分" class="inline-flex h-[20px] shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full px-2 ring-1 ring-inset text-ink-4 ring-line-soft"><span class="text-[11px] font-medium leading-none opacity-80">AI 评分</span><span class="h-2.5 w-px bg-current opacity-25" aria-hidden="true"></span><span class="mono text-[12.5px] font-bold leading-none tabular-nums">28</span></span></span></div><h1 data-page-title="" class="text-[26px] font-bold leading-[1.38] tracking-[-0.01em] text-ink lg:text-[32px] lg:leading-[1.34] xl:text-[36px] xl:leading-[1.3]">Ubuntu Linux 内核漏洞汇总：涵盖 CVE-2020-25675 至 CVE-2026-99999 等多个漏洞</h1><p class="mt-2.5 text-[14px] leading-relaxed text-ink-4">Multiples vulnérabilités dans le noyau Linux d&#x27;Ubuntu (04 décembre 2026)</p><section class="mt-7 xl:mt-8"><div class="mb-2 text-[12px] font-semibold text-accent">AI 导读</div><p class="text-[18px] leading-[1.7] text-ink xl:text-[20px] xl:leading-[1.7]">Ubuntu Linux 内核存在多个漏洞，涉及 CVE-2020-25675、CVE-2020-27751 至 CVE-2026-99999 等条目。</p></section><section class="mt-9 border-t border-line pt-4 xl:mt-10"><div class="mb-6 flex items-center justify-between gap-3"><span class="text-[12px] text-ink-4">正文 · 原文</span></div><div class="prose"><h2 id="sec-1">Solutions</h2><p>Se référer au bulletin de sécurité de l'éditeur pour l'obtention des correctifs (cf. section Documentation).</p><ul>
+          
+          
+            <li>
+              <p>Bulletin de sécurité Ubuntu LSN-0123-1 du 30 novembre 2026</p>
+              <a href="https://ubuntu.com/security/notices/LSN-0123-1">https://ubuntu.com/security/notices/LSN-0123-1</a>
+            </li>
+          
+            <li>
+              <p>Bulletin de sécurité Ubuntu USN-9283-1 du 01 décembre 2026</p>
+              <a href="https://ubuntu.com/security/notices/USN-9283-1">https://ubuntu.com/security/notices/USN-9283-1</a>
+            </li>
+          
+            <li>
+              <p>Bulletin de sécurité Ubuntu USN-9314-1 du 01 décembre 2026</p>
+              <a href="https://ubuntu.com/security/notices/USN-9314-1">https://ubuntu.com/security/notices/USN-9314-1</a>
+            </li>
+          
+            <li>
+              <p>Bulletin de sécurité Ubuntu USN-9469-1 du 03 décembre 2026</p>
+              <a href="https://ubuntu.com/security/notices/USN-9469-1">https://ubuntu.com/security/notices/USN-9469-1</a>
+            </li>
+          
+            <li>
+              <p>Bulletin de sécurité Ubuntu USN-9527-1 du 04 décembre 2026</p>
+              <a href="https://ubuntu.com/security/notices/USN-9527-1">https://ubuntu.com/security/notices/USN-9527-1</a>
+            </li>
+          
+
+          
+          
+
+          
+            <li>
+              <p>Référence CVE CVE-2020-25675</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2020-25675">https://www.cve.org/CVERecord?id=CVE-2020-25675</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2020-27751</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2020-27751">https://www.cve.org/CVERecord?id=CVE-2020-27751</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2020-27757</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2020-27757">https://www.cve.org/CVERecord?id=CVE-2020-27757</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2021-3640</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2021-3640">https://www.cve.org/CVERecord?id=CVE-2021-3640</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2021-47142</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2021-47142">https://www.cve.org/CVERecord?id=CVE-2021-47142</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2021-47145</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2021-47145">https://www.cve.org/CVERecord?id=CVE-2021-47145</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2021-47254</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2021-47254">https://www.cve.org/CVERecord?id=CVE-2021-47254</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2022-23467</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2022-23467">https://www.cve.org/CVERecord?id=CVE-2022-23467</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2022-2590</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2022-2590">https://www.cve.org/CVERecord?id=CVE-2022-2590</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2022-29021</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2022-29021">https://www.cve.org/CVERecord?id=CVE-2022-29021</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2022-29022</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2022-29022">https://www.cve.org/CVERecord?id=CVE-2022-29022</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2022-29023</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2022-29023">https://www.cve.org/CVERecord?id=CVE-2022-29023</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2022-49058</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2022-49058">https://www.cve.org/CVERecord?id=CVE-2022-49058</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2022-49111</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2022-49111">https://www.cve.org/CVERecord?id=CVE-2022-49111</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2022-49114</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2022-49114">https://www.cve.org/CVERecord?id=CVE-2022-49114</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2022-49170</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2022-49170">https://www.cve.org/CVERecord?id=CVE-2022-49170</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2023-52676</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2023-52676">https://www.cve.org/CVERecord?id=CVE-2023-52676</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2023-53673</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2023-53673">https://www.cve.org/CVERecord?id=CVE-2023-53673</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2024-49568</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2024-49568">https://www.cve.org/CVERecord?id=CVE-2024-49568</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2024-50047</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2024-50047">https://www.cve.org/CVERecord?id=CVE-2024-50047</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2024-56616</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2024-56616">https://www.cve.org/CVERecord?id=CVE-2024-56616</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2025-22039</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2025-22039">https://www.cve.org/CVERecord?id=CVE-2025-22039</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2025-32776</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2025-32776">https://www.cve.org/CVERecord?id=CVE-2025-32776</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2025-37778</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2025-37778">https://www.cve.org/CVERecord?id=CVE-2025-37778</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2025-37964</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2025-37964">https://www.cve.org/CVERecord?id=CVE-2025-37964</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2025-38248</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2025-38248">https://www.cve.org/CVERecord?id=CVE-2025-38248</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2025-38604</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2025-38604">https://www.cve.org/CVERecord?id=CVE-2025-38604</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2025-38617</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2025-38617">https://www.cve.org/CVERecord?id=CVE-2025-38617</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2025-39730</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2025-39730">https://www.cve.org/CVERecord?id=CVE-2025-39730</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2025-39743</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2025-39743">https://www.cve.org/CVERecord?id=CVE-2025-39743</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2025-39806</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2025-39806">https://www.cve.org/CVERecord?id=CVE-2025-39806</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2025-39824</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2025-39824">https://www.cve.org/CVERecord?id=CVE-2025-39824</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2025-39931</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2025-39931">https://www.cve.org/CVERecord?id=CVE-2025-39931</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2025-39943</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2025-39943">https://www.cve.org/CVERecord?id=CVE-2025-39943</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2025-39977</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2025-39977">https://www.cve.org/CVERecord?id=CVE-2025-39977</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2025-39982</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2025-39982">https://www.cve.org/CVERecord?id=CVE-2025-39982</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2025-40081</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2025-40081">https://www.cve.org/CVERecord?id=CVE-2025-40081</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2025-40111</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2025-40111">https://www.cve.org/CVERecord?id=CVE-2025-40111</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2025-40159</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2025-40159">https://www.cve.org/CVERecord?id=CVE-2025-40159</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2025-40167</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2025-40167">https://www.cve.org/CVERecord?id=CVE-2025-40167</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2025-40176</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2025-40176">https://www.cve.org/CVERecord?id=CVE-2025-40176</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2025-40269</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2025-40269">https://www.cve.org/CVERecord?id=CVE-2025-40269</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2025-40273</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2025-40273">https://www.cve.org/CVERecord?id=CVE-2025-40273</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2025-40277</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2025-40277">https://www.cve.org/CVERecord?id=CVE-2025-40277</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2025-40309</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2025-40309">https://www.cve.org/CVERecord?id=CVE-2025-40309</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2025-40318</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2025-40318">https://www.cve.org/CVERecord?id=CVE-2025-40318</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2025-55005</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2025-55005">https://www.cve.org/CVERecord?id=CVE-2025-55005</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2025-66628</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2025-66628">https://www.cve.org/CVERecord?id=CVE-2025-66628</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2025-68192</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2025-68192">https://www.cve.org/CVERecord?id=CVE-2025-68192</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2025-68284</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2025-68284">https://www.cve.org/CVERecord?id=CVE-2025-68284</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2025-68469</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2025-68469">https://www.cve.org/CVERecord?id=CVE-2025-68469</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2025-68741</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2025-68741">https://www.cve.org/CVERecord?id=CVE-2025-68741</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2025-68819</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2025-68819">https://www.cve.org/CVERecord?id=CVE-2025-68819</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2025-71068</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2025-71068">https://www.cve.org/CVERecord?id=CVE-2025-71068</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2025-71082</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2025-71082">https://www.cve.org/CVERecord?id=CVE-2025-71082</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2025-71089</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2025-71089">https://www.cve.org/CVERecord?id=CVE-2025-71089</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2025-71162</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2025-71162">https://www.cve.org/CVERecord?id=CVE-2025-71162</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-106571</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-106571">https://www.cve.org/CVERecord?id=CVE-2026-106571</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-106572</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-106572">https://www.cve.org/CVERecord?id=CVE-2026-106572</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-106573</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-106573">https://www.cve.org/CVERecord?id=CVE-2026-106573</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-106574</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-106574">https://www.cve.org/CVERecord?id=CVE-2026-106574</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-106575</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-106575">https://www.cve.org/CVERecord?id=CVE-2026-106575</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-106576</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-106576">https://www.cve.org/CVERecord?id=CVE-2026-106576</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-106577</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-106577">https://www.cve.org/CVERecord?id=CVE-2026-106577</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-106578</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-106578">https://www.cve.org/CVERecord?id=CVE-2026-106578</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-106579</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-106579">https://www.cve.org/CVERecord?id=CVE-2026-106579</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-106580</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-106580">https://www.cve.org/CVERecord?id=CVE-2026-106580</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-107208</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-107208">https://www.cve.org/CVERecord?id=CVE-2026-107208</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-107209</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-107209">https://www.cve.org/CVERecord?id=CVE-2026-107209</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-107210</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-107210">https://www.cve.org/CVERecord?id=CVE-2026-107210</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-23074</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-23074">https://www.cve.org/CVERecord?id=CVE-2026-23074</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-23105</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-23105">https://www.cve.org/CVERecord?id=CVE-2026-23105</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-23209</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-23209">https://www.cve.org/CVERecord?id=CVE-2026-23209</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-23216</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-23216">https://www.cve.org/CVERecord?id=CVE-2026-23216</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-23874</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-23874">https://www.cve.org/CVERecord?id=CVE-2026-23874</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-25966</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-25966">https://www.cve.org/CVERecord?id=CVE-2026-25966</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-25971</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-25971">https://www.cve.org/CVERecord?id=CVE-2026-25971</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-25985</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-25985">https://www.cve.org/CVERecord?id=CVE-2026-25985</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-25989</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-25989">https://www.cve.org/CVERecord?id=CVE-2026-25989</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-26983</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-26983">https://www.cve.org/CVERecord?id=CVE-2026-26983</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-28494</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-28494">https://www.cve.org/CVERecord?id=CVE-2026-28494</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-28686</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-28686">https://www.cve.org/CVERecord?id=CVE-2026-28686</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-28687</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-28687">https://www.cve.org/CVERecord?id=CVE-2026-28687</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-28689</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-28689">https://www.cve.org/CVERecord?id=CVE-2026-28689</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-31504</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-31504">https://www.cve.org/CVERecord?id=CVE-2026-31504</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-31709</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-31709">https://www.cve.org/CVERecord?id=CVE-2026-31709</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-31712</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-31712">https://www.cve.org/CVERecord?id=CVE-2026-31712</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-31772</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-31772">https://www.cve.org/CVERecord?id=CVE-2026-31772</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-33899</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-33899">https://www.cve.org/CVERecord?id=CVE-2026-33899</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-33901</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-33901">https://www.cve.org/CVERecord?id=CVE-2026-33901</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-33902</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-33902">https://www.cve.org/CVERecord?id=CVE-2026-33902</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-33908</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-33908">https://www.cve.org/CVERecord?id=CVE-2026-33908</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-40169</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-40169">https://www.cve.org/CVERecord?id=CVE-2026-40169</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-40183</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-40183">https://www.cve.org/CVERecord?id=CVE-2026-40183</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-42050</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-42050">https://www.cve.org/CVERecord?id=CVE-2026-42050</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-42326</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-42326">https://www.cve.org/CVERecord?id=CVE-2026-42326</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-43490</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-43490">https://www.cve.org/CVERecord?id=CVE-2026-43490</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-43502</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-43502">https://www.cve.org/CVERecord?id=CVE-2026-43502</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-45031</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-45031">https://www.cve.org/CVERecord?id=CVE-2026-45031</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-45358</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-45358">https://www.cve.org/CVERecord?id=CVE-2026-45358</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-45359</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-45359">https://www.cve.org/CVERecord?id=CVE-2026-45359</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-45624</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-45624">https://www.cve.org/CVERecord?id=CVE-2026-45624</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-45664</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-45664">https://www.cve.org/CVERecord?id=CVE-2026-45664</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-46119</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-46119">https://www.cve.org/CVERecord?id=CVE-2026-46119</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-46135</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-46135">https://www.cve.org/CVERecord?id=CVE-2026-46135</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-46242</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-46242">https://www.cve.org/CVERecord?id=CVE-2026-46242</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-46320</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-46320">https://www.cve.org/CVERecord?id=CVE-2026-46320</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-46520</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-46520">https://www.cve.org/CVERecord?id=CVE-2026-46520</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-46521</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-46521">https://www.cve.org/CVERecord?id=CVE-2026-46521</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-46522</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-46522">https://www.cve.org/CVERecord?id=CVE-2026-46522</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-46523</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-46523">https://www.cve.org/CVERecord?id=CVE-2026-46523</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-46557</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-46557">https://www.cve.org/CVERecord?id=CVE-2026-46557</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-46559</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-46559">https://www.cve.org/CVERecord?id=CVE-2026-46559</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-48724</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-48724">https://www.cve.org/CVERecord?id=CVE-2026-48724</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-48733</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-48733">https://www.cve.org/CVERecord?id=CVE-2026-48733</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-48734</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-48734">https://www.cve.org/CVERecord?id=CVE-2026-48734</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-48994</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-48994">https://www.cve.org/CVERecord?id=CVE-2026-48994</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-49218</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-49218">https://www.cve.org/CVERecord?id=CVE-2026-49218</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-49219</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-49219">https://www.cve.org/CVERecord?id=CVE-2026-49219</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-52909</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-52909">https://www.cve.org/CVERecord?id=CVE-2026-52909</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-52910</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-52910">https://www.cve.org/CVERecord?id=CVE-2026-52910</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-52993</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-52993">https://www.cve.org/CVERecord?id=CVE-2026-52993</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-53175</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-53175">https://www.cve.org/CVERecord?id=CVE-2026-53175</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-53250</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-53250">https://www.cve.org/CVERecord?id=CVE-2026-53250</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-53260</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-53260">https://www.cve.org/CVERecord?id=CVE-2026-53260</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-53460</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-53460">https://www.cve.org/CVERecord?id=CVE-2026-53460</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-53461</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-53461">https://www.cve.org/CVERecord?id=CVE-2026-53461</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-53463</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-53463">https://www.cve.org/CVERecord?id=CVE-2026-53463</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-53464</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-53464">https://www.cve.org/CVERecord?id=CVE-2026-53464</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-53465</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-53465">https://www.cve.org/CVERecord?id=CVE-2026-53465</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-53466</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-53466">https://www.cve.org/CVERecord?id=CVE-2026-53466</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-53467</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-53467">https://www.cve.org/CVERecord?id=CVE-2026-53467</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-55510</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-55510">https://www.cve.org/CVERecord?id=CVE-2026-55510</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-55577</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-55577">https://www.cve.org/CVERecord?id=CVE-2026-55577</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-55594</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-55594">https://www.cve.org/CVERecord?id=CVE-2026-55594</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-55595</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-55595">https://www.cve.org/CVERecord?id=CVE-2026-55595</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-55597</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-55597">https://www.cve.org/CVERecord?id=CVE-2026-55597</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-55628</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-55628">https://www.cve.org/CVERecord?id=CVE-2026-55628</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-56363</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-56363">https://www.cve.org/CVERecord?id=CVE-2026-56363</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-56365</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-56365">https://www.cve.org/CVERecord?id=CVE-2026-56365</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-56372</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-56372">https://www.cve.org/CVERecord?id=CVE-2026-56372</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-56374</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-56374">https://www.cve.org/CVERecord?id=CVE-2026-56374</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-56376</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-56376">https://www.cve.org/CVERecord?id=CVE-2026-56376</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-56377</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-56377">https://www.cve.org/CVERecord?id=CVE-2026-56377</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-61464</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-61464">https://www.cve.org/CVERecord?id=CVE-2026-61464</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-61858</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-61858">https://www.cve.org/CVERecord?id=CVE-2026-61858</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-61859</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-61859">https://www.cve.org/CVERecord?id=CVE-2026-61859</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-61860</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-61860">https://www.cve.org/CVERecord?id=CVE-2026-61860</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-61861</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-61861">https://www.cve.org/CVERecord?id=CVE-2026-61861</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-61867</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-61867">https://www.cve.org/CVERecord?id=CVE-2026-61867</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-61868</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-61868">https://www.cve.org/CVERecord?id=CVE-2026-61868</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-61869</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-61869">https://www.cve.org/CVERecord?id=CVE-2026-61869</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-61871</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-61871">https://www.cve.org/CVERecord?id=CVE-2026-61871</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-61872</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-61872">https://www.cve.org/CVERecord?id=CVE-2026-61872</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-62343</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-62343">https://www.cve.org/CVERecord?id=CVE-2026-62343</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-62363</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-62363">https://www.cve.org/CVERecord?id=CVE-2026-62363</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-63801</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-63801">https://www.cve.org/CVERecord?id=CVE-2026-63801</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-64531</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-64531">https://www.cve.org/CVERecord?id=CVE-2026-64531</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-64685</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-64685">https://www.cve.org/CVERecord?id=CVE-2026-64685</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-66011</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-66011">https://www.cve.org/CVERecord?id=CVE-2026-66011</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-68117</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-68117">https://www.cve.org/CVERecord?id=CVE-2026-68117</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-68189</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-68189">https://www.cve.org/CVERecord?id=CVE-2026-68189</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-68196</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-68196">https://www.cve.org/CVERecord?id=CVE-2026-68196</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-68198</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-68198">https://www.cve.org/CVERecord?id=CVE-2026-68198</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-68201</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-68201">https://www.cve.org/CVERecord?id=CVE-2026-68201</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-68236</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-68236">https://www.cve.org/CVERecord?id=CVE-2026-68236</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-68284</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-68284">https://www.cve.org/CVERecord?id=CVE-2026-68284</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-68393</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-68393">https://www.cve.org/CVERecord?id=CVE-2026-68393</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-68451</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-68451">https://www.cve.org/CVERecord?id=CVE-2026-68451</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-74350</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-74350">https://www.cve.org/CVERecord?id=CVE-2026-74350</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-74378</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-74378">https://www.cve.org/CVERecord?id=CVE-2026-74378</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-74394</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-74394">https://www.cve.org/CVERecord?id=CVE-2026-74394</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-74446</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-74446">https://www.cve.org/CVERecord?id=CVE-2026-74446</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-74465</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-74465">https://www.cve.org/CVERecord?id=CVE-2026-74465</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-74470</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-74470">https://www.cve.org/CVERecord?id=CVE-2026-74470</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-80681</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-80681">https://www.cve.org/CVERecord?id=CVE-2026-80681</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-80691</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-80691">https://www.cve.org/CVERecord?id=CVE-2026-80691</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-80702</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-80702">https://www.cve.org/CVERecord?id=CVE-2026-80702</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-80710</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-80710">https://www.cve.org/CVERecord?id=CVE-2026-80710</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-80716</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-80716">https://www.cve.org/CVERecord?id=CVE-2026-80716</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-80718</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-80718">https://www.cve.org/CVERecord?id=CVE-2026-80718</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-86420</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-86420">https://www.cve.org/CVERecord?id=CVE-2026-86420</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-86421</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-86421">https://www.cve.org/CVERecord?id=CVE-2026-86421</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-86423</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-86423">https://www.cve.org/CVERecord?id=CVE-2026-86423</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-86424</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-86424">https://www.cve.org/CVERecord?id=CVE-2026-86424</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-86425</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-86425">https://www.cve.org/CVERecord?id=CVE-2026-86425</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-98432</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-98432">https://www.cve.org/CVERecord?id=CVE-2026-98432</a>
+            </li>
+          
+            <li>
+              <p>Référence CVE CVE-2026-99999</p>
+              <a href="https://www.cve.org/CVERecord?id=CVE-2026-99999">https://www.cve.org/CVERecord?id=CVE-2026-99999</a>
+            </li>
+          
+        </ul></div></section><p class="mt-8 text-[13px] text-ink-4">来源：<a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1678/" target="_blank" rel="noopener noreferrer" class="text-ink-3 hover:text-accent">CERT-FR</a><span> · <!-- -->cert.cyber.gouv.fr</span></p><div class="mt-4 flex flex-wrap gap-1.5 lg:hidden"><a class="chip" href="/dailyinfo/topics/ubuntu" data-discover="true">Ubuntu / Canonical</a><a class="chip" href="/dailyinfo/topics/kernel" data-discover="true">内核与系统</a><a class="chip" href="/dailyinfo/topics/vuln" data-discover="true">漏洞披露</a><a class="chip" href="/dailyinfo/all?tag=%E6%BC%8F%E6%B4%9E" data-discover="true">#<!-- -->漏洞</a><a class="chip" href="/dailyinfo/all?tag=%E8%A1%A5%E4%B8%81" data-discover="true">#<!-- -->补丁</a><a class="chip" href="/dailyinfo/all?tag=%E6%B1%87%E6%80%BB" data-discover="true">#<!-- -->汇总</a><a class="chip" href="/dailyinfo/all?tag=%E5%86%85%E6%A0%B8" data-discover="true">#<!-- -->内核</a><a class="chip" href="/dailyinfo/all?tag=Ubuntu" data-discover="true">#<!-- -->Ubuntu</a></div></article></div></div><aside class="hidden lg:block"><div class="scrollbar-thin sticky top-6 ml-auto flex max-h-[calc(100vh-3rem)] max-w-[260px] flex-col space-y-8 overflow-y-auto "><div class="flex items-center gap-1"><a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1678/" target="_blank" rel="noopener noreferrer" class="inline-flex h-8 flex-1 items-center justify-center gap-1.5 rounded-full border border-line-strong bg-surface px-3.5 text-[12.5px] font-medium text-ink-2 transition-colors hover:border-ink-4 hover:text-ink">打开原文<!-- --> <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9"></path><path d="M19 14v5a1 1 0 01-1 1H5a1 1 0 01-1-1V6a1 1 0 011-1h5"></path></svg></a><button type="button" aria-pressed="false" aria-label="收藏" title="收藏" style="width:32px;height:32px" class="relative z-10 inline-flex shrink-0 items-center justify-center rounded-control transition-colors duration-150 text-ink-4 hover:bg-bg-sunk hover:text-ink-2 size-[26px]"><span class="flex "><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5h12v17l-6-4-6 4z" fill="none"></path></svg></span></button><div class="relative"><button type="button" aria-label="更多操作" title="更多操作" aria-haspopup="menu" aria-expanded="false" class="inline-flex size-8 items-center justify-center rounded-control transition-colors text-ink-3 hover:bg-bg-sunk hover:text-ink"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button></div></div><section class="border-t border-line pt-3.5 "><h2 class="text-[12px] font-semibold text-ink-3">AI 评分</h2><div class="mt-2.5 "><div class="flex items-center gap-2"><span title="AI 评分 28/100" aria-label="AI 评分 28 分" class="inline-flex h-[20px] shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full px-2 ring-1 ring-inset text-ink-4 ring-line-soft"><span class="text-[11px] font-medium leading-none opacity-80">AI 评分</span><span class="h-2.5 w-px bg-current opacity-25" aria-hidden="true"></span><span class="mono text-[12.5px] font-bold leading-none tabular-nums">28</span></span></div></div></section><section class="border-t border-line pt-3.5 "><h2 class="text-[12px] font-semibold text-ink-3">主题</h2><div class="mt-2.5 "><div class="flex flex-wrap gap-1.5"><a class="chip" href="/dailyinfo/topics/ubuntu" data-discover="true">Ubuntu / Canonical</a><a class="chip" href="/dailyinfo/topics/kernel" data-discover="true">内核与系统</a><a class="chip" href="/dailyinfo/topics/vuln" data-discover="true">漏洞披露</a></div></div></section><section class="border-t border-line pt-3.5 "><h2 class="text-[12px] font-semibold text-ink-3">标签</h2><div class="mt-2.5 "><div class="flex flex-wrap gap-1.5"><a class="chip" href="/dailyinfo/all?tag=%E6%BC%8F%E6%B4%9E" data-discover="true">#<!-- -->漏洞</a><a class="chip" href="/dailyinfo/all?tag=%E8%A1%A5%E4%B8%81" data-discover="true">#<!-- -->补丁</a><a class="chip" href="/dailyinfo/all?tag=%E6%B1%87%E6%80%BB" data-discover="true">#<!-- -->汇总</a><a class="chip" href="/dailyinfo/all?tag=%E5%86%85%E6%A0%B8" data-discover="true">#<!-- -->内核</a><a class="chip" href="/dailyinfo/all?tag=Ubuntu" data-discover="true">#<!-- -->Ubuntu</a></div></div></section><div class="flex min-h-0 flex-col space-y-8 2xl:hidden"></div></div></aside></div><nav aria-label="阅读工具" class="fixed inset-x-0 bottom-0 z-40 bg-surface/90 pb-[env(safe-area-inset-bottom)] pl-[env(safe-area-inset-left)] pr-[env(safe-area-inset-right)] shadow-[0_-1px_0_var(--line)] backdrop-blur-xl backdrop-saturate-150 transition-transform duration-300 ease-[var(--ease-out-quart)] lg:hidden "><div class="mx-auto grid h-[50px] max-w-[640px] grid-cols-3"><button type="button" aria-pressed="false" class="flex flex-col items-center justify-center gap-[2px] text-[10.5px] transition-colors active:opacity-50 disabled:opacity-40 text-ink-3"><span class="flex "><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5h12v17l-6-4-6 4z" fill="none"></path></svg></span>收藏</button><button type="button" class="flex flex-col items-center justify-center gap-[2px] text-[10.5px] transition-colors active:opacity-50 disabled:opacity-40 text-ink-3"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5.5" r="2.5"></circle><circle cx="6" cy="12" r="2.5"></circle><circle cx="18" cy="18.5" r="2.5"></circle><path d="M8.2 10.8l7.6-4.1M8.2 13.2l7.6 4.1"></path></svg>分享</button><a href="https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1678/" target="_blank" rel="noopener noreferrer" class="flex flex-col items-center justify-center gap-[2px] text-[10.5px] transition-colors active:opacity-50 disabled:opacity-40 text-ink-3"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9"></path><path d="M19 14v5a1 1 0 01-1 1H5a1 1 0 01-1-1V6a1 1 0 011-1h5"></path></svg>原文</a></div></nav></div></div></main><button type="button" aria-label="回到顶部" class="fixed bottom-6 right-6 z-30 hidden size-11 items-center justify-center rounded-full border border-line bg-surface text-ink-2 shadow-[var(--shadow-soft)] transition-all duration-200 hover:text-ink lg:flex pointer-events-none translate-y-2 opacity-0"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"></path></svg></button></div><script>((storageKey, restoreKey) => {
+		if (!window.history.state || !window.history.state.key) {
+			let key = Math.random().toString(32).slice(2);
+			window.history.replaceState({ key }, "");
+		}
+		try {
+			let storedY = JSON.parse(sessionStorage.getItem(storageKey) || "{}")[restoreKey || window.history.state.key];
+			if (typeof storedY === "number") window.scrollTo(0, storedY);
+		} catch (error) {
+			console.error(error);
+			sessionStorage.removeItem(storageKey);
+		}
+	})("react-router-scroll-positions", null)</script><script>window.__reactRouterContext = {"basename":"/dailyinfo/","future":{"unstable_enableNodeReadableStream":false,"unstable_optimizeDeps":false},"routeDiscovery":{"mode":"initial"},"ssr":true,"isSpaMode":false};window.__reactRouterContext.stream = new ReadableStream({start(controller){window.__reactRouterContext.streamController = controller;}}).pipeThrough(new TextEncoderStream());</script><script type="module" async="">import "/dailyinfo/assets/manifest-596ca9be.js";
+import * as route0 from "/dailyinfo/assets/root-IRkV3UVH.js";
+import * as route1 from "/dailyinfo/assets/item-C0WkwujQ.js";
+  
+  window.__reactRouterRouteModules = {"root":route0,"routes/item":route1};
+
+import("/dailyinfo/assets/entry.client-D4Y8Cb0x.js");</script><!--$?--><template id="B:0"></template><!--/$--><script id="_R_">requestAnimationFrame(function(){$RT=performance.now()});</script><div hidden id="S:0"><script>window.__reactRouterContext.streamController.enqueue("[{\"_1\":2,\"_3\":-5,\"_4\":-5},\"loaderData\",{\"_5\":6,\"_7\":8},\"actionData\",\"errors\",\"root\",{\"_88\":89,\"_90\":-5},\"routes/item\",{\"_9\":10,\"_11\":12},\"item\",{\"_13\":14,\"_15\":16,\"_17\":18,\"_19\":20,\"_21\":-5,\"_22\":23,\"_24\":25,\"_26\":27,\"_28\":29,\"_30\":29,\"_31\":32,\"_33\":34,\"_35\":36,\"_37\":38,\"_39\":40,\"_41\":-5,\"_42\":-5,\"_43\":44,\"_45\":-5,\"_46\":47,\"_48\":49,\"_50\":51,\"_52\":53,\"_54\":38,\"_55\":56,\"_57\":-5,\"_58\":38,\"_59\":60},\"expiresAt\",1796431255000,\"id\",\"v69hsjf90lbrcm6965967bdbi\",\"title\",\"Ubuntu Linux 内核漏洞汇总：涵盖 CVE-2020-25675 至 CVE-2026-99999 等多个漏洞\",\"originalTitle\",\"Multiples vulnérabilités dans le noyau Linux d'Ubuntu (04 décembre 2026)\",\"summary\",\"Ubuntu Linux 内核存在多个漏洞，涉及 CVE-2020-25675、CVE-2020-27751 至 CVE-2026-99999 等条目。\",\"reason\",\"source\",{\"_65\":87},\"links\",{\"_60\":86},\"publishedAt\",\"2026-12-04T00:00:00.000Z\",\"discoveredAt\",\"2026-12-04T22:42:46.310Z\",\"timelineAt\",\"category\",\"vuln\",\"tags\",[81,82,83,84,85],\"score\",28,\"selected\",false,\"channel\",\"news\",\"story\",\"x\",\"readingMode\",\"full\",\"author\",\"body\",{\"_77\":-5,\"_60\":78,\"_79\":-5,\"_80\":38},\"outline\",[71],\"relatedStories\",[],\"topics\",[61,62,63],\"indexable\",\"markdownAvailable\",true,\"group\",\"hasTranslation\",\"bodyLanguage\",\"original\",{\"_64\":69,\"_65\":70},{\"_64\":67,\"_65\":68},{\"_64\":32,\"_65\":66},\"slug\",\"name\",\"漏洞披露\",\"kernel\",\"内核与系统\",\"ubuntu\",\"Ubuntu / Canonical\",{\"_13\":72,\"_73\":74,\"_75\":76},\"sec-1\",\"text\",\"Solutions\",\"level\",2,\"zh\",\"\u003ch2 id=\\\"sec-1\\\"\u003eSolutions\u003c/h2\u003e\u003cp\u003eSe référer au bulletin de sécurité de l'éditeur pour l'obtention des correctifs (cf. section Documentation).\u003c/p\u003e\u003cul\u003e\\n          \\n          \\n            \u003cli\u003e\\n              \u003cp\u003eBulletin de sécurité Ubuntu LSN-0123-1 du 30 novembre 2026\u003c/p\u003e\\n              \u003ca href=\\\"https://ubuntu.com/security/notices/LSN-0123-1\\\"\u003ehttps://ubuntu.com/security/notices/LSN-0123-1\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eBulletin de sécurité Ubuntu USN-9283-1 du 01 décembre 2026\u003c/p\u003e\\n              \u003ca href=\\\"https://ubuntu.com/security/notices/USN-9283-1\\\"\u003ehttps://ubuntu.com/security/notices/USN-9283-1\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eBulletin de sécurité Ubuntu USN-9314-1 du 01 décembre 2026\u003c/p\u003e\\n              \u003ca href=\\\"https://ubuntu.com/security/notices/USN-9314-1\\\"\u003ehttps://ubuntu.com/security/notices/USN-9314-1\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eBulletin de sécurité Ubuntu USN-9469-1 du 03 décembre 2026\u003c/p\u003e\\n              \u003ca href=\\\"https://ubuntu.com/security/notices/USN-9469-1\\\"\u003ehttps://ubuntu.com/security/notices/USN-9469-1\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eBulletin de sécurité Ubuntu USN-9527-1 du 04 décembre 2026\u003c/p\u003e\\n              \u003ca href=\\\"https://ubuntu.com/security/notices/USN-9527-1\\\"\u003ehttps://ubuntu.com/security/notices/USN-9527-1\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n\\n          \\n          \\n\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2020-25675\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2020-25675\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2020-25675\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2020-27751\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2020-27751\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2020-27751\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2020-27757\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2020-27757\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2020-27757\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2021-3640\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2021-3640\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2021-3640\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2021-47142\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2021-47142\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2021-47142\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2021-47145\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2021-47145\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2021-47145\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2021-47254\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2021-47254\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2021-47254\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2022-23467\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2022-23467\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2022-23467\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2022-2590\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2022-2590\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2022-2590\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2022-29021\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2022-29021\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2022-29021\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2022-29022\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2022-29022\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2022-29022\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2022-29023\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2022-29023\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2022-29023\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2022-49058\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2022-49058\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2022-49058\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2022-49111\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2022-49111\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2022-49111\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2022-49114\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2022-49114\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2022-49114\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2022-49170\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2022-49170\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2022-49170\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2023-52676\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2023-52676\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2023-52676\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2023-53673\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2023-53673\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2023-53673\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2024-49568\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2024-49568\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2024-49568\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2024-50047\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2024-50047\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2024-50047\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2024-56616\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2024-56616\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2024-56616\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2025-22039\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2025-22039\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2025-22039\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2025-32776\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2025-32776\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2025-32776\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2025-37778\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2025-37778\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2025-37778\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2025-37964\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2025-37964\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2025-37964\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2025-38248\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2025-38248\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2025-38248\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2025-38604\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2025-38604\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2025-38604\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2025-38617\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2025-38617\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2025-38617\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2025-39730\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2025-39730\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2025-39730\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2025-39743\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2025-39743\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2025-39743\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2025-39806\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2025-39806\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2025-39806\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2025-39824\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2025-39824\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2025-39824\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2025-39931\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2025-39931\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2025-39931\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2025-39943\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2025-39943\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2025-39943\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2025-39977\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2025-39977\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2025-39977\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2025-39982\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2025-39982\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2025-39982\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2025-40081\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2025-40081\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2025-40081\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2025-40111\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2025-40111\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2025-40111\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2025-40159\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2025-40159\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2025-40159\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2025-40167\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2025-40167\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2025-40167\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2025-40176\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2025-40176\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2025-40176\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2025-40269\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2025-40269\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2025-40269\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2025-40273\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2025-40273\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2025-40273\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2025-40277\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2025-40277\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2025-40277\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2025-40309\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2025-40309\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2025-40309\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2025-40318\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2025-40318\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2025-40318\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2025-55005\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2025-55005\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2025-55005\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2025-66628\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2025-66628\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2025-66628\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2025-68192\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2025-68192\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2025-68192\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2025-68284\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2025-68284\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2025-68284\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2025-68469\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2025-68469\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2025-68469\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2025-68741\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2025-68741\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2025-68741\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2025-68819\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2025-68819\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2025-68819\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2025-71068\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2025-71068\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2025-71068\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2025-71082\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2025-71082\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2025-71082\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2025-71089\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2025-71089\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2025-71089\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2025-71162\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2025-71162\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2025-71162\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-106571\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-106571\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-106571\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-106572\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-106572\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-106572\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-106573\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-106573\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-106573\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-106574\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-106574\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-106574\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-106575\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-106575\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-106575\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-106576\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-106576\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-106576\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-106577\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-106577\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-106577\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-106578\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-106578\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-106578\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-106579\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-106579\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-106579\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-106580\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-106580\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-106580\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-107208\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-107208\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-107208\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-107209\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-107209\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-107209\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-107210\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-107210\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-107210\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-23074\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-23074\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-23074\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-23105\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-23105\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-23105\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-23209\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-23209\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-23209\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-23216\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-23216\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-23216\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-23874\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-23874\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-23874\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-25966\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-25966\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-25966\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-25971\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-25971\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-25971\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-25985\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-25985\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-25985\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-25989\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-25989\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-25989\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-26983\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-26983\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-26983\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-28494\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-28494\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-28494\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-28686\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-28686\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-28686\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-28687\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-28687\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-28687\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-28689\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-28689\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-28689\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-31504\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-31504\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-31504\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-31709\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-31709\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-31709\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-31712\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-31712\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-31712\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-31772\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-31772\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-31772\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-33899\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-33899\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-33899\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-33901\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-33901\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-33901\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-33902\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-33902\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-33902\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-33908\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-33908\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-33908\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-40169\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-40169\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-40169\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-40183\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-40183\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-40183\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-42050\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-42050\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-42050\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-42326\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-42326\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-42326\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-43490\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-43490\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-43490\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-43502\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-43502\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-43502\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-45031\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-45031\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-45031\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-45358\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-45358\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-45358\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-45359\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-45359\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-45359\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-45624\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-45624\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-45624\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-45664\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-45664\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-45664\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-46119\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-46119\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-46119\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-46135\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-46135\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-46135\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-46242\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-46242\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-46242\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-46320\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-46320\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-46320\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-46520\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-46520\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-46520\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-46521\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-46521\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-46521\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-46522\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-46522\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-46522\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-46523\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-46523\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-46523\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-46557\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-46557\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-46557\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-46559\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-46559\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-46559\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-48724\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-48724\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-48724\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-48733\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-48733\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-48733\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-48734\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-48734\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-48734\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-48994\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-48994\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-48994\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-49218\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-49218\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-49218\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-49219\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-49219\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-49219\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-52909\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-52909\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-52909\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-52910\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-52910\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-52910\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-52993\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-52993\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-52993\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-53175\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-53175\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-53175\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-53250\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-53250\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-53250\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-53260\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-53260\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-53260\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-53460\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-53460\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-53460\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-53461\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-53461\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-53461\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-53463\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-53463\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-53463\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-53464\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-53464\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-53464\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-53465\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-53465\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-53465\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-53466\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-53466\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-53466\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-53467\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-53467\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-53467\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-55510\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-55510\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-55510\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-55577\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-55577\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-55577\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-55594\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-55594\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-55594\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-55595\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-55595\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-55595\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-55597\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-55597\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-55597\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-55628\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-55628\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-55628\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-56363\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-56363\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-56363\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-56365\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-56365\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-56365\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-56372\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-56372\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-56372\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-56374\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-56374\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-56374\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-56376\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-56376\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-56376\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-56377\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-56377\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-56377\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-61464\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-61464\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-61464\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-61858\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-61858\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-61858\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-61859\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-61859\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-61859\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-61860\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-61860\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-61860\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-61861\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-61861\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-61861\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-61867\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-61867\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-61867\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-61868\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-61868\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-61868\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-61869\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-61869\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-61869\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-61871\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-61871\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-61871\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-61872\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-61872\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-61872\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-62343\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-62343\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-62343\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-62363\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-62363\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-62363\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-63801\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-63801\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-63801\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-64531\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-64531\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-64531\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-64685\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-64685\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-64685\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-66011\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-66011\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-66011\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-68117\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-68117\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-68117\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-68189\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-68189\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-68189\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-68196\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-68196\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-68196\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-68198\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-68198\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-68198\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-68201\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-68201\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-68201\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-68236\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-68236\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-68236\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-68284\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-68284\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-68284\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-68393\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-68393\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-68393\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-68451\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-68451\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-68451\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-74350\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-74350\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-74350\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-74378\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-74378\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-74378\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-74394\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-74394\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-74394\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-74446\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-74446\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-74446\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-74465\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-74465\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-74465\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-74470\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-74470\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-74470\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-80681\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-80681\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-80681\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-80691\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-80691\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-80691\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-80702\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-80702\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-80702\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-80710\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-80710\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-80710\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-80716\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-80716\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-80716\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-80718\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-80718\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-80718\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-86420\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-86420\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-86420\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-86421\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-86421\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-86421\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-86423\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-86423\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-86423\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-86424\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-86424\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-86424\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-86425\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-86425\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-86425\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-98432\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-98432\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-98432\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n            \u003cli\u003e\\n              \u003cp\u003eRéférence CVE CVE-2026-99999\u003c/p\u003e\\n              \u003ca href=\\\"https://www.cve.org/CVERecord?id=CVE-2026-99999\\\"\u003ehttps://www.cve.org/CVERecord?id=CVE-2026-99999\u003c/a\u003e\\n            \u003c/li\u003e\\n          \\n        \u003c/ul\u003e\",\"zhKind\",\"complete\",\"漏洞\",\"补丁\",\"汇总\",\"内核\",\"Ubuntu\",\"https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1678/\",\"CERT-FR\",\"changelogVersion\",\"2026-10-01T08:00\",\"release\"]\n");</script><!--$?--><template id="B:1"></template><!--/$--></div><script>$RB=[];$RV=function(a){$RT=performance.now();for(var b=0;b<a.length;b+=2){var c=a[b],e=a[b+1];null!==e.parentNode&&e.parentNode.removeChild(e);var f=c.parentNode;if(f){var g=c.previousSibling,h=0;do{if(c&&8===c.nodeType){var d=c.data;if("/$"===d||"/&"===d)if(0===h)break;else h--;else"$"!==d&&"$?"!==d&&"$~"!==d&&"$!"!==d&&"&"!==d||h++}d=c.nextSibling;f.removeChild(c);c=d}while(c);for(;e.firstChild;)f.insertBefore(e.firstChild,c);g.data="$";g._reactRetry&&requestAnimationFrame(g._reactRetry)}}a.length=0};
+$RC=function(a,b){if(b=document.getElementById(b))(a=document.getElementById(a))?(a.previousSibling.data="$~",$RB.push(a,b),2===$RB.length&&("number"!==typeof $RT?requestAnimationFrame($RV.bind(null,$RB)):(a=performance.now(),setTimeout($RV.bind(null,$RB),2300>a&&2E3<a?2300-a:$RT+300-a)))):b.parentNode.removeChild(b)};$RC("B:0","S:0")</script><div hidden id="S:1"><script>window.__reactRouterContext.streamController.close();</script></div><script>$RC("B:1","S:1")</script></body></html>

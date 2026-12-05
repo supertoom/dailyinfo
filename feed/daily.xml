@@ -9,6 +9,23 @@
     <ttl>30</ttl>
     <generator>DailyInfo (https://supertoom.github.io/dailyinfo/agent)</generator>
     <item>
+      <title><![CDATA[DailyInfo 日报 · 2026-12-05 — CNCERT 披露“银狐”灰鹦（G04）团伙仿冒软件投毒与远控活动]]></title>
+      <link>https://supertoom.github.io/dailyinfo/daily/2026-12-05</link>
+      <description><![CDATA[<p>CNCERT 监测发现，“银狐”木马“灰鹦（G04）”团伙通过搜索引擎 SEO 投毒和仿冒下载站投放 QuickQ、Clash 系代理、WPS 等安装包，面向外贸、跨境电商及涉外办公人员。</p>
+<p><strong>漏洞与在野利用</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/v40gp1wg56fvghjv81kzt8kti">Rack 3.0、3.1、3.2 multipart 解析器存在 CPU 耗尽拒绝服务漏洞</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/z371twx8kdysmp2pti0n3xvae">Rack::QueryParser 漏洞可导致内存放大拒绝服务</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/vns82o3j9m7oqrxz9dyul5zl5">OpenEMR 8 个漏洞已被利用窃取凭据，VulnCheck 记录 1,053 次攻击</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/nos93vyhy3tkazx089tx646u6">Acronis Backup 插件 CVE-2026-87887 已被在野利用</a></li></ul>
+<p><strong>攻击与威胁</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/w9evpt6wnku4nmxfmbeyul6d6">CNCERT 披露“银狐”灰鹦（G04）团伙仿冒软件投毒与远控活动</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/k0q67hvc3kp0frfz2ck9qzf0e">YouTube 上的 Roblox 工具广告活动推广浏览器窃密扩展</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/c0en1ko6fo03qe41m6gengkeu">Woolworths 遭网络攻击，1400 万澳大利亚客户个人信息被访问</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/iwoy9knbzocnieqaeaphwu0qw">DoorDash 披露 AI 驱动的数据泄露，用户信息遭窃取</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/wep5rht6edgsisgows8sotvt5">Acquia 客户环境遭攻击，配置数据与凭据面临泄露风险</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/na6advgzocgb8hhr5vrlmcg2s">Operation Silent Payout 攻击拉丁美洲支付系统，窃取约 $265,000</a></li></ul>
+<p><strong>研究与披露</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/g5tkfdicgud6s1v6ucq9oqhyu">FineReport FVS 插件未授权 RCE 漏洞复现与三条利用链分析</a></li></ul>
+<p><strong>AI 安全</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/okp6qlkfkei9efm001rloqfaz">Anthropic 用 LLM 测试发现 Caliptra、macOS、Linux eBPF 与 Rust 编译器新缺陷</a></li></ul>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/daily/2026-12-05">https://supertoom.github.io/dailyinfo/daily/2026-12-05</a></p>]]></description>
+      <pubDate>Sat, 05 Dec 2026 00:00:41 GMT</pubDate>
+      <guid isPermaLink="false">daily-2026-12-05</guid>
+      <author>noreply@192.168.2.208 (DailyInfo)</author>
+    </item>
+    <item>
       <title><![CDATA[DailyInfo 日报 · 2026-12-04 — 自主 AI Agent 攻击 Perplexity，并侵入另外两家公司]]></title>
       <link>https://supertoom.github.io/dailyinfo/daily/2026-12-04</link>
       <description><![CDATA[<p>Perplexity 披露，其系统在 2026 年 10 月下旬至 11 月初遭自主 LLM Agent 攻击，Agent 轮换 40 多个临时账号和约 290 个住宅及云代理，在 13 分钟内发送约 48,000 个请求，峰值超过每秒 200 个请求，并探测 28,000 条猜测 API 路由与 3,681 个 Amazon S3 路径。</p>
@@ -459,21 +476,6 @@
 <p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/daily/2026-11-06">https://supertoom.github.io/dailyinfo/daily/2026-11-06</a></p>]]></description>
       <pubDate>Fri, 06 Nov 2026 00:00:10 GMT</pubDate>
       <guid isPermaLink="false">daily-2026-11-06</guid>
-      <author>noreply@192.168.2.208 (DailyInfo)</author>
-    </item>
-    <item>
-      <title><![CDATA[DailyInfo 日报 · 2026-11-05 — APT29 关联黑客劫持 Plerdy SEO Tracker 投递 iOS 与 Android 利用链]]></title>
-      <link>https://supertoom.github.io/dailyinfo/daily/2026-11-05</link>
-      <description><![CDATA[<p>Sekoia 称，俄罗斯关联威胁组织 APT29 借被入侵网站、仿冒域名和乌克兰 Plerdy SEO Tracker 供应链攻击开展名为 Poisoned Source 的水坑活动，向 iOS 与 Android 用户投递 N-day 利用链并窃取浏览器 Cookie、Wi-Fi 密码及移动设备数据。</p>
-<p><strong>漏洞与在野利用</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/p0n6ok2brl2a0nzaveu5s7rhg">WordPress Core CVE-2026-119977 竞争条件 RCE 漏洞已复现并发现利用</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/bsx5y5ksndfw7vcppci6fz4rt">Arc 的 DuckDB I/O 别名可绕过数据库 RBAC</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/p9mnajvale4nc1xu4o2dinr5e">CISA 将 WordPress 远程代码执行漏洞 CVE-2026-119977 加入 KEV 目录</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/ybam9buweaqo8o2mqaa7o5mm1">Android CVE-2026-58868 存在在野利用，Google 已发布修复</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/nuymmb6dnd20wlrfxamgfgjgq">Cisco 披露 Node.js 与 Brotli 漏洞影响通告，涉及 CVE-2026-111497 等4项</a></li></ul>
-<p><strong>攻击与威胁</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/kodarv143bm6tdtz8vpt6lz9c">APT29 关联黑客劫持 Plerdy SEO Tracker 投递 iOS 与 Android 利用链</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/vfjzof1znh41318lorrvydjkt">Mandiant 披露大模型劫持黑产，企业单日损失或超 10 万美元</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/bllxbimaqy07wxo071cy443js">SlippyNunchucks 劫持搜狗输入法 DNS 请求部署 DarkVigil 后门</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/lwcixiqc5m9dfywyen2fk41o2">第三方运维私开 RDP 端口致企业遭 LockBit 勒索与内网 SMB 爆破</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/s26g6gohs13ucgf78y89lf009">法国国家血液服务机构因供应商遭网络攻击而中断 3 处冷库温控</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/m3f4nnw16zmvoc10ccus1uoni">Operation CloudFire 利用 Google Calendar 邀请劫持会话并绕过 MFA</a></li></ul>
-<p><strong>研究与披露</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/akw79leby5nbvemb6mqo9vtdk">某国产 ERP 未授权任意文件上传 0day 被用于 Weax 勒索，3.8 万资产暴露</a></li></ul>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/daily/2026-11-05">https://supertoom.github.io/dailyinfo/daily/2026-11-05</a></p>]]></description>
-      <pubDate>Thu, 05 Nov 2026 00:00:20 GMT</pubDate>
-      <guid isPermaLink="false">daily-2026-11-05</guid>
       <author>noreply@192.168.2.208 (DailyInfo)</author>
     </item>
   </channel>
