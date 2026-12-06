@@ -9,6 +9,21 @@
     <ttl>30</ttl>
     <generator>DailyInfo (https://supertoom.github.io/dailyinfo/agent)</generator>
     <item>
+      <title><![CDATA[DailyInfo 日报 · 2026-12-06 — Istio istiod 因无限制读取 JWKS 响应面临控制平面 DoS 漏洞]]></title>
+      <link>https://supertoom.github.io/dailyinfo/daily/2026-12-06</link>
+      <description><![CDATA[<p>Istio istiod 的 JWKS 解析器通过无限制的 io.ReadAll 读取远程 JWKS 与 OpenID discovery 响应，具备命名空间级 RequestAuthentication 创建或更新权限的攻击者可令其 OOMKilled 并进入 CrashLoopBackOff，阻断整个网格的配置分发。</p>
+<p><strong>漏洞与在野利用</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/txnhswhw1v2aukip1m19i0lt5">Istio istiod 因无限制读取 JWKS 响应面临控制平面 DoS 漏洞</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/aro45vhauxlqgm7nj7jqb7bjy">Istio 多集群 istiod 伪造 CLUSTER_ID 导致跨集群 TLS 私钥泄露</a></li></ul>
+<p><strong>攻击与威胁</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/d7l0twdtebrwajsu407mblemn">攻击者利用Veeam与OpenEMR共10个漏洞发起真实攻击</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/m0okkea4bga24seapl9vweegv">意大利商业间谍软件 UltraMob 借 Apple App Store 潜伏六个月</a></li></ul>
+<p><strong>研究与披露</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/sn29oiq94v4cpy82zdv5xjw68">GL.iNet 承认在 11 月事件响应中对客户路由器使用反向 Shell</a></li></ul>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/daily/2026-12-06">https://supertoom.github.io/dailyinfo/daily/2026-12-06</a></p>]]></description>
+      <pubDate>Sun, 06 Dec 2026 00:00:13 GMT</pubDate>
+      <guid isPermaLink="false">daily-2026-12-06</guid>
+      <author>noreply@192.168.2.208 (DailyInfo)</author>
+    </item>
+    <item>
       <title><![CDATA[DailyInfo 日报 · 2026-12-05 — CNCERT 披露“银狐”灰鹦（G04）团伙仿冒软件投毒与远控活动]]></title>
       <link>https://supertoom.github.io/dailyinfo/daily/2026-12-05</link>
       <description><![CDATA[<p>CNCERT 监测发现，“银狐”木马“灰鹦（G04）”团伙通过搜索引擎 SEO 投毒和仿冒下载站投放 QuickQ、Clash 系代理、WPS 等安装包，面向外贸、跨境电商及涉外办公人员。</p>
@@ -459,23 +474,6 @@
 <p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/daily/2026-11-07">https://supertoom.github.io/dailyinfo/daily/2026-11-07</a></p>]]></description>
       <pubDate>Sat, 07 Nov 2026 00:00:26 GMT</pubDate>
       <guid isPermaLink="false">daily-2026-11-07</guid>
-      <author>noreply@192.168.2.208 (DailyInfo)</author>
-    </item>
-    <item>
-      <title><![CDATA[DailyInfo 日报 · 2026-11-06 — OpenAI 使用 AI Agent 扫描 Linux 内核并发现 948 个本地提权漏洞]]></title>
-      <link>https://supertoom.github.io/dailyinfo/daily/2026-11-06</link>
-      <description><![CDATA[<p>OpenAI 使用尚未发布的网络安全模型和 AI Agent 流水线扫描 Linux 内核，在 10 天内发现、复现并利用 948 个独立本地提权漏洞，总花费 120万美元。</p>
-<p><strong>漏洞与在野利用</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/ytzdcdfugpd0nnciko21ou59j">Synology DSM 身份认证绕过漏洞 CVE-2026-13639 已复现并被勒索软件利用</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/sisdj0yaov9roze0fz616pp5i">Bitdefender 披露 Android GhostMap 漏洞，重启循环仅能通过恢复出厂设置解除</a></li></ul>
-<p><strong>攻击与威胁</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/zty74ssg50q1mndnvfzwhfqfu">Crédit Mutuel Arkéa 遭复杂网络攻击，约 1.33 亿美元疑遭窃取</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/iio02tqqqxbdf0qt1kdr6gjku">Load/Mine 利用 AI 模型仓库植入 GPU 挖矿后门，两波波及 31 个仓库</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/t64dzyrhwjxq4w3f17eo3t1l7">欧洲多国超市冷柜遭远程操控加热，Danfoss 旧固件漏洞被用于攻击</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/dxhu6zoooyev95kp3k297dewf">CrowdStrike 披露攻击者利用公开 PoC 快速武器化漏洞</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/wfjd5fodjznr45vhjx8weohr1">CERT-In 披露 Crafty Falcon 利用 ARTEX 等 AI 攻击工具攻击印度 BFSI，仿冒 ARTEX 镜像后门暴露 62 个控制台</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/xkdscbx30se27tz9zmlkauf28">Cathedral使用AI Agent在12小时内渗透Anthropic内部Slack及敏感系统</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/a55xwfne2cfqa93ovn0mflfxz">攻击者借 GitHub 分发仿冒 ChatGPT 与 Claude 应用，Yoba 恶意软件借 DLL sideloading 安装挖矿程序</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/k9m1aemrbm2gwfwjok8ooel6i">UNM Health 遭遇网络安全事件，关闭急诊资源并转移患者</a></li></ul>
-<p><strong>研究与披露</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/aeb809z3vyorh7x5j0588tlw3">Check Point Research 揭示 ChatGPT Lockdown Mode 绕过漏洞</a></li></ul>
-<p><strong>AI 安全</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/wlm5bqo3onughth3q45scdo59">OpenAI 使用 AI Agent 扫描 Linux 内核并发现 948 个本地提权漏洞</a></li></ul>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/daily/2026-11-06">https://supertoom.github.io/dailyinfo/daily/2026-11-06</a></p>]]></description>
-      <pubDate>Fri, 06 Nov 2026 00:00:10 GMT</pubDate>
-      <guid isPermaLink="false">daily-2026-11-06</guid>
       <author>noreply@192.168.2.208 (DailyInfo)</author>
     </item>
   </channel>
