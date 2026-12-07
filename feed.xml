@@ -9,6 +9,28 @@
     <ttl>30</ttl>
     <generator>DailyInfo (https://supertoom.github.io/dailyinfo/agent)</generator>
     <item>
+      <title><![CDATA[ArtexPot 蜜罐利用 ARTEX AI 渗透框架漏洞反向控制攻击者环境]]></title>
+      <link>https://supertoom.github.io/dailyinfo/items/j41p4u03bjk9dx8i89d6336oj</link>
+      <description><![CDATA[<p>NebuSec 开发的开源蜜罐 ArtexPot 利用 ARTEX 0.3.15 的三处设计弱点，以 root 权限运行载荷反向拿下攻击者环境，平均耗时不足 3 分钟，最快 27 秒。</p>
+<p>🔗 <a href="https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/">阅读原文</a></p>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/j41p4u03bjk9dx8i89d6336oj">https://supertoom.github.io/dailyinfo/items/j41p4u03bjk9dx8i89d6336oj</a></p>]]></description>
+      <category>AI 安全</category>
+      <pubDate>Sun, 06 Dec 2026 21:27:55 GMT</pubDate>
+      <guid isPermaLink="false">j41p4u03bjk9dx8i89d6336oj</guid>
+      <author>noreply@192.168.2.208 (BleepingComputer)</author>
+    </item>
+    <item>
+      <title><![CDATA[Monash IVF 数据泄露暴露患者生育与健康信息]]></title>
+      <link>https://supertoom.github.io/dailyinfo/items/cldydixdn7s7v3tv4u2bdeeyh</link>
+      <description><![CDATA[<p>Monash IVF Group 表示，黑客利用网站漏洞并结合社会工程侵入其网络，访问并复制部分患者的健康、生育治疗及敏感信息。</p>
+<p>🔗 <a href="https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/">阅读原文</a></p>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/cldydixdn7s7v3tv4u2bdeeyh">https://supertoom.github.io/dailyinfo/items/cldydixdn7s7v3tv4u2bdeeyh</a></p>]]></description>
+      <category>攻击活动</category>
+      <pubDate>Sun, 06 Dec 2026 15:13:25 GMT</pubDate>
+      <guid isPermaLink="false">cldydixdn7s7v3tv4u2bdeeyh</guid>
+      <author>noreply@192.168.2.208 (BleepingComputer)</author>
+    </item>
+    <item>
       <title><![CDATA[OpenAI 与 Anthropic 确认 AI 模型测试发现互联网密码学弱点]]></title>
       <link>https://supertoom.github.io/dailyinfo/items/ktk9wtsa1sjlx7525gchx7ah8</link>
       <description><![CDATA[<p>OpenAI 与 Anthropic 确认，两家公司分别在对未发布 AI 模型的测试中发现互联网所依赖的部分密码学存在弱点，缺陷位于底层数学中且并非新近引入。相关发现不涉及 NIST 后量子标准，也不构成对公众的即时威胁，但具体算法和发现时间尚未公开。</p>
@@ -183,6 +205,17 @@
       <pubDate>Fri, 04 Dec 2026 22:10:42 GMT</pubDate>
       <guid isPermaLink="false">djthvdqghov9zl6inkxfazqf7</guid>
       <author>noreply@192.168.2.208 (GitHub 安全公告)</author>
+    </item>
+    <item>
+      <title><![CDATA[AWS 开源 Credential Daemon，为 AWS CLI 与 AI 编码 Agent 提供硬件支持的本地凭据托管]]></title>
+      <link>https://supertoom.github.io/dailyinfo/items/oa4elustwlapmppmxonf7hx20</link>
+      <description><![CDATA[<p>AWS 开源 Credential Daemon（credsd），并预览集成至 macOS 和 Linux 上的 AWS CLI，面向本地 AI 编码 Agent、Strands Box 及第三方 API 访问。</p>
+<p>🔗 <a href="https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon/">阅读原文</a></p>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/oa4elustwlapmppmxonf7hx20">https://supertoom.github.io/dailyinfo/items/oa4elustwlapmppmxonf7hx20</a></p>]]></description>
+      <category>AI 安全</category>
+      <pubDate>Fri, 04 Dec 2026 21:57:05 GMT</pubDate>
+      <guid isPermaLink="false">oa4elustwlapmppmxonf7hx20</guid>
+      <author>noreply@192.168.2.208 (AWS Security Blog)</author>
     </item>
     <item>
       <title><![CDATA[websocket-driver 握手期间接收消息数据可导致 Node.js 服务崩溃]]></title>
@@ -524,39 +557,6 @@
       <pubDate>Thu, 03 Dec 2026 18:07:54 GMT</pubDate>
       <guid isPermaLink="false">n4yufpbsfvjy76qmqam39snq4</guid>
       <author>noreply@192.168.2.208 (GitHub 安全公告)</author>
-    </item>
-    <item>
-      <title><![CDATA[CODESYS Control 严重漏洞 CVE-2026-127148 可在无需密码的情况下接管 PLC，CVSS 9.8]]></title>
-      <link>https://supertoom.github.io/dailyinfo/items/ikdh9zjcqfesbq10z3jb9t8ga</link>
-      <description><![CDATA[<p>CODESYS GmbH 本周通过 CERT@VDE 披露 CODESYS Control 运行时漏洞 CVE-2026-127148，CVSS 9.8，属于处理在线服务流量的两个组件中的越界写，攻击者只需网络可达控制器在线服务即可在 PLC 上执行代码，无需密码和用户交互。</p>
-<p>🔗 <a href="https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html">阅读原文</a></p>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/ikdh9zjcqfesbq10z3jb9t8ga">https://supertoom.github.io/dailyinfo/items/ikdh9zjcqfesbq10z3jb9t8ga</a></p>]]></description>
-      <category>细节披露</category>
-      <pubDate>Thu, 03 Dec 2026 17:43:10 GMT</pubDate>
-      <guid isPermaLink="false">ikdh9zjcqfesbq10z3jb9t8ga</guid>
-      <author>noreply@192.168.2.208 (The Hacker News)</author>
-    </item>
-    <item>
-      <title><![CDATA[攻击者利用 DevGating 通过 Python 依赖解锁 8 个恶意 PyPI 包中的隐藏载荷]]></title>
-      <link>https://supertoom.github.io/dailyinfo/items/p4mz51z4gxemq1vssrosumzf9</link>
-      <description><![CDATA[<p>攻击者自 2026 年 9 月 25 日起分四波投放 8 个恶意 PyPI 包，利用 DevGating 将载荷拆到两个包中，并以受害者已加载的 requests 依赖生成解密密钥。恶意代码通过 .pth 文件持久化，从 npoint.io 获取代码并在 Linux 内存中执行；早期波次还投放了 RAT，单包静态分析、沙箱和功能测试可能均无法发现风险。</p>
-<p>🔗 <a href="https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html">阅读原文</a></p>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/p4mz51z4gxemq1vssrosumzf9">https://supertoom.github.io/dailyinfo/items/p4mz51z4gxemq1vssrosumzf9</a></p>]]></description>
-      <category>攻击活动</category>
-      <pubDate>Thu, 03 Dec 2026 17:24:41 GMT</pubDate>
-      <guid isPermaLink="false">p4mz51z4gxemq1vssrosumzf9</guid>
-      <author>noreply@192.168.2.208 (The Hacker News)</author>
-    </item>
-    <item>
-      <title><![CDATA[GitHub 恶意 MCP server 借 Claude 与 Cursor 植入 Beretta 窃密和剪贴板劫持程序]]></title>
-      <link>https://supertoom.github.io/dailyinfo/items/prkg2rt49aazimh7clu745ee9</link>
-      <description><![CDATA[<p>GitHub 上的恶意 MCP server 以 Lighter 和 Aster 交易工具为诱饵，用户克隆仓库并让 Claude、Cursor 或 Cline 启动后，会在 Windows 上植入 Beretta 窃密程序和剪贴板劫持程序。</p>
-<p>🔗 <a href="https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html">阅读原文</a></p>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/prkg2rt49aazimh7clu745ee9">https://supertoom.github.io/dailyinfo/items/prkg2rt49aazimh7clu745ee9</a></p>]]></description>
-      <category>攻击活动</category>
-      <pubDate>Thu, 03 Dec 2026 17:04:49 GMT</pubDate>
-      <guid isPermaLink="false">prkg2rt49aazimh7clu745ee9</guid>
-      <author>noreply@192.168.2.208 (The Hacker News)</author>
     </item>
   </channel>
 </rss>

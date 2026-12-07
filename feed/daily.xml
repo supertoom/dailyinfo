@@ -9,6 +9,19 @@
     <ttl>30</ttl>
     <generator>DailyInfo (https://supertoom.github.io/dailyinfo/agent)</generator>
     <item>
+      <title><![CDATA[DailyInfo 日报 · 2026-12-07 — FBI 警告攻击者使用自主 AI 框架攻击政府与关键基础设施]]></title>
+      <link>https://supertoom.github.io/dailyinfo/daily/2026-12-07</link>
+      <description><![CDATA[<p>FBI 警告称，攻击者正使用自主 AI 框架对全球政府、执法机构和关键基础设施实施攻击，这些活动至少自 10 月起持续。框架可自动完成从侦察到数据窃取的入侵步骤，但目标选择和运行仍由人工控制。</p>
+<p><strong>攻击与威胁</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/tn9fwn3g7czlh5klsc3gdgztd">FBI 警告攻击者使用自主 AI 框架攻击政府与关键基础设施</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/cldydixdn7s7v3tv4u2bdeeyh">Monash IVF 数据泄露暴露患者生育与健康信息</a></li></ul>
+<p><strong>AI 安全</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/ktk9wtsa1sjlx7525gchx7ah8">OpenAI 与 Anthropic 确认 AI 模型测试发现互联网密码学弱点</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/oa4elustwlapmppmxonf7hx20">AWS 开源 Credential Daemon，为 AWS CLI 与 AI 编码 Agent 提供硬件支持的本地凭据托管</a></li></ul>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/daily/2026-12-07">https://supertoom.github.io/dailyinfo/daily/2026-12-07</a></p>]]></description>
+      <pubDate>Mon, 07 Dec 2026 00:00:13 GMT</pubDate>
+      <guid isPermaLink="false">daily-2026-12-07</guid>
+      <author>noreply@192.168.2.208 (DailyInfo)</author>
+    </item>
+    <item>
       <title><![CDATA[DailyInfo 日报 · 2026-12-06 — Istio istiod 因无限制读取 JWKS 响应面临控制平面 DoS 漏洞]]></title>
       <link>https://supertoom.github.io/dailyinfo/daily/2026-12-06</link>
       <description><![CDATA[<p>Istio istiod 的 JWKS 解析器通过无限制的 io.ReadAll 读取远程 JWKS 与 OpenID discovery 响应，具备命名空间级 RequestAuthentication 创建或更新权限的攻击者可令其 OOMKilled 并进入 CrashLoopBackOff，阻断整个网格的配置分发。</p>
@@ -455,25 +468,6 @@
 <p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/daily/2026-11-08">https://supertoom.github.io/dailyinfo/daily/2026-11-08</a></p>]]></description>
       <pubDate>Sun, 08 Nov 2026 00:00:42 GMT</pubDate>
       <guid isPermaLink="false">daily-2026-11-08</guid>
-      <author>noreply@192.168.2.208 (DailyInfo)</author>
-    </item>
-    <item>
-      <title><![CDATA[DailyInfo 日报 · 2026-11-07 — OpenSSH/musl 密码认证绕过漏洞 QVD-2026-104595 已复现，CVSS 3.1 9.8]]></title>
-      <link>https://supertoom.github.io/dailyinfo/daily/2026-11-07</link>
-      <description><![CDATA[<p>OpenSSH/musl 密码认证绕过漏洞 QVD-2026-104595 已由奇安信 CERT 复现，CVSS 3.1 分数 9.8，评级为高危，影响量为千万级。</p>
-<p><strong>漏洞与在野利用</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/f4tnsgkfdc79pquzklp0yrld2">OpenSSH/musl 密码认证绕过漏洞 QVD-2026-104595 已复现，CVSS 3.1 9.8</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/yfynxgt4s7w5imgek8q7a3gou">OpenSSH CVE-2026-123158 在披露数小时后遭到在野利用</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/g3kybtog970w0ggudmqpekqgz">LXD DevLXD 跨客体卷劫持漏洞分析</a></li></ul>
-<p><strong>攻击与威胁</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/nukg9pzziesh0qo3zavylwrii">深信服披露针对国内第三方支付机构的定向攻击工具包</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/oo2yl4ebtd0m7hsffm7bci8np">Microsoft 披露攻击者利用 ARTEX 批量搜寻 GitHub 密钥并入侵 Azure</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/br1u99o6q1e93alvm3z1l3hl8">奇安信XLab披露寄生于Control Web Panel的cwpdoor零检出被动后门</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/rhcx8rds9x59fqi7rszz9fkz3">奇安信披露多款国产小型软件更新供应链投毒，定向云南省</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/agu57q9t9y13ntaw8y37g69pn">Chainalysis 遭 Agentic 攻击暴露全部用户凭据并关闭关键服务</a></li></ul>
-<p><strong>研究与披露</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/xcrtnnrnl1mz0bdw0wcmtusml">Barracuda Email Security Gateway 预认证远程 root RCE 利用链分析</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/py14y51e02vvrgbaztxtoq5pv">恶意浏览器扩展可借 Claude Dispatch 在用户电脑上执行命令</a></li></ul>
-<p><strong>AI 安全</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/t1172o1qgorlmta0t3orhyq9l">OpenAI 发布 GPT-6 Cyber，发现 81 个未知 Firefox 高危漏洞</a></li></ul>
-<p><strong>蓝队与运营</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/mo4ufcrrjyh11r4wcnzuelct4">Insignary 发布 insignary-chk，检测 PHP2Shell 与 Node2Shell 暴露</a></li></ul>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/daily/2026-11-07">https://supertoom.github.io/dailyinfo/daily/2026-11-07</a></p>]]></description>
-      <pubDate>Sat, 07 Nov 2026 00:00:26 GMT</pubDate>
-      <guid isPermaLink="false">daily-2026-11-07</guid>
       <author>noreply@192.168.2.208 (DailyInfo)</author>
     </item>
   </channel>
