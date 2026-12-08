@@ -9,6 +9,23 @@
     <ttl>30</ttl>
     <generator>DailyInfo (https://supertoom.github.io/dailyinfo/agent)</generator>
     <item>
+      <title><![CDATA[DailyInfo 日报 · 2026-12-08 — Microsoft Exchange Server 欺骗漏洞 CVE-2026-145693 已发现在野利用，CVSS 9.3]]></title>
+      <link>https://supertoom.github.io/dailyinfo/daily/2026-12-08</link>
+      <description><![CDATA[<p>绿盟科技CERT 通报 CVE-2026-145693，Microsoft Exchange Server 在网页生成过程中未正确中和用户输入，未经身份验证的攻击者可向邮箱发送特制邮件，用户在 Outlook on the web 中查看并满足特定交互条件时可在浏览器会话中执行任意 JavaScript，读取邮件或冒用该用户身份发信。</p>
+<p><strong>漏洞与在野利用</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/zecu6xqfd1xg4mf6y631xvob1">Microsoft Exchange Server 欺骗漏洞 CVE-2026-145693 已发现在野利用，CVSS 9.3</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/j7yrb63dj13895sw3z346h926">Versity Gateway v1.5.0 CopyObject/UploadPartCopy 对象键路径遍历漏洞可读取主机任意文件</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/mp83d6j1cpa03v3kvg33tneps">Versity Gateway LDAP 预认证查询注入可提取用户密钥</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/h5b2lt4hxk7cowcufwuf9f269">PingIDM 严重漏洞 CVE-2026-80325 与 CVE-2026-80326 已被用于攻击</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/lpmwetebyayjrmgo443euh4z4">TeamViewer 披露 CVE-2026-125690 严重漏洞链，可导致远程代码执行</a></li></ul>
+<p><strong>攻击与威胁</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/cnhnj3v17w1vcsgvaa5v0zof2">CrowdStrike 披露针对 Apereo CAS 的 LLM 辅助连续入侵</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/fkz1tceiy3o1p46y47bvbetpg">HashiCorp CI/CD 凭据泄露，涉及 Terraform、Vault 等 12 个仓库</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/ptid706r940c0de9tuvuldozq">LG新能源疑遭勒索软件攻击，全球工厂停产</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/wqamed1ecw4192qovp7yogz1m">DocSend 文档钓鱼投递窃密程序，仿冒 Ledger 与 Trezor 窃取密码和助记词</a></li></ul>
+<p><strong>研究与披露</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/gwgfg3b2r7j5zu0n4g54prcrb">Google Formbox SSTI 漏洞利用链分析：services.google.com 远程代码执行</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/rninnl804d2n0mehooaa4z1lb">Azure Cosmos DB ChaosDB 漏洞利用链分析</a></li></ul>
+<p><strong>AI 安全</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/p5439dn3shc0pr8q774asd4ct">仿冒 MIT AI API 仓库借编码代理安装 StealC v2</a></li></ul>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/daily/2026-12-08">https://supertoom.github.io/dailyinfo/daily/2026-12-08</a></p>]]></description>
+      <pubDate>Tue, 08 Dec 2026 00:00:29 GMT</pubDate>
+      <guid isPermaLink="false">daily-2026-12-08</guid>
+      <author>noreply@192.168.2.208 (DailyInfo)</author>
+    </item>
+    <item>
       <title><![CDATA[DailyInfo 日报 · 2026-12-07 — FBI 警告攻击者使用自主 AI 框架攻击政府与关键基础设施]]></title>
       <link>https://supertoom.github.io/dailyinfo/daily/2026-12-07</link>
       <description><![CDATA[<p>FBI 警告称，攻击者正使用自主 AI 框架对全球政府、执法机构和关键基础设施实施攻击，这些活动至少自 10 月起持续。框架可自动完成从侦察到数据窃取的入侵步骤，但目标选择和运行仍由人工控制。</p>
@@ -453,21 +470,6 @@
 <p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/daily/2026-11-09">https://supertoom.github.io/dailyinfo/daily/2026-11-09</a></p>]]></description>
       <pubDate>Mon, 09 Nov 2026 00:00:13 GMT</pubDate>
       <guid isPermaLink="false">daily-2026-11-09</guid>
-      <author>noreply@192.168.2.208 (DailyInfo)</author>
-    </item>
-    <item>
-      <title><![CDATA[DailyInfo 日报 · 2026-11-08 — SonicWall SSL-VPN SAML 认证绕过漏洞 CVE-2026-19868 已被利用]]></title>
-      <link>https://supertoom.github.io/dailyinfo/daily/2026-11-08</link>
-      <description><![CDATA[<p>SonicWall SSL-VPN 的 SAML 认证绕过漏洞 CVE-2026-19868 已被用于攻击，攻击者持有另一种认证方式的有效凭据后，可绕过 SAML 认证控制，包括 SAML 强制启用的 MFA。</p>
-<p><strong>漏洞与在野利用</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/xr0vtk5687xc31yatwi6m3z0m">SonicWall SSL-VPN SAML 认证绕过漏洞 CVE-2026-19868 已被利用</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/j353lmgbdt1vzxfl5am6xcscg">OpenSSH/musl密码认证绕过漏洞CVE-2026-123158已复现，受影响版本为7.3p1至10.6p2</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/hk714ipariljekiun88mpsvd2">LXD 快照绕过受限项目限制导致 Incus 服务器任意命令执行</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/mrpepymif8ptdu6v6wcid81kx">LXD 镜像 URL 导入功能存在 SSRF，可探测内部网络</a></li></ul>
-<p><strong>攻击与威胁</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/qt4a7nln856uan1eob526jcmp">QNAP称Plex2Shell漏洞链已被用于入侵NAS设备</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/ucovakubvkebsauqv049n97vi">Hunt.io 披露 ARTEX 攻击韩国 7 家金融机构数据泄露</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/cd10ku2jyo2zjhf6tnrhavx0z">Storm-3358 扩大利用 ARTEX 攻击东南亚及全球金融机构</a></li></ul>
-<p><strong>AI 安全</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/lumlbzum3afm0fmdtcxu7t21q">Claude Code 将批准命令中的密码与密钥明文保存在项目文件，GitHub 发现 1,122 份公开副本</a></li></ul>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/daily/2026-11-08">https://supertoom.github.io/dailyinfo/daily/2026-11-08</a></p>]]></description>
-      <pubDate>Sun, 08 Nov 2026 00:00:42 GMT</pubDate>
-      <guid isPermaLink="false">daily-2026-11-08</guid>
       <author>noreply@192.168.2.208 (DailyInfo)</author>
     </item>
   </channel>

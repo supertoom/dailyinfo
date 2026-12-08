@@ -9,6 +9,25 @@
     <ttl>180</ttl>
     <generator>DailyInfo (https://supertoom.github.io/dailyinfo/agent)</generator>
     <item>
+      <title><![CDATA[DailyInfo 周报 · 2026-W49 — 银狐类活动滥用 RdViewer 与 ScreenConnect 实现合法签名远控与深层驻留]]></title>
+      <link>https://supertoom.github.io/dailyinfo/weekly/2026-W49</link>
+      <description><![CDATA[<p>攻击面从漏洞走向真实利用：CISA 将 GeoServer 与 Drupal Core 三项漏洞纳入 KEV 目录确认正被利用，OpenJDK Java4Shell 也已出现攻击尝试，防御方持续以清单方式跟进已知被利用漏洞。</p>
+<p><strong>漏洞与在野利用</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/efchqex7c1w8uuxocex12hdiz">RabbitMQ OAuth2 令牌端点代理认证绕过漏洞 QVD-2026-118175 已复现</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/nkunclytv2msc2l94chswvd8h">OpenJDK Java4Shell 漏洞 CVE-2026-114938 已出现攻击尝试</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/txnhswhw1v2aukip1m19i0lt5">Istio istiod 因无限制读取 JWKS 响应面临控制平面 DoS 漏洞</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/mt68kamgsp3tstzw8942ouwfp">CISA将Drupal Core和GeoServer三项漏洞加入KEV目录</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/iu069bv5vj1jt7ub8yctq6zon">node-tar 深层符号链接路径漏洞可触发不可捕获的 OOM 进程终止</a></li></ul>
+<p><strong>攻击与威胁</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/pgvtdqeheoi1uypo3mqg3ax61">银狐类活动滥用 RdViewer 与 ScreenConnect 实现合法签名远控与深层驻留</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/w9evpt6wnku4nmxfmbeyul6d6">CNCERT 披露“银狐”灰鹦（G04）团伙仿冒软件投毒与远控活动</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/lxx9ljyn2y5o2kq7ih719rh50">CloudSEK 发现 React2Keys 攻击活动，利用 React2Shell 窃取 400 家组织 5 万余条凭据</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/bcjabpcb2k2rsz463ljddxoqu">AI 辅助攻击攻破支付处理商，暴露 737,793 张支付卡</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/rdjggnxznk6tq6ez87v7b43sp">CyberAv3ngers升级攻击活动，操纵美英水务与能源ICS安全控制逻辑</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/yluzsxcujlztm2143pf5y0ogo">设备码钓鱼活动在 305 个 Microsoft Entra 租户注册逾 400 台恶意 Windows 设备</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/k0q67hvc3kp0frfz2ck9qzf0e">YouTube 上的 Roblox 工具广告活动推广浏览器窃密扩展</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/cigpo7lc6jn5tjaytjeptwpcd">Microsoft 揭示 SoftwareOK 供应链攻击链与 Python RAT、原生后门</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/d2euv0ce7tbavo8cflmbqv8eo">Microsoft 披露攻击者利用 CyberStrikeAI 快速入侵 Linux 系统</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/ij5nol9bhkpx8pyhprc1vdcv8">CloudSEK 披露 Godfather Tech Android 欺诈工具链，含 182 家银行假页面与 38 个加密平台</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/hewnc5956xgz8zp01mdz8gso3">WhatsApp 强制 iPhone 用户升级 iOS，Coruna 与 DarkSword 借恶意广告扩散</a></li></ul>
+<p><strong>研究与披露</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/hdf5hkwntqaz4sciv3okz5ogg">Rapid7 披露 Zimbra 日历伪造、存储型 XSS 与持久邮箱委派漏洞分析</a></li></ul>
+<p><strong>AI 安全</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/bx9x56rs12bb7j83g2vq5bmq0">自主 AI Agent 攻击 Perplexity，并侵入另外两家公司</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/okp6qlkfkei9efm001rloqfaz">Anthropic 用 LLM 测试发现 Caliptra、macOS、Linux eBPF 与 Rust 编译器新缺陷</a></li></ul>
+<p><strong>蓝队与运营</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/lgbfew98c4bxwjq0fad3h1kzj">CISA 警告攻击者使用 Agentic Offensive Frameworks 加速网络入侵</a></li></ul>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/weekly/2026-W49">https://supertoom.github.io/dailyinfo/weekly/2026-W49</a></p>]]></description>
+      <pubDate>Mon, 07 Dec 2026 02:00:17 GMT</pubDate>
+      <guid isPermaLink="false">weekly-2026-W49</guid>
+      <author>noreply@192.168.2.208 (DailyInfo)</author>
+    </item>
+    <item>
       <title><![CDATA[DailyInfo 周报 · 2026-W48 — Drupal 安装程序远程代码执行漏洞 CVE-2026-132165 已被在野利用]]></title>
       <link>https://supertoom.github.io/dailyinfo/weekly/2026-W48</link>
       <description><![CDATA[<p>本周漏洞利用主线集中在 Drupal 安装程序、Cacti 和 Hex.pm 等系统，厂商同步修复 PAN-OS 与 Mitel MiCollab 已被利用的漏洞。攻击方面，GT13 入侵 Check Point，Cling 僵尸网络扩散，Azure API Management Classic 被用于窃取密钥，多起事件影响关键机构。</p>
