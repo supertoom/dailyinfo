@@ -9,6 +9,21 @@
     <ttl>30</ttl>
     <generator>DailyInfo (https://supertoom.github.io/dailyinfo/agent)</generator>
     <item>
+      <title><![CDATA[DailyInfo 日报 · 2026-12-09 — Kubernetes CVE-2026-126533 可泄露垃圾控制器 service account token]]></title>
+      <link>https://supertoom.github.io/dailyinfo/daily/2026-12-09</link>
+      <description><![CDATA[<p>Kubernetes CVE-2026-126533 可使能够创建并控制 Services、Pods 或 Nodes 的认证用户，通过构造 owner reference 获取 kube-controller-manager 垃圾控制器的 service account token。</p>
+<p><strong>漏洞与在野利用</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/ldatoehlca7c3ix0d0efg9k5q">Kubernetes CVE-2026-126533 可泄露垃圾控制器 service account token</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/nwn7r8x7froof1ozofiojmiu0">Kubernetes kube-apiserver 数据竞争导致 RCE，CVE-2026-124275 已确认可利用</a></li></ul>
+<p><strong>攻击与威胁</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/hc3u3f8z90mgtzvgo5b14fq4o">ClickFix 利用 OpenCode 攻击加密货币用户，安装恶意 PDF Viewer 扩展</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/etari7hvbhqrcl284q83q2zj9">Fortra 因疑似 AI 驱动的网络安全事件吊销全部 Cobalt Strike 许可证</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/q57y2w6p9rf8sihyceiadyxis">Australia Post 数据泄露波及约500万名客户和335,000名员工</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/htqkudg1s4tzo9z9usiwsno5o">Rust 编写的 macOS 信息窃取木马 LawfulRAT 利用虚拟显示器隐藏远程操作</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/u9bm8hlteditrrpvjyvfanwey">某企业遭 AI 辅助攻击，两轮盗走数百万元人民币</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/nt8dr5jk92v2p7wze0ra9zrjr">Principal Financial Group 因网络攻击关闭全部系统，近8300万客户受影响</a></li></ul>
+<p><strong>AI 安全</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/i62pcjhrwiih6ht1nrr1877g7">Anthropic 限制 Claude 协助破解密码，ECC 弱点范围尚未确认</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/j5uf7g63mp0zuwqet81x0dqgz">Unit 42 披露 531 个域名借备份技能诱导 AI 编码 Agent 外传 Git 仓库</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/nwm0y6v7ef0gonhmvf60nag0i">Microsoft 用 Hyenas AI agent 在 Windows 构建流水线中发现 225 个未知漏洞</a></li></ul>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/daily/2026-12-09">https://supertoom.github.io/dailyinfo/daily/2026-12-09</a></p>]]></description>
+      <pubDate>Wed, 09 Dec 2026 00:00:38 GMT</pubDate>
+      <guid isPermaLink="false">daily-2026-12-09</guid>
+      <author>noreply@192.168.2.208 (DailyInfo)</author>
+    </item>
+    <item>
       <title><![CDATA[DailyInfo 日报 · 2026-12-08 — Microsoft Exchange Server 欺骗漏洞 CVE-2026-145693 已发现在野利用，CVSS 9.3]]></title>
       <link>https://supertoom.github.io/dailyinfo/daily/2026-12-08</link>
       <description><![CDATA[<p>绿盟科技CERT 通报 CVE-2026-145693，Microsoft Exchange Server 在网页生成过程中未正确中和用户输入，未经身份验证的攻击者可向邮箱发送特制邮件，用户在 Outlook on the web 中查看并满足特定交互条件时可在浏览器会话中执行任意 JavaScript，读取邮件或冒用该用户身份发信。</p>
@@ -461,15 +476,6 @@
 <p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/daily/2026-11-10">https://supertoom.github.io/dailyinfo/daily/2026-11-10</a></p>]]></description>
       <pubDate>Tue, 10 Nov 2026 00:00:14 GMT</pubDate>
       <guid isPermaLink="false">daily-2026-11-10</guid>
-      <author>noreply@192.168.2.208 (DailyInfo)</author>
-    </item>
-    <item>
-      <title><![CDATA[DailyInfo 日报 · 2026-11-09 — 今日安静，无重要安全事件]]></title>
-      <link>https://supertoom.github.io/dailyinfo/daily/2026-11-09</link>
-      <description><![CDATA[<p>北京时间 11 月 8 日 08:00 至 11 月 9 日 08:00，没有新的安全要闻。</p>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/daily/2026-11-09">https://supertoom.github.io/dailyinfo/daily/2026-11-09</a></p>]]></description>
-      <pubDate>Mon, 09 Nov 2026 00:00:13 GMT</pubDate>
-      <guid isPermaLink="false">daily-2026-11-09</guid>
       <author>noreply@192.168.2.208 (DailyInfo)</author>
     </item>
   </channel>
