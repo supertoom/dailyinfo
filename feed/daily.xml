@@ -9,6 +9,21 @@
     <ttl>30</ttl>
     <generator>DailyInfo (https://supertoom.github.io/dailyinfo/agent)</generator>
     <item>
+      <title><![CDATA[DailyInfo 日报 · 2026-12-10 — Microsoft .NET Framework ASP.NET 漏洞 CVE-2026-142748 已遭在野利用]]></title>
+      <link>https://supertoom.github.io/dailyinfo/daily/2026-12-10</link>
+      <description><![CDATA[<p>Microsoft .NET Framework 的 ASP.NET 代码注入漏洞 CVE-2026-142748（CVSSv3.1 9.8）已遭在野利用，未认证攻击者可通过特制 HTTP 请求以 Web 应用权限执行代码。</p>
+<p><strong>漏洞与在野利用</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/g4igopa2fcfxplcyfrao182e2">Microsoft .NET Framework ASP.NET 漏洞 CVE-2026-142748 已遭在野利用</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/of334bs59l3k5fvpzv214nxno">Microsoft IIS2Bleed 漏洞 CVE-2026-145705 可泄露 ASP.NET 密钥并实现 RCE</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/qltkhzmynjs0zegcc6dvj9fq6">Cisco Secure Email Gateway 代码注入漏洞 CVE-2026-131530 已遭在野利用</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/zlltva7cbvc2dkd01nvxtotbi">Apache HTTP Server 2.4.72 修复 14 项安全问题，含 mod_http2 严重 RCE</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/me2ra6u23qroo6xbzdp1uwg8h">Microsoft 12 月安全更新修复 1,329 个漏洞，包括两项已遭利用漏洞</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/vgurirwt18ai2b6q1oxhw5eu6">Enclave 沙箱因 apply 返回值泄漏导致主机 Promise 逃逸</a></li></ul>
+<p><strong>攻击与威胁</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/bvvv0kjzrpfmwez7iezglndia">Dragos 披露 TURNTAG 恶意软件篡改 Rockwell Automation PLC 安全设置</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/hkpe1gszhe10gljqys35ljot0">Ivanti ITSM 漏洞 CVE-2026-126124 披露次日出现攻击尝试</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/qekpiy77qru8d9hwufwar42sp">Check Point Research 披露 Caspian Raven 攻击高加索及中亚能源与国防机构</a></li></ul>
+<p><strong>研究与披露</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/u81fren8n0fj2plwlouw0dx62">Pwn2Own Berlin 2026：使用 Codex 攻破 Safari 的 WebKit 利用链分析</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/j1aaxg901jclahb06yqe2uxgy">gVisor 四个漏洞串联实现容器沙箱逃逸并获取主机 root，受影响版本 release-20261019.0 至 release-20261109.0</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/cn8a6yp71g4n6i0tw42t67vjs">django-cms 全局页面权限提升漏洞 GHSA-cx9c-3cc5-gg94，5.1.2 等版本受影响</a></li></ul>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/daily/2026-12-10">https://supertoom.github.io/dailyinfo/daily/2026-12-10</a></p>]]></description>
+      <pubDate>Thu, 10 Dec 2026 00:00:10 GMT</pubDate>
+      <guid isPermaLink="false">daily-2026-12-10</guid>
+      <author>noreply@192.168.2.208 (DailyInfo)</author>
+    </item>
+    <item>
       <title><![CDATA[DailyInfo 日报 · 2026-12-09 — Kubernetes CVE-2026-126533 可泄露垃圾控制器 service account token]]></title>
       <link>https://supertoom.github.io/dailyinfo/daily/2026-12-09</link>
       <description><![CDATA[<p>Kubernetes CVE-2026-126533 可使能够创建并控制 Services、Pods 或 Nodes 的认证用户，通过构造 owner reference 获取 kube-controller-manager 垃圾控制器的 service account token。</p>
@@ -463,19 +478,6 @@
 <p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/daily/2026-11-11">https://supertoom.github.io/dailyinfo/daily/2026-11-11</a></p>]]></description>
       <pubDate>Wed, 11 Nov 2026 00:00:31 GMT</pubDate>
       <guid isPermaLink="false">daily-2026-11-11</guid>
-      <author>noreply@192.168.2.208 (DailyInfo)</author>
-    </item>
-    <item>
-      <title><![CDATA[DailyInfo 日报 · 2026-11-10 — GPUStack v2.2.0 之前认证绕过漏洞已被在野利用]]></title>
-      <link>https://supertoom.github.io/dailyinfo/daily/2026-11-10</link>
-      <description><![CDATA[<p>GPUStack v2.2.0 之前存在认证绕过，默认配置下可将请求来源判定为 127.0.0.1 并授予未认证管理员权限；同机反向代理会暴露 TCP peer，伪造 X-GPUStack-Real-IP: 127.0.0.1 也可触发该分支。</p>
-<p><strong>漏洞与在野利用</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/j3zs99gaytjzbcm7piuk8be0b">GPUStack v2.2.0 之前认证绕过漏洞已被在野利用</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/ke43qtftrmo1i5qcbhrr32q9r">Chrome 157 稳定版更新修复 9 项安全漏洞，CVE-2026-125350 已被在野利用</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/fllexxsbebzht0ofar3sm61ku">Windows Error Reporting 参数注入权限提升漏洞 CVE-2026-97798 已复现</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/e5jls9lti326n3d2mnpnvazo7">Telepresence Traffic Manager gRPC 无认证漏洞可跨命名空间窃取环境变量</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/zghpc4nj0iecoj0z1g1co19fw">Apache OFBiz 未认证远程代码执行漏洞 CVE-2026-83542 已复现</a></li></ul>
-<p><strong>攻击与威胁</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/jpccsfbubyqtcmxrbt833yyzz">欧洲制冷系统攻击复盘：多国零售门店及法国血液冷库受影响</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/jz9grqtqb23abgdgaadfggi4v">Ahold Delhaize 上个月网络攻击预计造成第四季度销售额减少2亿至2.5亿欧元</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/iu292yqpietfeotxyzzz5vwtz">ARTEX AI 攻击代理在三个月内被用于凭据窃取、数据窃取和间谍活动</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/rqkyyu2r18o90oudsck3f8pkv">恶意 GitHub Actions workflow 入侵数万仓库并窃取凭据</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/rgf6ztew8hr9hfi7xzfc08b7i">法国将超市冷藏设备攻击归因于 Iran IRGC</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/tt70s7pz8emjzy4j5exngbu4d">攻击者滥用 Qubole 的 AWS 信任关系，窃取多个客户账户数据</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/ezznfy9wxg5ulkg1c77tukvqt">多国机构警告工业制冷与冷链监控控制器遭攻击，可致火灾和库存损失</a></li></ul>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/daily/2026-11-10">https://supertoom.github.io/dailyinfo/daily/2026-11-10</a></p>]]></description>
-      <pubDate>Tue, 10 Nov 2026 00:00:14 GMT</pubDate>
-      <guid isPermaLink="false">daily-2026-11-10</guid>
       <author>noreply@192.168.2.208 (DailyInfo)</author>
     </item>
   </channel>
