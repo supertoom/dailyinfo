@@ -9,6 +9,21 @@
     <ttl>30</ttl>
     <generator>DailyInfo (https://supertoom.github.io/dailyinfo/agent)</generator>
     <item>
+      <title><![CDATA[DailyInfo 日报 · 2026-12-12 — Microsoft IIS 远程代码执行漏洞 CVE-2026-105519 已遭在野利用并获复现]]></title>
+      <link>https://supertoom.github.io/dailyinfo/daily/2026-12-12</link>
+      <description><![CDATA[<p>Microsoft IIS 远程代码执行漏洞 CVE-2026-105519 已被用于在野利用，奇安信 CERT 已成功复现。该漏洞源于 IIS 路径等价解析缺陷，攻击者发送特制 HTTP 请求即可在无需身份验证或用户交互时绕过访问限制，可能造成敏感信息泄露、拒绝服务或 RCE。</p>
+<p><strong>漏洞与在野利用</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/vu3iue115v69zeeifvztp63iq">Microsoft IIS 远程代码执行漏洞 CVE-2026-105519 已遭在野利用并获复现</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/ao4donn8r2ffrkwhav7ub8deu">d9 批量写入权限规则二次增长可耗尽数据库连接池</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/t67y7ongr63yqxq6fy68ta76s">F5 披露 BIG-IP APM 与 AI 安全零日漏洞已在野利用</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/xeud4gtodcdn3q2oycqbzj4mb">Braintrust LiteLLM instrumentation 漏洞可能将提供商凭据记录到追踪元数据</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/a9of00qqr1dcjx4pyyyx19ryz">Apache HTTP Server 远程代码执行漏洞 CVE-2026-137827 获官方修复</a></li></ul>
+<p><strong>攻击与威胁</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/rthixdadnw2wswugacjdftzsc">Rapid7零日发现NemesIIS在野利用，CVE-2026-142748影响ASP.NET</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/usidocuv1jzs6yehv794wnpf5">GitHub 确认约 4,300 个内部仓库在供应链攻击中泄露企业客户信息</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/srp3uyhgjlxr7u9t3tzlcen29">黑客组织“闪亮猎手”入侵 FBI 招聘网站，至少 10 万人信息泄露</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/z8e672s9ruz333utdlfgzu18f">攻击者利用 Vite 严重漏洞 CVE-2026-140097 部署 Havoc 恶意载荷</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/lxntim44p4wsx9v7t37ot47s2">GitHub 确认 5 月网络攻击导致约 4,300 个私有内部仓库被窃取</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/v8outeoe0x0xhps4ksuptl93m">Chaos 勒索软件基础设施被执法部门端掉，全球逾 670 名受害者</a></li></ul>
+<p><strong>研究与披露</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/ljxxgdhm6y1qz5w6lgzyiu4zb">Eaton Zveare 披露 6 国移民与签证系统“God Mode”漏洞</a></li></ul>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/daily/2026-12-12">https://supertoom.github.io/dailyinfo/daily/2026-12-12</a></p>]]></description>
+      <pubDate>Sat, 12 Dec 2026 00:00:42 GMT</pubDate>
+      <guid isPermaLink="false">daily-2026-12-12</guid>
+      <author>noreply@192.168.2.208 (DailyInfo)</author>
+    </item>
+    <item>
       <title><![CDATA[DailyInfo 日报 · 2026-12-11 — 攻击者利用 NemesIIS 漏洞 CVE-2026-142748 入侵 IIS 服务器并窃取持久化密钥]]></title>
       <link>https://supertoom.github.io/dailyinfo/daily/2026-12-11</link>
       <description><![CDATA[<p>攻击者正利用 NemesIIS（CVE-2026-142748）漏洞攻击暴露在互联网的 IIS 服务器。Microsoft 于周二发布修复，攻击活动于12月9日广泛出现，Huntress 已发现超过2,000台受影响主机。</p>
@@ -461,23 +476,6 @@
 <p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/daily/2026-11-13">https://supertoom.github.io/dailyinfo/daily/2026-11-13</a></p>]]></description>
       <pubDate>Fri, 13 Nov 2026 00:00:19 GMT</pubDate>
       <guid isPermaLink="false">daily-2026-11-13</guid>
-      <author>noreply@192.168.2.208 (DailyInfo)</author>
-    </item>
-    <item>
-      <title><![CDATA[DailyInfo 日报 · 2026-11-12 — ConnectWise 调查针对 MSP 的 ScreenConnect 恶意软件活动，47 家组织受影响]]></title>
-      <link>https://supertoom.github.io/dailyinfo/daily/2026-11-12</link>
-      <description><![CDATA[<p>ConnectWise 正在调查一场针对托管服务提供商（MSP）的活跃恶意软件活动，攻击者利用遭入侵的 ScreenConnect 环境，通过 Run Command 功能向客户设备部署非法远程客户端。</p>
-<p><strong>漏洞与在野利用</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/w4i7n11q7jgyy4p2xh92mfdcb">Microsoft 11月补丁修复1,090个漏洞，CVE-2026-124194已遭利用</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/xhmvtzol3bn8o41j00otula7s">Microsoft 披露 ASP.NET Core 权限提升漏洞 CVE-2026-114146，CVSS 9.0</a></li></ul>
-<p><strong>攻击与威胁</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/ihb325l23pcss0skikvuxyfi2">ConnectWise 调查针对 MSP 的 ScreenConnect 恶意软件活动，47 家组织受影响</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/k9g0gy54e8kqkx59naz5nvc5r">朝鲜黑客组织被指窃取 64.3 亿美元并用 meme 币洗钱</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/z6sqacicgu5g5kxg4eavs0p1z">攻击者利用 Openwave CVE-2026-111793 与 Cisco BroadWorks CVE-2026-20320</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/k1s00o45axh6n2j0laqjuuly7">Microsoft 披露攻击者利用 GSocket 在 Linux 服务器维持隐蔽 C2</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/w59rywovcc1gwb1eoreru2xl3">攻击者利用 AntiFox AI Agent 窃取 AWS 凭据并入侵 Web 服务</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/hpoyhcyj8jyqis5mhai6eg4rx">eMudhra 因密钥处理缺陷撤销 8 个额外 CA，涉及 195 张证书</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/qc1r9iuw591mbmk8pfatc2xbl">十余家 AI 开发者平台遭同一类攻击，Chainstack 与 WorkOS 披露凭据泄露</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/yc1sadq0avsw7w3h0asnbm6v0">Unit 42 披露 Falcon 浏览器 C2 框架攻击 5 国政府机构</a></li></ul>
-<p><strong>研究与披露</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/dtwa818ng8oa0lmiwfqo5kf3w">Grok Build 生成应用暴露风险分析：35,578 个应用无需登录即可访问</a></li></ul>
-<p><strong>AI 安全</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/e1akisn9puw2q428mdfemr4p2">Claude Code、OpenClaw 与 OpenShell 路径检查后越界写入及同步投毒分析</a></li></ul>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/daily/2026-11-12">https://supertoom.github.io/dailyinfo/daily/2026-11-12</a></p>]]></description>
-      <pubDate>Thu, 12 Nov 2026 00:00:18 GMT</pubDate>
-      <guid isPermaLink="false">daily-2026-11-12</guid>
       <author>noreply@192.168.2.208 (DailyInfo)</author>
     </item>
   </channel>
