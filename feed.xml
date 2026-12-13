@@ -9,6 +9,72 @@
     <ttl>30</ttl>
     <generator>DailyInfo (https://supertoom.github.io/dailyinfo/agent)</generator>
     <item>
+      <title><![CDATA[摩洛哥逮捕KAZU勒索软件嫌疑人，涉及ManageMyHealth泄露99416名患者记录]]></title>
+      <link>https://supertoom.github.io/dailyinfo/items/af6i9a15fxqd3f2xnsiv7rp96</link>
+      <description><![CDATA[<p>摩洛哥警方已逮捕一名涉嫌运营KAZU勒索软件团伙的摩洛哥公民，该团伙于2025年12月使用窃取的患者登录凭据攻击ManageMyHealth在线健康门户，并暴露99416名新西兰患者记录；约90644名受影响患者位于Northland，占约91%。</p>
+<p>🔗 <a href="https://hackread.com/kazu-ransomware-arrest-morocco-managemyhealth-breach/">阅读原文</a></p>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/af6i9a15fxqd3f2xnsiv7rp96">https://supertoom.github.io/dailyinfo/items/af6i9a15fxqd3f2xnsiv7rp96</a></p>]]></description>
+      <category>攻击活动</category>
+      <pubDate>Sat, 12 Dec 2026 18:45:04 GMT</pubDate>
+      <guid isPermaLink="false">af6i9a15fxqd3f2xnsiv7rp96</guid>
+      <author>noreply@192.168.2.208 (Hackread)</author>
+    </item>
+    <item>
+      <title><![CDATA[Ledger 硬件钱包签名随机数偏差漏洞波及 8 款应用，要求受影响用户先更新再转走资金]]></title>
+      <link>https://supertoom.github.io/dailyinfo/items/wew31lbs1uy73bw7rb8h06uhy</link>
+      <description><![CDATA[<p>Ledger 披露其硬件钱包 SDK 中签名随机数转换存在偏差，攻击者在同一密钥签署足够多笔交易后可推导出私钥。</p>
+<p>🔗 <a href="https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html">阅读原文</a></p>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/wew31lbs1uy73bw7rb8h06uhy">https://supertoom.github.io/dailyinfo/items/wew31lbs1uy73bw7rb8h06uhy</a></p>]]></description>
+      <category>漏洞与在野利用</category>
+      <pubDate>Sat, 12 Dec 2026 11:48:35 GMT</pubDate>
+      <guid isPermaLink="false">wew31lbs1uy73bw7rb8h06uhy</guid>
+      <author>noreply@192.168.2.208 (The Hacker News)</author>
+    </item>
+    <item>
+      <title><![CDATA[HashiCorp 确认 HCP Terraform 遭未授权访问，部分客户受影响且服务持续离线]]></title>
+      <link>https://supertoom.github.io/dailyinfo/items/xtrtxl2d5yaev5itef33ou5n1</link>
+      <description><![CDATA[<p>HashiCorp 确认 HCP Terraform 遭未授权访问并影响一小部分客户，服务自周三起持续离线，尚未公布恢复时间；事件仅限 HCP Terraform 环境，自托管及本地部署的 Vault、Terraform、Packer、Boundary、Consul 和 Nomad 不受影响。</p>
+<p>🔗 <a href="https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html">阅读原文</a></p>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/xtrtxl2d5yaev5itef33ou5n1">https://supertoom.github.io/dailyinfo/items/xtrtxl2d5yaev5itef33ou5n1</a></p>]]></description>
+      <category>攻击活动</category>
+      <pubDate>Sat, 12 Dec 2026 10:53:27 GMT</pubDate>
+      <guid isPermaLink="false">xtrtxl2d5yaev5itef33ou5n1</guid>
+      <author>noreply@192.168.2.208 (The Hacker News)</author>
+    </item>
+    <item>
+      <title><![CDATA[攻击者利用 ARTEX AI 攻击 NemesIIS 漏洞并搜寻 ASP.NET 密钥]]></title>
+      <link>https://supertoom.github.io/dailyinfo/items/frxsw4vy8s54pxbwkkta6n3if</link>
+      <description><![CDATA[<p>Microsoft 观察到攻击者利用 agentic offensive framework ARTEX，通过经典 ASP.NET 的 NemesIIS 漏洞 CVE-2026-142748 获取服务器代码执行权限，并搜寻 machineKey、数据库凭据、Vault 令牌和连接字符串，为打补丁后继续访问做准备；Microsoft 未说明这些搜索是否成功。</p>
+<p>🔗 <a href="https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html">阅读原文</a></p>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/frxsw4vy8s54pxbwkkta6n3if">https://supertoom.github.io/dailyinfo/items/frxsw4vy8s54pxbwkkta6n3if</a></p>]]></description>
+      <category>攻击活动</category>
+      <pubDate>Sat, 12 Dec 2026 10:10:06 GMT</pubDate>
+      <guid isPermaLink="false">frxsw4vy8s54pxbwkkta6n3if</guid>
+      <author>noreply@192.168.2.208 (The Hacker News)</author>
+    </item>
+    <item>
+      <title><![CDATA[Wizz Air、Jet2 与 Ryanair 等英国企业确认数据泄露]]></title>
+      <link>https://supertoom.github.io/dailyinfo/items/zu7qh3b4q85b4edj5qhs4b13h</link>
+      <description><![CDATA[<p>Wizz Air、Jet2、Ryanair、Premier Inn 和 Gumtree 报告数据泄露。Wizz Air 于 December 10, 2026 发现攻击者访问了部分客户的 wizzair.com 账号邮箱和密码哈希，但未获取明文密码，因哈希算法、配置及加盐情况未公开，实际风险尚难评估。</p>
+<p>🔗 <a href="https://securityaffairs.com/205338/data-breach/ryanair-wasnt-alone-wizz-air-and-jet2-confirm-data-breaches.html">阅读原文</a></p>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/zu7qh3b4q85b4edj5qhs4b13h">https://supertoom.github.io/dailyinfo/items/zu7qh3b4q85b4edj5qhs4b13h</a></p>]]></description>
+      <category>攻击活动</category>
+      <pubDate>Sat, 12 Dec 2026 09:43:38 GMT</pubDate>
+      <guid isPermaLink="false">zu7qh3b4q85b4edj5qhs4b13h</guid>
+      <author>noreply@192.168.2.208 (Security Affairs)</author>
+    </item>
+    <item>
+      <title><![CDATA[MediaTek mt_wifi AP 驱动认证绕过、SAE 密钥恢复与预认证 DoS 分析]]></title>
+      <link>https://supertoom.github.io/dailyinfo/items/x3wqxm101toyjstoonqqria5p</link>
+      <description><![CDATA[<p>MediaTek mt_wifi AP 驱动存在可经无线触发的多项安全问题，作者在自有 GL.iNet GL-MT6000、固件 4.11.4（mt_wifi 7.6.7.1）上完成空中验证。</p>
+<p>🔗 <a href="https://www.openwall.com/lists/oss-security/2026/12/12/5">阅读原文</a></p>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/x3wqxm101toyjstoonqqria5p">https://supertoom.github.io/dailyinfo/items/x3wqxm101toyjstoonqqria5p</a></p>]]></description>
+      <category>细节披露</category>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">x3wqxm101toyjstoonqqria5p</guid>
+      <author>noreply@192.168.2.208 (oss-security 邮件列表)</author>
+    </item>
+    <item>
       <title><![CDATA[d9 修复 deep 参数原型污染导致的未认证持久性拒绝服务]]></title>
       <link>https://supertoom.github.io/dailyinfo/items/kfgwnz8sihu6lwyxr2spdc27z</link>
       <description><![CDATA[<p>d9 的 Directus items API 存在原型污染漏洞，未认证用户发送一个携带特定 JSON 字符串 deep 参数的 GET 请求即可导致 Node.js 进程崩溃并持续离线。</p>
@@ -42,12 +108,12 @@
       <author>noreply@192.168.2.208 (GitHub 安全公告)</author>
     </item>
     <item>
-      <title><![CDATA[Microsoft确认CVE-2026-142748遭ARTEX在野利用并发布CVE-2026-105519防护指南]]></title>
+      <title><![CDATA[Microsoft 披露 ASP.NET 与 IIS 漏洞在野利用及处置指南]]></title>
       <link>https://supertoom.github.io/dailyinfo/items/af5b2zkponxegype9pexq54zv</link>
-      <description><![CDATA[<p>Microsoft确认CVE-2026-142748正被ARTEX利用，该漏洞影响运行于.NET Framework 3.5和4.x的ASP.NET，可导致未认证远程代码执行。</p>
+      <description><![CDATA[<p>Microsoft 正在跟踪 ASP.NET 与 IIS 严重漏洞 CVE-2026-142748、CVE-2026-105519 的在野利用。攻击者已利用 ARTEX 框架针对前者实施扫描、利用及入侵后活动，并可能加速利用后者。</p>
 <p>🔗 <a href="https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/">阅读原文</a></p>
 <p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/af5b2zkponxegype9pexq54zv">https://supertoom.github.io/dailyinfo/items/af5b2zkponxegype9pexq54zv</a></p>]]></description>
-      <category>漏洞与在野利用</category>
+      <category>攻击活动</category>
       <pubDate>Fri, 11 Dec 2026 21:40:18 GMT</pubDate>
       <guid isPermaLink="false">af5b2zkponxegype9pexq54zv</guid>
       <author>noreply@192.168.2.208 (Microsoft Security Blog)</author>
@@ -491,72 +557,6 @@
       <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
       <guid isPermaLink="false">v6i41lx5iegtz922v678107t7</guid>
       <author>noreply@192.168.2.208 (Google Cloud 威胁情报)</author>
-    </item>
-    <item>
-      <title><![CDATA[客户投诉钓鱼活动利用 Nvalt 投放 PureHVNC 远程控制木马]]></title>
-      <link>https://supertoom.github.io/dailyinfo/items/doplnn44a9hr0hh7ddkxtgvlr</link>
-      <description><![CDATA[<p>Fortinet 在 10 月和 11 月观察到冒充客户投诉的钓鱼活动，利用 Nvalt 投放 PureHVNC 远程控制木马，目标覆盖 46 个国家的制造商、零售商、研究机构和非政府组织，被判断为机会主义攻击。</p>
-<p>🔗 <a href="https://www.infosecurity-magazine.com/news/nvalt-rmm-tool-purehvnc-phishing/">阅读原文</a></p>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/doplnn44a9hr0hh7ddkxtgvlr">https://supertoom.github.io/dailyinfo/items/doplnn44a9hr0hh7ddkxtgvlr</a></p>]]></description>
-      <category>攻击活动</category>
-      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
-      <guid isPermaLink="false">doplnn44a9hr0hh7ddkxtgvlr</guid>
-      <author>noreply@192.168.2.208 (Infosecurity Magazine)</author>
-    </item>
-    <item>
-      <title><![CDATA[NemesIIS .NET Framework 漏洞 CVE-2026-142748 遭在野利用]]></title>
-      <link>https://supertoom.github.io/dailyinfo/items/gtwg9jry82otfvwaq7jm66xt4</link>
-      <description><![CDATA[<p>CVE-2026-142748（NemesIIS）是一个可导致未认证远程代码执行（RCE）的 .NET Framework 代码注入漏洞，CVSS 9.8，Microsoft 已于 12 月补丁日修复，CISA 随后将其加入 KEV，补丁发布数小时后即出现在野利用。</p>
-<p>🔗 <a href="https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/">阅读原文</a></p>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/gtwg9jry82otfvwaq7jm66xt4">https://supertoom.github.io/dailyinfo/items/gtwg9jry82otfvwaq7jm66xt4</a></p>]]></description>
-      <category>攻击活动</category>
-      <pubDate>Thu, 10 Dec 2026 15:31:31 GMT</pubDate>
-      <guid isPermaLink="false">gtwg9jry82otfvwaq7jm66xt4</guid>
-      <author>noreply@192.168.2.208 (SecurityWeek)</author>
-    </item>
-    <item>
-      <title><![CDATA[Apache httpd mod_http2 漏洞 CVE-2026-137827 已复现，影响 2.4.17 至 2.4.71]]></title>
-      <link>https://supertoom.github.io/dailyinfo/items/g9m9hsytved8xao3n7bu5bo63</link>
-      <description><![CDATA[<p>Apache HTTP Server 2.4.17 至 2.4.71 的 mod_http2 模块存在反向 DNS 查询条件竞争漏洞 CVE-2026-137827，微步在线已在实验环境中成功复现。</p>
-<p>🔗 <a href="https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&amp;mid=2247509139&amp;idx=2&amp;sn=6fa94bf374623502a92bb09c44860f2a">阅读原文</a></p>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/g9m9hsytved8xao3n7bu5bo63">https://supertoom.github.io/dailyinfo/items/g9m9hsytved8xao3n7bu5bo63</a></p>]]></description>
-      <category>漏洞与在野利用</category>
-      <pubDate>Thu, 10 Dec 2026 14:51:00 GMT</pubDate>
-      <guid isPermaLink="false">g9m9hsytved8xao3n7bu5bo63</guid>
-      <author>noreply@192.168.2.208 (微步在线研究响应中心)</author>
-    </item>
-    <item>
-      <title><![CDATA[Fortinet、F5 与 Palo Alto Networks 确认产品漏洞已遭在野利用]]></title>
-      <link>https://supertoom.github.io/dailyinfo/items/jujg4aapmrieinegghil6i7b6</link>
-      <description><![CDATA[<p>Fortinet、F5 和 Palo Alto Networks 均确认其产品漏洞已遭在野利用。</p>
-<p>🔗 <a href="https://www.helpnetsecurity.com/2026/12/10/fortinet-f5-palo-alto-attacks-confirmed/">阅读原文</a></p>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/jujg4aapmrieinegghil6i7b6">https://supertoom.github.io/dailyinfo/items/jujg4aapmrieinegghil6i7b6</a></p>]]></description>
-      <category>攻击活动</category>
-      <pubDate>Thu, 10 Dec 2026 14:50:46 GMT</pubDate>
-      <guid isPermaLink="false">jujg4aapmrieinegghil6i7b6</guid>
-      <author>noreply@192.168.2.208 (Help Net Security)</author>
-    </item>
-    <item>
-      <title><![CDATA[Linux 内核 CVE-2026-52910 遭 LLM 辅助攻击并被 CISA 列入 KEV]]></title>
-      <link>https://supertoom.github.io/dailyinfo/items/m9tzfay7bwd02zdiuvnx0byv4</link>
-      <description><![CDATA[<p>CISA 将 Linux 内核漏洞 CVE-2026-52910 列入 KEV，称攻击者曾针对 Ubuntu 24.04 上的 Apereo CAS 发起 LLM 辅助利用尝试，CrowdStrike 判断这些尝试可能失败。</p>
-<p>🔗 <a href="https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/">阅读原文</a></p>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/m9tzfay7bwd02zdiuvnx0byv4">https://supertoom.github.io/dailyinfo/items/m9tzfay7bwd02zdiuvnx0byv4</a></p>]]></description>
-      <category>漏洞与在野利用</category>
-      <pubDate>Thu, 10 Dec 2026 14:28:05 GMT</pubDate>
-      <guid isPermaLink="false">m9tzfay7bwd02zdiuvnx0byv4</guid>
-      <author>noreply@192.168.2.208 (SecurityWeek)</author>
-    </item>
-    <item>
-      <title><![CDATA[Nestlé确认遭勒索攻击，员工、消费者及合作伙伴数据被窃取]]></title>
-      <link>https://supertoom.github.io/dailyinfo/items/ooj7x0ggy5i4xczenguyd511x</link>
-      <description><![CDATA[<p>Nestlé确认攻击者侵入其系统，窃取了员工、消费者和业务合作伙伴信息。Emperador声称拿走51 GB数据、共360,000个文件并索要$80 million赎金，The CABAL则公布 alleged 包含987,400条Microsoft Entra ID记录的档案；BleepingComputer核验的双方样本均含员工及外部访客账户记录。</p>
-<p>🔗 <a href="https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/">阅读原文</a></p>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/ooj7x0ggy5i4xczenguyd511x">https://supertoom.github.io/dailyinfo/items/ooj7x0ggy5i4xczenguyd511x</a></p>]]></description>
-      <category>攻击活动</category>
-      <pubDate>Thu, 10 Dec 2026 14:04:41 GMT</pubDate>
-      <guid isPermaLink="false">ooj7x0ggy5i4xczenguyd511x</guid>
-      <author>noreply@192.168.2.208 (BleepingComputer)</author>
     </item>
   </channel>
 </rss>
