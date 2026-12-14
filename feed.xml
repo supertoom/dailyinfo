@@ -9,6 +9,17 @@
     <ttl>30</ttl>
     <generator>DailyInfo (https://supertoom.github.io/dailyinfo/agent)</generator>
     <item>
+      <title><![CDATA[CISA 将 Vite 远程代码执行漏洞 CVE-2026-140097 加入 KEV 目录并要求联邦机构修复]]></title>
+      <link>https://supertoom.github.io/dailyinfo/items/wi4gzwnher1ow2ivrqapf2kqr</link>
+      <description><![CDATA[<p>CISA 已将 Vite 远程代码执行漏洞 CVE-2026-140097 加入 KEV 目录，CVSS 评分为 9.1，并要求 FCEB 机构在 2026 年 12 月 14 日前完成修复。</p>
+<p>🔗 <a href="https://securityaffairs.com/205403/security/u-s-cisa-adds-vite-flaw-to-its-known-exploited-vulnerabilities-catalog.html">阅读原文</a></p>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/wi4gzwnher1ow2ivrqapf2kqr">https://supertoom.github.io/dailyinfo/items/wi4gzwnher1ow2ivrqapf2kqr</a></p>]]></description>
+      <category>漏洞与在野利用</category>
+      <pubDate>Sun, 13 Dec 2026 13:27:34 GMT</pubDate>
+      <guid isPermaLink="false">wi4gzwnher1ow2ivrqapf2kqr</guid>
+      <author>noreply@192.168.2.208 (Security Affairs)</author>
+    </item>
+    <item>
       <title><![CDATA[摩洛哥逮捕KAZU勒索软件嫌疑人，涉及ManageMyHealth泄露99416名患者记录]]></title>
       <link>https://supertoom.github.io/dailyinfo/items/af6i9a15fxqd3f2xnsiv7rp96</link>
       <description><![CDATA[<p>摩洛哥警方已逮捕一名涉嫌运营KAZU勒索软件团伙的摩洛哥公民，该团伙于2025年12月使用窃取的患者登录凭据攻击ManageMyHealth在线健康门户，并暴露99416名新西兰患者记录；约90644名受影响患者位于Northland，占约91%。</p>
@@ -194,6 +205,17 @@
       <pubDate>Fri, 11 Dec 2026 16:14:05 GMT</pubDate>
       <guid isPermaLink="false">ljxxgdhm6y1qz5w6lgzyiu4zb</guid>
       <author>noreply@192.168.2.208 (Hackread)</author>
+    </item>
+    <item>
+      <title><![CDATA[美国 NSPM-19 要求以超级智能强化联邦系统与关键基础设施网络安全]]></title>
+      <link>https://supertoom.github.io/dailyinfo/items/pm9nwizrmhhz06x4fyi4z1n1e</link>
+      <description><![CDATA[<p>美国第19号国家安全总统备忘录要求联邦民事机构使用经授权的SI模型和工具，在30天内建立互联网暴露IT/OT系统清单，90天内完成风险评估并修复漏洞、移除非必要互联网暴露，180天内扩展漏洞分析。关键基础设施方面须在60天内报告SI安全技术合作并开展补救措施测试，90天内制定替换或以零信任架构保护IT和OT系统的计划；相关部署以拨款到位为前提。</p>
+<p>🔗 <a href="https://www.secrss.com/articles/96531">阅读原文</a></p>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/pm9nwizrmhhz06x4fyi4z1n1e">https://supertoom.github.io/dailyinfo/items/pm9nwizrmhhz06x4fyi4z1n1e</a></p>]]></description>
+      <category>政策法规</category>
+      <pubDate>Fri, 11 Dec 2026 16:00:00 GMT</pubDate>
+      <guid isPermaLink="false">pm9nwizrmhhz06x4fyi4z1n1e</guid>
+      <author>noreply@192.168.2.208 (安全内参)</author>
     </item>
     <item>
       <title><![CDATA[Cloudflare 推进域名后量子密码迁移，2027 年前完成 P-384 证书替换]]></title>
@@ -535,28 +557,6 @@
       <pubDate>Thu, 10 Dec 2026 17:14:11 GMT</pubDate>
       <guid isPermaLink="false">ovfhko5vog1u061cs37pjlof4</guid>
       <author>noreply@192.168.2.208 (BleepingComputer)</author>
-    </item>
-    <item>
-      <title><![CDATA[Apache HTTP Server h2oodwink 漏洞分析：CVE-2026-137827 可导致远程代码执行]]></title>
-      <link>https://supertoom.github.io/dailyinfo/items/cdraxa82cw72324qi58h3zovp</link>
-      <description><![CDATA[<p>Apache HTTP Server 2.4.17 至 2.4.71 存在 CVE-2026-137827，启用 HTTP/2 且配置涉及客户端主机名解析时，可因并发反向 DNS 查询引发内存竞争并导致远程代码执行。</p>
-<p>🔗 <a href="https://govuln.com/news/url/rmdd">阅读原文</a></p>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/cdraxa82cw72324qi58h3zovp">https://supertoom.github.io/dailyinfo/items/cdraxa82cw72324qi58h3zovp</a></p>]]></description>
-      <category>细节披露</category>
-      <pubDate>Thu, 10 Dec 2026 17:13:10 GMT</pubDate>
-      <guid isPermaLink="false">cdraxa82cw72324qi58h3zovp</guid>
-      <author>noreply@192.168.2.208 (Sec-News 安全文摘)</author>
-    </item>
-    <item>
-      <title><![CDATA[PLUME CASTLE 利用 NetScaler 与 SharePoint 部署 FLASHHILL 和 COLDSTART 实施长期间谍活动]]></title>
-      <link>https://supertoom.github.io/dailyinfo/items/v6i41lx5iegtz922v678107t7</link>
-      <description><![CDATA[<p>Google Threat Intelligence Group 与 Mandiant 发现 PLUME CASTLE 在欧洲和北美电信、航空航天等机构实施长期入侵，利用 NetScaler 漏洞和 Microsoft SharePoint 认证绕过漏洞 CVE-2026-56164，后者于 2026 年 5 月作为零日漏洞利用。</p>
-<p>🔗 <a href="https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/">阅读原文</a></p>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/v6i41lx5iegtz922v678107t7">https://supertoom.github.io/dailyinfo/items/v6i41lx5iegtz922v678107t7</a></p>]]></description>
-      <category>攻击活动</category>
-      <pubDate>Thu, 10 Dec 2026 16:00:00 GMT</pubDate>
-      <guid isPermaLink="false">v6i41lx5iegtz922v678107t7</guid>
-      <author>noreply@192.168.2.208 (Google Cloud 威胁情报)</author>
     </item>
   </channel>
 </rss>
