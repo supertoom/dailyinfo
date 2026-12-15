@@ -9,6 +9,21 @@
     <ttl>180</ttl>
     <generator>DailyInfo (https://supertoom.github.io/dailyinfo/agent)</generator>
     <item>
+      <title><![CDATA[DailyInfo 周报 · 2026-W50 — Microsoft .NET Framework ASP.NET 漏洞 CVE-2026-142748 已遭在野利用]]></title>
+      <link>https://supertoom.github.io/dailyinfo/weekly/2026-W50</link>
+      <description><![CDATA[<p>本周最突出的风险是 Microsoft 多项高危漏洞遭在野利用，覆盖 ASP.NET、Exchange Server、IIS、FortiManager 与 FortiAnalyzer，攻击者可借特制请求执行代码或绕过认证。攻击者同时扩大供应链与长期入侵范围，HashiCorp 凭据泄露、GitHub 内部仓库外泄及 PLUME CASTLE 间谍活动受到披露。研究端则聚焦服务模板注入、API 授权缺陷、任意代码执行及 Linux 提权。</p>
+<p><strong>漏洞与在野利用</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/g4igopa2fcfxplcyfrao182e2">Microsoft .NET Framework ASP.NET 漏洞 CVE-2026-142748 已遭在野利用</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/zecu6xqfd1xg4mf6y631xvob1">Microsoft Exchange Server 欺骗漏洞 CVE-2026-145693 已发现在野利用，CVSS 9.3</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/vu3iue115v69zeeifvztp63iq">Microsoft IIS 远程代码执行漏洞 CVE-2026-105519 已遭在野利用并获复现</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/of334bs59l3k5fvpzv214nxno">Microsoft IIS2Bleed 漏洞 CVE-2026-145705 可泄露 ASP.NET 密钥并实现 RCE</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/a9of00qqr1dcjx4pyyyx19ryz">Apache HTTP Server 远程代码执行漏洞 CVE-2026-137827 获官方修复</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/ldatoehlca7c3ix0d0efg9k5q">Kubernetes CVE-2026-126533 可泄露垃圾控制器 service account token</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/ovfhko5vog1u061cs37pjlof4">FortiManager 与 FortiAnalyzer 认证绕过漏洞 CVE-2026-147577 已被利用</a></li></ul>
+<p><strong>攻击与威胁</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/cnhnj3v17w1vcsgvaa5v0zof2">CrowdStrike 披露针对 Apereo CAS 的 LLM 辅助连续入侵</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/fkz1tceiy3o1p46y47bvbetpg">HashiCorp CI/CD 凭据泄露，涉及 Terraform、Vault 等 12 个仓库</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/usidocuv1jzs6yehv794wnpf5">GitHub 确认约 4,300 个内部仓库在供应链攻击中泄露企业客户信息</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/v6i41lx5iegtz922v678107t7">PLUME CASTLE 利用 NetScaler 与 SharePoint 部署 FLASHHILL 和 COLDSTART 实施长期间谍活动</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/j5xobtxqy5ckw3dff75w4korq">VAPOR PANDA 使用 ARTEX 攻击近 60 个国家和地区的约 290 家组织</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/bvvv0kjzrpfmwez7iezglndia">Dragos 披露 TURNTAG 恶意软件篡改 Rockwell Automation PLC 安全设置</a></li></ul>
+<p><strong>研究与披露</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/gwgfg3b2r7j5zu0n4g54prcrb">Google Formbox SSTI 漏洞利用链分析：services.google.com 远程代码执行</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/ljxxgdhm6y1qz5w6lgzyiu4zb">Eaton Zveare 披露 6 国移民与签证系统“God Mode”漏洞</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/oxf2ib6ybborjydm9bogtifmi">orjson 严重漏洞可导致任意代码执行，CVE-2026-111182 等仍未修复</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/u81fren8n0fj2plwlouw0dx62">Pwn2Own Berlin 2026：使用 Codex 攻破 Safari 的 WebKit 利用链分析</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/x3wqxm101toyjstoonqqria5p">MediaTek mt_wifi AP 驱动认证绕过、SAE 密钥恢复与预认证 DoS 分析</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/rninnl804d2n0mehooaa4z1lb">Azure Cosmos DB ChaosDB 漏洞利用链分析</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/lo8mh99ve2w1rg19dqslhjzij">Linux TCP/IP Use-After-Rebirth 漏洞分析：CVE-2026-143204 与 CVE-2026-143466</a></li></ul>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/weekly/2026-W50">https://supertoom.github.io/dailyinfo/weekly/2026-W50</a></p>]]></description>
+      <pubDate>Mon, 14 Dec 2026 02:00:19 GMT</pubDate>
+      <guid isPermaLink="false">weekly-2026-W50</guid>
+      <author>noreply@192.168.2.208 (DailyInfo)</author>
+    </item>
+    <item>
       <title><![CDATA[DailyInfo 周报 · 2026-W49 — 银狐类活动滥用 RdViewer 与 ScreenConnect 实现合法签名远控与深层驻留]]></title>
       <link>https://supertoom.github.io/dailyinfo/weekly/2026-W49</link>
       <description><![CDATA[<p>攻击面从漏洞走向真实利用：CISA 将 GeoServer 与 Drupal Core 三项漏洞纳入 KEV 目录确认正被利用，OpenJDK Java4Shell 也已出现攻击尝试，防御方持续以清单方式跟进已知被利用漏洞。</p>
