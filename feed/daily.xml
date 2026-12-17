@@ -9,6 +9,36 @@
     <ttl>30</ttl>
     <generator>DailyInfo (https://supertoom.github.io/dailyinfo/agent)</generator>
     <item>
+      <title><![CDATA[DailyInfo 日报 · 2026-12-17 — Cisco ASA 与 FTD 漏洞 CVE-2026-131524 已遭在野利用]]></title>
+      <link>https://supertoom.github.io/dailyinfo/daily/2026-12-17</link>
+      <description><![CDATA[<p>Cisco 已确认 CVE-2026-131524 在 Cisco Secure Firewall ASA 和 FTD 的 VPN web server 上遭到在野利用。</p>
+<p><strong>漏洞与在野利用</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/y1zucuxini2c94x8ho7wkmjif">Cisco ASA 与 FTD 漏洞 CVE-2026-131524 已遭在野利用</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/vdde69hzd8drdcbiz920l1fmx">Oracle Database Server XML DB 存在未授权远程代码执行漏洞 CVE-2026-127507</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/e2fvy9b4f1qj6zl7jk3g3fcgu">攻击者利用 SAP NetWeaver CVE-2026-120017 伪造管理员登录</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/uf8s267ldsh1emj5r3dma1xp7">Linux 内核 Dirty Wrap 漏洞 CVE-2026-145930 可使普通本地用户获得 root 并逃逸容器</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/n1oxlx775r1waypv30jz1j2ly">攻击者利用 FortiWeb CVE-2026-142383 创建后门管理员账户</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/o0alsyer599jismcmcvqv8r8u">CISA 将 VMware vCenter 与 ONLYOFFICE 两个已被在野利用的漏洞列入 KEV</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/fcddamclrtzs35tw0dvvaveqs">Chrome Stable 159.0.8154.107/.108 修复 236 项安全漏洞</a></li></ul>
+<p><strong>攻击与威胁</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/pee5s7b5706iazgrdf42qzlif">Trend Micro 确认遭 NemesIIS 漏洞利用，Partner Portal 客户数据泄露</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/y3pq1kjp0a2ntp69e0ry5c680">奇安信披露 Operation GOLDPAN：Lazarus 以假编程面试社工窃取加密钱包与 2FA 凭据</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/cj3qw3nko719n3dz69hyonhg2">Redis 两名开发者账户遭攻陷，恶意工作流被推送至多个仓库</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/jn2ikxaijje8qngq36zbrk2ev">Bex 供应链攻击通过篡改日志脱敏工具泄露云端密钥</a></li></ul>
+<p><strong>AI 安全</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/wzsans8onamsbqj7gqtlj6ges">ARTEX 自动化攻击平台利用技术债务入侵美国政府服务器</a></li></ul>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/daily/2026-12-17">https://supertoom.github.io/dailyinfo/daily/2026-12-17</a></p>]]></description>
+      <pubDate>Thu, 17 Dec 2026 00:00:34 GMT</pubDate>
+      <guid isPermaLink="false">daily-2026-12-17</guid>
+      <author>noreply@192.168.2.208 (DailyInfo)</author>
+    </item>
+    <item>
+      <title><![CDATA[DailyInfo 日报 · 2026-12-16 — 攻击者利用 Microsoft IIS 漏洞 CVE-2026-142748 投放 NemesIIS Autohunt 蠕虫]]></title>
+      <link>https://supertoom.github.io/dailyinfo/daily/2026-12-16</link>
+      <description><![CDATA[<p>攻击者已利用 Microsoft .NET Framework 漏洞 CVE-2026-142748 攻击 IIS 与 ASP.NET 系统，并投放可自动发现目标、扫描和利用服务器的 NemesIIS Autohunt 蠕虫。</p>
+<p><strong>漏洞与在野利用</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/heidq3bmaysgiz7lz4uoi1lnn">Linux Kernel TCP 套接字状态转换 UAF 漏洞 CVE-2026-143204 致本地提权</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/lv1sv1czdfnuacfcxs8ti7uog">shadow-utils CVE-2026-150246 修复 AccountsService 组合触发的本地权限提升</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/en30zxnp0l59je1c1liga90h5">Act Security 披露 PickBucket 漏洞，影响 30 多个 S3 兼容存储产品</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/sq3ow941kal0wa4fgsgcmm7fw">Schneider Electric 多款工控产品存在未认证 RCE 漏洞 CVE-2026-127148</a></li></ul>
+<p><strong>攻击与威胁</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/ym80wofrdkmp2b1jkiktfm6gr">攻击者利用 Microsoft IIS 漏洞 CVE-2026-142748 投放 NemesIIS Autohunt 蠕虫</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/caf219fk2c6lpius19smeglxd">Deutz AG SerDia 软件供应链攻击波及数百家组织</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/bc11e3lso76fbgqficbg7kj3l">Europol 联合多国打击 Akira 勒索团伙，查获 300 余台服务器及 300 万欧元</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/as8fow2n3fgrnmh52ol3fvisa">攻击者污染 Popup Maker 插件通知源，利用 JavaScript 后门入侵 WordPress 网站</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/n4spmmdr7cc5hwd0ipoe7az7v">Akira 勒索团伙遭跨 13 国打击，运营基础设施被查获</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/a9et01ihtqo8e13msmxz24bnf">Citrix NetScaler 漏洞 CVE-2026-141110 疑遭 AI 代理利用并窃取配置</a></li></ul>
+<p><strong>研究与披露</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/omvkialod5da53d6bxobyvs6y">“Hidden Exploits”调查指认Kryptos Logic向Intellexa供应zero-day利用</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/f0chucizjn88bqz4nulpc1eru">研究人员从 Bitcoin Taproot 签名反推出 678 个私钥，涉及 103 BTC 资金</a></li></ul>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/daily/2026-12-16">https://supertoom.github.io/dailyinfo/daily/2026-12-16</a></p>]]></description>
+      <pubDate>Wed, 16 Dec 2026 00:00:33 GMT</pubDate>
+      <guid isPermaLink="false">daily-2026-12-16</guid>
+      <author>noreply@192.168.2.208 (DailyInfo)</author>
+    </item>
+    <item>
       <title><![CDATA[DailyInfo 日报 · 2026-12-15 — NemesIIS 在野利用已致 96 个组织代码执行，Microsoft 补丁后仍需清理后门]]></title>
       <link>https://supertoom.github.io/dailyinfo/daily/2026-12-15</link>
       <description><![CDATA[<p>NemesIIS（CVE-2026-142748，CVSS 9.8）已被用于攻击 96 个组织，包括美国联邦、州和地方政府系统。漏洞位于 classic ASP.NET on IIS，攻击者无需登录即可通过构造 GET 请求执行代码；Microsoft 于 12 月 8 日修复，公开 PoC 于 12 月 9 日出现。</p>
@@ -438,40 +468,6 @@
 <p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/daily/2026-11-18">https://supertoom.github.io/dailyinfo/daily/2026-11-18</a></p>]]></description>
       <pubDate>Wed, 18 Nov 2026 00:00:24 GMT</pubDate>
       <guid isPermaLink="false">daily-2026-11-18</guid>
-      <author>noreply@192.168.2.208 (DailyInfo)</author>
-    </item>
-    <item>
-      <title><![CDATA[DailyInfo 日报 · 2026-11-17 — Rapid7发现CVE-2026-90436已被用于攻击Atlassian Confluence Data Center和N-able N-central]]></title>
-      <link>https://supertoom.github.io/dailyinfo/daily/2026-11-17</link>
-      <description><![CDATA[<p>Rapid7 MDR于11月13日在客户环境中检测到CVE-2026-90436对Atlassian Confluence Data Center的利用，N-able也报告了针对N-central的强关联漏洞在野利用。</p>
-<p><strong>漏洞与在野利用</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/npdhl1v55b5kdqnab2s0etv9h">Rapid7发现CVE-2026-90436已被用于攻击Atlassian Confluence Data Center和N-able N-central</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/t9wrlous51du7grvxh1vej6dd">CERT/CC 披露 macOS APFS Unicode 路径碰撞漏洞，影响 HashiCorp go-slug、Deno、Libarchive 和 setuptools</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/f1pcvmbn6syja58uaunr4cute">Microsoft 软件缺陷引发全球 Microsoft 365 近 24 小时服务中断</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/nyd4hh8a7m5q933cuuvf2ko4j">Linux 内核 NoisyTCP 漏洞 CVE-2026-99288 可远程崩溃服务器</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/djfa909y6nwc1azjo9fjk9eqy">攻击者开始探测 Copeland XWEB EVO 制冷控制器新披露漏洞</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/a03tl88k6ybstxua2550dwhmq">Danfoss AK-SM800A 制冷控制器曝出 6 个未修复漏洞，可绕过登录远程接管</a></li></ul>
-<p><strong>攻击与威胁</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/wy00ijr8g20kod2rcokcs0tos">Barracuda 遭 Artex 驱动的云环境入侵，攻击持续约 44 小时</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/h9apyz5zi8bgzvqveztpgfzgd">SilentAir 与 LIMINAL PANDA 入侵移动网络，拦截通话和短信</a></li></ul>
-<p><strong>研究与披露</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/es8fim15uyb01mav2xou16cyd">ONLYOFFICE Docs 五个漏洞可由只读权限链至容器 root</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/l67lk0sgay5edtvxvrq5uqess">Gitea diffpatch 补丁路径可触发 Git 钩子执行，CVE-2026-60004</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/zuc07ygmgxny20pq5v7u0scuh">Craft CMS CVE-2026-115938 Twig 沙箱逃逸至 RCE 复现</a></li></ul>
-<p><strong>AI 安全</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/qfjozx1rpstn1hhg8f5azqh9h">GTIG 报告多 Agent 攻击框架、LLMJacking 与 AI 信息操纵已用于在野行动</a></li></ul>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/daily/2026-11-17">https://supertoom.github.io/dailyinfo/daily/2026-11-17</a></p>]]></description>
-      <pubDate>Tue, 17 Nov 2026 00:00:23 GMT</pubDate>
-      <guid isPermaLink="false">daily-2026-11-17</guid>
-      <author>noreply@192.168.2.208 (DailyInfo)</author>
-    </item>
-    <item>
-      <title><![CDATA[DailyInfo 日报 · 2026-11-16 — FBI 警告 ARTEX AI 渗透测试框架被用于全球多行业攻击]]></title>
-      <link>https://supertoom.github.io/dailyinfo/daily/2026-11-16</link>
-      <description><![CDATA[<p>FBI 警告，开源 AI 渗透测试框架 ARTEX 已被多个威胁行为者武器化，自 2026 年 8 月起用于金融、政府、科技、国防和医疗等行业的全球攻击。</p>
-<p><strong>攻击与威胁</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/k4uuj5trh7l8y7g1ko080x2rr">FBI 警告 ARTEX AI 渗透测试框架被用于全球多行业攻击</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/tog6u532ub8dq1yucwbn56k99">Fireworks AI 密钥泄露导致 Cursor Marketplace 供应被植入 Claude Code 恶意扩展</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/xa3luvbw2zj4cvxy6ym74713s">La Poste 子公司 Maileva 遭网络攻击，2200 万人姓名和邮政地址泄露</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/sk7veseq005bbedhfnw2rqegr">TSMC 员工数据泄露，6.9GB 数据疑与云服务商遭入侵有关</a></li></ul>
-<p><strong>研究与披露</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/xd9ub2ylkejv4lczx8263vksb">Microsoft Defender for macOS 本地权限提升漏洞利用链分析</a></li></ul>
-<p><strong>AI 安全</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/lwqu8o28wvvjee598g7ec1in2">香港大学发布 FuzzAnything 智能模糊测试平台，评估覆盖 20 个开源库</a></li></ul>
-<p><strong>政策法规</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/syiens59ccuc9lmtn233vr8gd">意大利因 Facebook Android 图库访问默认开启问题罚款 Meta €805 million</a></li></ul>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/daily/2026-11-16">https://supertoom.github.io/dailyinfo/daily/2026-11-16</a></p>]]></description>
-      <pubDate>Mon, 16 Nov 2026 00:00:38 GMT</pubDate>
-      <guid isPermaLink="false">daily-2026-11-16</guid>
       <author>noreply@192.168.2.208 (DailyInfo)</author>
     </item>
   </channel>
