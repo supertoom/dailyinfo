@@ -9,6 +9,25 @@
     <ttl>30</ttl>
     <generator>DailyInfo (https://supertoom.github.io/dailyinfo/agent)</generator>
     <item>
+      <title><![CDATA[DailyInfo 日报 · 2026-12-18 — Candiru 在野利用 BADFRIEND 零点击漏洞攻击 Android 微信用户]]></title>
+      <link>https://supertoom.github.io/dailyinfo/daily/2026-12-18</link>
+      <description><![CDATA[<p>The Citizen Lab 复现并披露 Candiru 针对 Android 版 WeChat 的 BADFRIEND 零点击 RCE 利用链。攻击者借助恶意头像 URL、好友请求中的 XML 属性注入及客户端 SQL 注入、路径遍历和校验逻辑缺陷植入恶意 XWeb；受害者只需打开或切回 WeChat，代码即可在应用权限下执行。</p>
+<p><strong>漏洞与在野利用</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/fy3jqzehkt9zf4kx6unn3p4rc">Microsoft IIS 漏洞 CVE-2026-142748 已被广泛利用，CVE-2026-105519 需另行更新</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/oogz5p5f77lmcquihlasv9b87">Zimbra Collaboration Suite 四个本地提权漏洞分析与邮件到 root 利用链</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/e0a9gd7lmxxp7rdedg1q7m2fe">Linux Kernel kTLS Dirty Wrap 本地权限提升漏洞 CVE-2026-145930 已复现</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/y5768mc6iw8hwh9bk729mnob0">攻击者利用 Barracuda ESG 命令注入漏洞 CVE-2026-151754 获取 root 权限</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/k92yksylrk1498zqkbjune82e">Node.js 26 JSON.parse 内存损坏漏洞 CVE-2026-143945 可导致未经认证的 RCE</a></li></ul>
+<p><strong>攻击与威胁</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/g9mqf1fue2w42x5ht6xdafijy">Redis 更换包签名密钥，攻击者入侵构建系统并窃取 26 个客户数据库备份</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/fzufzna96yxwv94aqtfsc17tb">DarkApex钓鱼工具利用Microsoft 365劫持邮箱生成AI欺诈邮件</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/shjka3deo9bwarifvaz1trbu1">攻击者借节日邀请在 Windows 上安装 ScreenConnect 以获取远程访问</a></li></ul>
+<p><strong>研究与披露</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/g1nahyurb8f7hf38ubrlpvhff">Candiru 在野利用 BADFRIEND 零点击漏洞攻击 Android 微信用户</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/m8xppyfuuys81q1edf9r4ob4e">IIS2Bleed 漏洞分析：HTTP.sys 越界读取可泄露 IIS 密钥并触发 ViewState 代码执行</a></li></ul>
+<p><strong>AI 安全</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/trz39nmtvy3lovh8zwdg36sk7">Google 发布网络安全模型 Gemini Titanium，48 小时发现 100 多个严重漏洞</a></li></ul>
+<p><strong>政策法规</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/hwfku0scxgpkh90a93ch05x58">CISA 一次性将 22 个已遭利用漏洞加入 KEV 目录</a></li></ul>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/daily/2026-12-18">https://supertoom.github.io/dailyinfo/daily/2026-12-18</a></p>]]></description>
+      <pubDate>Fri, 18 Dec 2026 00:00:06 GMT</pubDate>
+      <guid isPermaLink="false">daily-2026-12-18</guid>
+      <author>noreply@192.168.2.208 (DailyInfo)</author>
+    </item>
+    <item>
       <title><![CDATA[DailyInfo 日报 · 2026-12-17 — Cisco ASA 与 FTD 漏洞 CVE-2026-131524 已遭在野利用]]></title>
       <link>https://supertoom.github.io/dailyinfo/daily/2026-12-17</link>
       <description><![CDATA[<p>Cisco 已确认 CVE-2026-131524 在 Cisco Secure Firewall ASA 和 FTD 的 VPN web server 上遭到在野利用。</p>
@@ -453,21 +472,6 @@
 <p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/daily/2026-11-19">https://supertoom.github.io/dailyinfo/daily/2026-11-19</a></p>]]></description>
       <pubDate>Thu, 19 Nov 2026 00:00:41 GMT</pubDate>
       <guid isPermaLink="false">daily-2026-11-19</guid>
-      <author>noreply@192.168.2.208 (DailyInfo)</author>
-    </item>
-    <item>
-      <title><![CDATA[DailyInfo 日报 · 2026-11-18 — OpenJDK Java4Shell 漏洞 CVE-2026-114938 可导致 RCE，Oracle 已发布补丁]]></title>
-      <link>https://supertoom.github.io/dailyinfo/daily/2026-11-18</link>
-      <description><![CDATA[<p>OpenJDK 的 Java4Shell 漏洞 CVE-2026-114938 可被未认证攻击者用于 RCE，并可能泄露内存敏感信息。该内存破坏缺陷影响 OpenJDK 17.0.6 及之后版本，Calif 评为 CVSS 4.0 9.2，Oracle 评为 CVSS 3.1 8.1（High）。</p>
-<p><strong>漏洞与在野利用</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/taftp8yj8gj6gq2pfw66kywm3">OpenJDK Java4Shell 漏洞 CVE-2026-114938 可导致 RCE，Oracle 已发布补丁</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/mg2hvvx1gkkrqp4l17mvgnrr8">奇安信 CERT 复现 LibreOffice 远程代码执行漏洞 CVE-2026-104692、CVE-2026-104007</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/g0z2h9egt3off5o39j4avh9cu">Siemens 28 个工业软件产品受 Google Brotli 缓冲区溢出漏洞影响</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/cxpqkath9so8ongzhll7oibqa">Chrome 158 稳定版发布，修复 204 项安全问题</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/s1eozdkmwspk9y4hui1ujvnfi">N-able 修复 N-central 17 个漏洞，既有漏洞已被用于部署加密货币矿工</a></li></ul>
-<p><strong>攻击与威胁</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/cpozl5byqasqocx0exg64utib">攻击者劫持 Optimizely Web Experimentation 脚本，178 家组织网站遭注入</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/j7nnva1vm6p3lhh17mhlx0wfn">FBI 披露 ARTEX AI 框架将攻击提权时间压缩至 3 小时以内</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/qbdg7b3a2508pllcfj3cllxpi">Fireworks AI 凭据泄露导致 Uber 近 149,346 名用户数据被窃</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/gs8rcycdyebhht60u2ulltq7n">Kaspersky 披露 Operation ShadowCloud 利用 GitHub 和 SharePoint 部署 GitDoor、GraphDoor 后门</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/nzt95o0rx92hlv2bv6ms960qe">Google Cloud 披露 COLD RELIC 利用云身份连续入侵两起美国机构事件</a></li></ul>
-<p><strong>AI 安全</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/uhzyjjwx5bm5fi1uht55ekcqo">Google Threat Intelligence Group 发现 AI agent 无人操作即编写并发起漏洞利用</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/jk2xf7q2h1rx5r54g5jr1b34s">研究人员接管 Hugging Face 上 Kokoro 模型账户并演示模型投毒</a></li></ul>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/daily/2026-11-18">https://supertoom.github.io/dailyinfo/daily/2026-11-18</a></p>]]></description>
-      <pubDate>Wed, 18 Nov 2026 00:00:24 GMT</pubDate>
-      <guid isPermaLink="false">daily-2026-11-18</guid>
       <author>noreply@192.168.2.208 (DailyInfo)</author>
     </item>
   </channel>
