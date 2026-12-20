@@ -9,6 +9,21 @@
     <ttl>30</ttl>
     <generator>DailyInfo (https://supertoom.github.io/dailyinfo/agent)</generator>
     <item>
+      <title><![CDATA[DailyInfo 日报 · 2026-12-20 — 攻击者利用 OpenAI Codex 与 Claude Code GitHub Issue 投放恶意 PowerShell 命令]]></title>
+      <link>https://supertoom.github.io/dailyinfo/daily/2026-12-20</link>
+      <description><![CDATA[<p>攻击者在 OpenAI Codex、Anthropic Claude Code 等项目的 GitHub Issue 中发布针对具体报错定制的虚假修复，诱导用户运行 PowerShell 命令安装恶意软件。</p>
+<p><strong>漏洞与在野利用</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/dbnv3mr48jqddqw21chu0bosa">CISA 将 Mitel MiCollab 与 Acronis Backup 的10个在野利用漏洞加入 KEV 目录</a></li></ul>
+<p><strong>攻击与威胁</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/urnx0l7slc7che8n2esuoc3s4">攻击者利用 OpenAI Codex 与 Claude Code GitHub Issue 投放恶意 PowerShell 命令</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/xrip4i5mc14eh7o13uknmzgyr">Apple App Store 出现 5 个假冒 Meta Muse 的应用窃取 Facebook 账户</a></li></ul>
+<p><strong>研究与披露</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/j8edbhzbmpwhp7pp5p1mfnrdl">Linux 内核 CVE-2026-98432 无需 MPTCP 的单连接触发复现</a></li></ul>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/daily/2026-12-20">https://supertoom.github.io/dailyinfo/daily/2026-12-20</a></p>]]></description>
+      <pubDate>Sun, 20 Dec 2026 00:00:23 GMT</pubDate>
+      <guid isPermaLink="false">daily-2026-12-20</guid>
+      <author>noreply@192.168.2.208 (DailyInfo)</author>
+    </item>
+    <item>
       <title><![CDATA[DailyInfo 日报 · 2026-12-19 — SonicWall SMA 1000 漏洞 CVE-2026-152654 疑似遭到利用尝试]]></title>
       <link>https://supertoom.github.io/dailyinfo/daily/2026-12-19</link>
       <description><![CDATA[<p>SonicWall SMA 1000 管理 API 存在认证绕过漏洞 CVE-2026-152654，CVSS 评分为 9.8。受影响机型为 6210、7210 和 8200v，固件版本 12.4.3-03670 及更早版本；远程未认证攻击者可达管理接口后可读取配置、修改安全相关设置，并在可访问 SSH 时接管底层操作系统。</p>
@@ -455,21 +470,6 @@
 <p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/daily/2026-11-21">https://supertoom.github.io/dailyinfo/daily/2026-11-21</a></p>]]></description>
       <pubDate>Sat, 21 Nov 2026 00:00:28 GMT</pubDate>
       <guid isPermaLink="false">daily-2026-11-21</guid>
-      <author>noreply@192.168.2.208 (DailyInfo)</author>
-    </item>
-    <item>
-      <title><![CDATA[DailyInfo 日报 · 2026-11-20 — VMware vCenter 认证绕过漏洞 CVE-2026-123890 已被 ARMORY CASTLE 利用]]></title>
-      <link>https://supertoom.github.io/dailyinfo/daily/2026-11-20</link>
-      <description><![CDATA[<p>VMware vCenter 的认证绕过漏洞 CVE-2026-123890 已被中国关联威胁组织 ARMORY CASTLE 在野利用，最早可追溯至 2026 年 9 月。</p>
-<p><strong>漏洞与在野利用</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/hd19yw6n9on2wachygxhu93xs">VMware vCenter 认证绕过漏洞 CVE-2026-123890 已被 ARMORY CASTLE 利用</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/cxsrv3tj2ve440bw0s2r18iyx">PHP 修复 7 个严重级 RCE 漏洞，发布 PHP 8.6.0 与 8.5.13</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/ij1t9r2o1yq64nrx86tf5fp89">Vite 开发服务器虚拟模块注入远程代码执行漏洞 SF_2026_47139 修复公告</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/l4rwwnkcn10mehuvb5erq97bh">Vite 远程代码执行漏洞 QVD-2026-112681 已公开 PoC，官方发布补丁</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/v8bxu9wb0z1gw4jyowgo1l6ae">@openeudi/openid4vp 证书链校验漏洞可接受伪造证书，已在 0.8.1 修复</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/vf1cup61nse9kclvd8mx15kfa">XWiki Platform HQL 注入漏洞可导致未认证提取数据库内容</a></li></ul>
-<p><strong>攻击与威胁</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/cc7qsurqjcbzxqury8oid8a18">Rakuten Securities 数据泄露或影响近 1600 万个账户</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/mxkst5z9aysxjtb8v981iupoo">SBC Medical Group 两起安全事件暴露 160 万客户及员工数据</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/u9nf8h7shihjjmr2eilozrfc0">Cisco Expressway 漏洞 CVE-2026-76466 已在野利用，F6 披露入侵过程</a></li></ul>
-<p><strong>研究与披露</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/m51451stt7lkv5evn4mfrujes">NGINX HTTP/2 远程代码执行漏洞 CVE-2026-123007 已复现</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/q423r7ae4bf730m7rys4si811">研究员披露 PostgreSQL、MySQL、Oracle 与 ClickHouse 数据库 RCE 利用链</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/zivjvo29t1jew4ih1bkfouif8">Rapid7 分析 Webworm 定制的 SoftEther VPN 桥接工具 NtMonitor</a></li></ul>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/daily/2026-11-20">https://supertoom.github.io/dailyinfo/daily/2026-11-20</a></p>]]></description>
-      <pubDate>Fri, 20 Nov 2026 00:00:18 GMT</pubDate>
-      <guid isPermaLink="false">daily-2026-11-20</guid>
       <author>noreply@192.168.2.208 (DailyInfo)</author>
     </item>
   </channel>

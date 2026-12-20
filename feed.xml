@@ -9,6 +9,50 @@
     <ttl>30</ttl>
     <generator>DailyInfo (https://supertoom.github.io/dailyinfo/agent)</generator>
     <item>
+      <title><![CDATA[攻击者利用 OpenAI Codex 与 Claude Code GitHub Issue 投放恶意 PowerShell 命令]]></title>
+      <link>https://supertoom.github.io/dailyinfo/items/urnx0l7slc7che8n2esuoc3s4</link>
+      <description><![CDATA[<p>攻击者在 OpenAI Codex、Anthropic Claude Code 等项目的 GitHub Issue 中发布针对具体报错定制的虚假修复，诱导用户运行 PowerShell 命令安装恶意软件。</p>
+<p>🔗 <a href="https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/">阅读原文</a></p>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/urnx0l7slc7che8n2esuoc3s4">https://supertoom.github.io/dailyinfo/items/urnx0l7slc7che8n2esuoc3s4</a></p>]]></description>
+      <category>攻击活动</category>
+      <pubDate>Sat, 19 Dec 2026 15:26:32 GMT</pubDate>
+      <guid isPermaLink="false">urnx0l7slc7che8n2esuoc3s4</guid>
+      <author>noreply@192.168.2.208 (BleepingComputer)</author>
+    </item>
+    <item>
+      <title><![CDATA[CISA 将 Mitel MiCollab 与 Acronis Backup 的10个在野利用漏洞加入 KEV 目录]]></title>
+      <link>https://supertoom.github.io/dailyinfo/items/dbnv3mr48jqddqw21chu0bosa</link>
+      <description><![CDATA[<p>CISA 将 Mitel MiCollab、MiVB SVI 和 Acronis Backup for cPanel &amp; WHM 的10个漏洞加入 KEV 目录，厂商均确认相关漏洞已在真实攻击中使用，但尚未公开归因到具体攻击组织。</p>
+<p>🔗 <a href="https://securityaffairs.com/205952/security/u-s-cisa-adds-acronis-and-mitel-flaws-to-its-known-exploited-vulnerabilities-catalog.html">阅读原文</a></p>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/dbnv3mr48jqddqw21chu0bosa">https://supertoom.github.io/dailyinfo/items/dbnv3mr48jqddqw21chu0bosa</a></p>]]></description>
+      <category>漏洞与在野利用</category>
+      <pubDate>Sat, 19 Dec 2026 11:43:56 GMT</pubDate>
+      <guid isPermaLink="false">dbnv3mr48jqddqw21chu0bosa</guid>
+      <author>noreply@192.168.2.208 (Security Affairs)</author>
+    </item>
+    <item>
+      <title><![CDATA[Linux 内核 CVE-2026-98432 无需 MPTCP 的单连接触发复现]]></title>
+      <link>https://supertoom.github.io/dailyinfo/items/j8edbhzbmpwhp7pp5p1mfnrdl</link>
+      <description><![CDATA[<p>Google Project Zero 研究员 Jann Horn 在实验室中通过单个普通 TCP 连接触发 Linux 内核 CVE-2026-98432，说明关闭 Multipath TCP 并不能规避该漏洞。</p>
+<p>🔗 <a href="https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html">阅读原文</a></p>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/j8edbhzbmpwhp7pp5p1mfnrdl">https://supertoom.github.io/dailyinfo/items/j8edbhzbmpwhp7pp5p1mfnrdl</a></p>]]></description>
+      <category>细节披露</category>
+      <pubDate>Sat, 19 Dec 2026 07:23:54 GMT</pubDate>
+      <guid isPermaLink="false">j8edbhzbmpwhp7pp5p1mfnrdl</guid>
+      <author>noreply@192.168.2.208 (The Hacker News)</author>
+    </item>
+    <item>
+      <title><![CDATA[Apple App Store 出现 5 个假冒 Meta Muse 的应用窃取 Facebook 账户]]></title>
+      <link>https://supertoom.github.io/dailyinfo/items/xrip4i5mc14eh7o13uknmzgyr</link>
+      <description><![CDATA[<p>5 个假冒 Meta Muse 的 iOS 应用被用于窃取 Facebook 账户，即使启用双因素认证也可能中招。应用上架时伪装成无害 AI 工具，运行后通过远程配置切换为 Facebook 登录页，将凭据与会话发送至外部服务器，攻击者随后可访问 Pages、广告账户预算及通过 Accounts Center 关联的 Instagram、WhatsApp。</p>
+<p>🔗 <a href="https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html">阅读原文</a></p>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/xrip4i5mc14eh7o13uknmzgyr">https://supertoom.github.io/dailyinfo/items/xrip4i5mc14eh7o13uknmzgyr</a></p>]]></description>
+      <category>攻击活动</category>
+      <pubDate>Sat, 19 Dec 2026 06:57:04 GMT</pubDate>
+      <guid isPermaLink="false">xrip4i5mc14eh7o13uknmzgyr</guid>
+      <author>noreply@192.168.2.208 (The Hacker News)</author>
+    </item>
+    <item>
       <title><![CDATA[Node.js 26 JSON.parse 远程代码执行漏洞 CVE-2026-143945 已披露]]></title>
       <link>https://supertoom.github.io/dailyinfo/items/dtulpaxhryj93vuuspip3v5r5</link>
       <description><![CDATA[<p>Node.js 26.x 的 JSON.parse 存在远程代码执行漏洞 CVE-2026-143945，CVSS 9.8，利用 V8 14.6 迭代式 JSON 解析器的 CWE-416 缺陷。</p>
@@ -513,50 +557,6 @@
       <pubDate>Thu, 17 Dec 2026 10:00:00 GMT</pubDate>
       <guid isPermaLink="false">hmgo4vt8dz9vdqpyxp72r8ldr</guid>
       <author>noreply@192.168.2.208 (BleepingComputer)</author>
-    </item>
-    <item>
-      <title><![CDATA[Google 发布网络安全模型 Gemini Titanium，48 小时发现 100 多个严重漏洞]]></title>
-      <link>https://supertoom.github.io/dailyinfo/items/trz39nmtvy3lovh8zwdg36sk7</link>
-      <description><![CDATA[<p>Google 发布专为网络防御任务训练的 Gemini Titanium，支持漏洞发现、利用、渗透测试、修补、恶意软件逆向分析、安全运营和 AI 系统红队测试。</p>
-<p>🔗 <a href="https://www.secrss.com/articles/96668">阅读原文</a></p>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/trz39nmtvy3lovh8zwdg36sk7">https://supertoom.github.io/dailyinfo/items/trz39nmtvy3lovh8zwdg36sk7</a></p>]]></description>
-      <category>AI 安全</category>
-      <pubDate>Thu, 17 Dec 2026 09:47:42 GMT</pubDate>
-      <guid isPermaLink="false">trz39nmtvy3lovh8zwdg36sk7</guid>
-      <author>noreply@192.168.2.208 (安全内参)</author>
-    </item>
-    <item>
-      <title><![CDATA[Linux Kernel kTLS Dirty Wrap 本地权限提升漏洞 CVE-2026-145930 公布]]></title>
-      <link>https://supertoom.github.io/dailyinfo/items/aw91pmihy8era24n8qj6p0v7i</link>
-      <description><![CDATA[<p>Linux Kernel kTLS 存在 Dirty Wrap 本地权限提升漏洞 CVE-2026-145930，影响 4.20 ≤ Linux Kernel &lt; 6.1.195、6.6.* &lt; 6.6.165、6.12.* &lt; 6.12.122、6.18.* &lt; 6.18.68、7.3.* &lt; 7.3.9 及 &lt; 7.4-rc6 主线版本。</p>
-<p>🔗 <a href="https://mp.weixin.qq.com/s?__biz=Mzg2NjgzNjA5NQ==&amp;mid=2247526741&amp;idx=1&amp;sn=af54de54091ff5ceeb908fc739b13b74">阅读原文</a></p>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/aw91pmihy8era24n8qj6p0v7i">https://supertoom.github.io/dailyinfo/items/aw91pmihy8era24n8qj6p0v7i</a></p>]]></description>
-      <category>漏洞与在野利用</category>
-      <pubDate>Thu, 17 Dec 2026 08:42:00 GMT</pubDate>
-      <guid isPermaLink="false">aw91pmihy8era24n8qj6p0v7i</guid>
-      <author>noreply@192.168.2.208 (深信服千里目安全实验室)</author>
-    </item>
-    <item>
-      <title><![CDATA[ICO 因 NHS Dumfries & Galloway 数据被盗罚款 £102,900]]></title>
-      <link>https://supertoom.github.io/dailyinfo/items/jg7vvi17chh01plugrjpa6gbb</link>
-      <description><![CDATA[<p>英国数据保护监管机构 ICO 因 NHS Dumfries &amp; Galloway 在 2024 年两次安全事件中违反 UK GDPR，罚款 £102,900。</p>
-<p>🔗 <a href="https://www.infosecurity-magazine.com/news/ico-fines-nhs-dumfries-galloway/">阅读原文</a></p>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/jg7vvi17chh01plugrjpa6gbb">https://supertoom.github.io/dailyinfo/items/jg7vvi17chh01plugrjpa6gbb</a></p>]]></description>
-      <category>攻击活动</category>
-      <pubDate>Thu, 17 Dec 2026 08:23:00 GMT</pubDate>
-      <guid isPermaLink="false">jg7vvi17chh01plugrjpa6gbb</guid>
-      <author>noreply@192.168.2.208 (Infosecurity Magazine)</author>
-    </item>
-    <item>
-      <title><![CDATA[GitHub Actions 锁定依赖以固定 CI 执行代码的防护方法与边界]]></title>
-      <link>https://supertoom.github.io/dailyinfo/items/v29arqpn437o97fi8jkeynq52</link>
-      <description><![CDATA[<p>GitHub Actions 工作流 lockfile 可记录每个 Action 及其间接依赖对应的提交哈希，使标签移动后仍执行已锁定版本，并可由 Dependabot 发起更新供人工审查。</p>
-<p>🔗 <a href="https://www.helpnetsecurity.com/2026/12/17/github-actions-workflow-security/">阅读原文</a></p>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/v29arqpn437o97fi8jkeynq52">https://supertoom.github.io/dailyinfo/items/v29arqpn437o97fi8jkeynq52</a></p>]]></description>
-      <category>蓝队与运营</category>
-      <pubDate>Thu, 17 Dec 2026 07:30:53 GMT</pubDate>
-      <guid isPermaLink="false">v29arqpn437o97fi8jkeynq52</guid>
-      <author>noreply@192.168.2.208 (Help Net Security)</author>
     </item>
   </channel>
 </rss>

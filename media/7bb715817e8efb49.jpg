@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 224" role="img" aria-labelledby="t d"
+     font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">
+  <title id="t">The sk_msg ring</title>
+  <desc id="d">A row of slots. Slots 0 and 1 hold entries, the rest are empty. sg.start points at slot 0, the first used slot. sg.end points at slot 2, the first free slot. Stepping forward from the last slot leads back to slot 0.</desc>
+  <rect width="680" height="224" rx="8" fill="#0f1112"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#737a80"/>
+    </marker>
+    <marker id="ptr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#a9b0b6"/>
+    </marker>
+  </defs>
+
+  <!-- wrap-around arrow -->
+  <path d="M 606 76 C 606 30, 560 24, 500 24 L 180 24 C 120 24, 74 30, 74 68" fill="none" stroke="#737a80" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#ah)"/>
+  <rect x="184" y="13" width="312" height="22" fill="#0f1112"/>
+  <text x="340" y="28" text-anchor="middle" font-size="12" fill="#a9b0b6">the slot after the last one is slot 0</text>
+
+  <!-- used slots -->
+  <g>
+    <rect x="20" y="78" width="108" height="56" rx="7" fill="#1b2340" stroke="#7d9bff" stroke-width="1.5"/>
+    <rect x="138" y="78" width="108" height="56" rx="7" fill="#1b2340" stroke="#7d9bff" stroke-width="1.5"/>
+    <g text-anchor="middle">
+      <text x="74" y="102" font-size="14" fill="#e8eaec">entry</text>
+      <text x="74" y="121" font-size="10" fill="#a9b0b6">page, start, len</text>
+      <text x="192" y="102" font-size="14" fill="#e8eaec">entry</text>
+      <text x="192" y="121" font-size="10" fill="#a9b0b6">page, start, len</text>
+    </g>
+  </g>
+
+  <!-- empty slots -->
+  <g fill="none" stroke="#33383c" stroke-width="1.5" stroke-dasharray="5 4">
+    <rect x="256" y="78" width="108" height="56" rx="7"/>
+    <rect x="374" y="78" width="108" height="56" rx="7"/>
+    <rect x="552" y="78" width="108" height="56" rx="7"/>
+  </g>
+  <g text-anchor="middle" font-size="13" fill="#737a80">
+    <text x="310" y="111">empty</text>
+    <text x="428" y="111">empty</text>
+    <text x="606" y="111">empty</text>
+    <text x="517" y="112" font-size="18" letter-spacing="3">...</text>
+  </g>
+
+  <!-- slot numbers -->
+  <g text-anchor="middle" font-size="11.5" fill="#737a80">
+    <text x="74" y="150">slot 0</text>
+    <text x="192" y="150">slot 1</text>
+    <text x="310" y="150">slot 2</text>
+    <text x="428" y="150">slot 3</text>
+    <text x="606" y="150">last slot</text>
+  </g>
+
+  <!-- pointers -->
+  <g stroke="#a9b0b6" stroke-width="1.5" fill="none">
+    <path d="M 74 180 L 74 158" marker-end="url(#ptr)"/>
+    <path d="M 310 180 L 310 158" marker-end="url(#ptr)"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="74" y="196" font-size="13" fill="#e8eaec">sg.start</text>
+    <text x="74" y="209" font-size="10.5" fill="#737a80">first used slot</text>
+    <text x="310" y="196" font-size="13" fill="#e8eaec">sg.end</text>
+    <text x="310" y="209" font-size="10.5" fill="#737a80">first free slot</text>
+  </g>
+</svg>
