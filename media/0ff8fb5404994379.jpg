@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 184" role="img" aria-labelledby="t d"
+     font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">
+  <title id="t">Memory, in the order the allocator handed it out</title>
+  <desc id="d">Three pieces of memory side by side. First, the encryption buffer's first chunk, with room for the header, the 34 bytes and the 16-byte tag. Right after it, the 16 spliced bytes, which are slot 1's memory. Right after those, the buffer's next chunk, where send()'s piece starts. Slot 1 ends exactly where send()'s piece begins.</desc>
+  <rect width="680" height="184" rx="8" fill="#0f1112"/>
+  <defs>
+    <linearGradient id="fade" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0.6" stop-color="#1a1d20" stop-opacity="1"/>
+      <stop offset="1" stop-color="#1a1d20" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fadeline" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0.6" stop-color="#4a5157" stop-opacity="1"/>
+      <stop offset="1" stop-color="#4a5157" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <text x="20" y="24" font-size="12" fill="#a9b0b6">memory, in the order the allocator handed it out</text>
+
+  <!-- buffer, first chunk: header | 34 | 16 (tag) -->
+  <rect x="20" y="44" width="280" height="56" rx="7" fill="#1a1d20" stroke="#4a5157" stroke-width="1.5"/>
+  <g stroke="#4a5157" stroke-width="1.2" stroke-dasharray="3 3">
+    <path d="M 90 48 V 96"/>
+    <path d="M 210 48 V 96"/>
+  </g>
+  <g text-anchor="middle" font-size="12" fill="#c4c9ce">
+    <text x="55" y="77">header</text>
+    <text x="150" y="77">34</text>
+    <text x="255" y="77">16 (tag)</text>
+  </g>
+
+  <!-- 16 spliced bytes = slot 1's memory -->
+  <rect x="300" y="44" width="150" height="56" fill="#1b2340" stroke="#7d9bff" stroke-width="1.5"/>
+  <text x="375" y="77" text-anchor="middle" font-size="12" fill="#e8eaec">16 spliced bytes</text>
+
+  <!-- buffer, next chunk (continues) -->
+  <rect x="450" y="44" width="218" height="56" fill="url(#fade)"/>
+  <path d="M 668 44 H 450 V 100 H 668" fill="none" stroke="url(#fadeline)" stroke-width="1.5"/>
+  <text x="545" y="77" text-anchor="middle" font-size="12" fill="#c4c9ce">next chunk ...</text>
+
+  <!-- labels under the boxes -->
+  <g text-anchor="middle" font-size="11" fill="#a9b0b6">
+    <text x="160" y="120">buffer, first chunk</text>
+    <text x="375" y="120">slot 1's memory</text>
+    <text x="555" y="120">buffer, next chunk</text>
+  </g>
+
+  <!-- the boundary that matters -->
+  <path d="M 450 36 V 146" stroke="#f07178" stroke-width="1.5"/>
+  <text x="450" y="166" text-anchor="middle" font-size="12" fill="#f07178">slot 1 ends exactly where send()'s piece begins</text>
+</svg>

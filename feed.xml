@@ -9,6 +9,17 @@
     <ttl>30</ttl>
     <generator>DailyInfo (https://supertoom.github.io/dailyinfo/agent)</generator>
     <item>
+      <title><![CDATA[Samba 4.25.4、4.24.11 和 4.23.15 修复多个 AD DC 安全漏洞]]></title>
+      <link>https://supertoom.github.io/dailyinfo/items/m7pb6irbzknow46phr6xwirf0</link>
+      <description><![CDATA[<p>Samba 发布 4.25.4、4.24.11 和 4.23.15 安全版本，修复 14 个缺陷，其中多项可导致域接管、权限提升、内存泄露或远程代码执行。</p>
+<p>🔗 <a href="https://www.openwall.com/lists/oss-security/2026/12/20/2">阅读原文</a></p>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/m7pb6irbzknow46phr6xwirf0">https://supertoom.github.io/dailyinfo/items/m7pb6irbzknow46phr6xwirf0</a></p>]]></description>
+      <category>漏洞与在野利用</category>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="false">m7pb6irbzknow46phr6xwirf0</guid>
+      <author>noreply@192.168.2.208 (oss-security 邮件列表)</author>
+    </item>
+    <item>
       <title><![CDATA[攻击者利用 OpenAI Codex 与 Claude Code GitHub Issue 投放恶意 PowerShell 命令]]></title>
       <link>https://supertoom.github.io/dailyinfo/items/urnx0l7slc7che8n2esuoc3s4</link>
       <description><![CDATA[<p>攻击者在 OpenAI Codex、Anthropic Claude Code 等项目的 GitHub Issue 中发布针对具体报错定制的虚假修复，诱导用户运行 PowerShell 命令安装恶意软件。</p>
@@ -139,6 +150,17 @@
       <pubDate>Fri, 18 Dec 2026 15:00:21 GMT</pubDate>
       <guid isPermaLink="false">cmlfswkj91v0nv3z6hqs2biiu</guid>
       <author>noreply@192.168.2.208 (Unit 42)</author>
+    </item>
+    <item>
+      <title><![CDATA[Citizen Lab 披露 Candiru BADFRIEND 零点击 WeChat Android 利用链]]></title>
+      <link>https://supertoom.github.io/dailyinfo/items/hw9qinbju7eldu73zie6wodj7</link>
+      <description><![CDATA[<p>Citizen Lab 披露商业间谍软件厂商 Candiru 开发了针对 Android 版 WeChat 的零点击利用 BADFRIEND，受害者仅需打开或切回 WeChat 即可触发。</p>
+<p>🔗 <a href="https://securityaffairs.com/205878/malware/commercial-spyware-vendor-candiru-used-zero-click-exploit-to-target-wechat-android-users.html">阅读原文</a></p>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/hw9qinbju7eldu73zie6wodj7">https://supertoom.github.io/dailyinfo/items/hw9qinbju7eldu73zie6wodj7</a></p>]]></description>
+      <category>细节披露</category>
+      <pubDate>Fri, 18 Dec 2026 12:47:39 GMT</pubDate>
+      <guid isPermaLink="false">hw9qinbju7eldu73zie6wodj7</guid>
+      <author>noreply@192.168.2.208 (Security Affairs)</author>
     </item>
     <item>
       <title><![CDATA[FBI 披露朝鲜 TraderTraitor 通过虚假 CITA Lab 招聘窃取加密货币]]></title>
@@ -535,28 +557,6 @@
       <pubDate>Thu, 17 Dec 2026 10:55:27 GMT</pubDate>
       <guid isPermaLink="false">lo3d5ffpzk390zz03l12elczc</guid>
       <author>noreply@192.168.2.208 (SANS ISC)</author>
-    </item>
-    <item>
-      <title><![CDATA[Zimbra Collaboration Suite 四个本地提权漏洞分析与邮件到 root 利用链]]></title>
-      <link>https://supertoom.github.io/dailyinfo/items/oogz5p5f77lmcquihlasv9b87</link>
-      <description><![CDATA[<p>Rapid7 披露 Zimbra Collaboration Suite 四个可从 zimbra 账户提升至 root 的本地漏洞，CVE-2026-50057、CVE-2026-50056、CVE-2026-93645 和 CVE-2026-93640 的 CVSS 均为 7.8 High。</p>
-<p>🔗 <a href="https://www.rapid7.com/blog/post/ve-zimbra-privilege-escalation-and-email-to-root-part-4">阅读原文</a></p>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/oogz5p5f77lmcquihlasv9b87">https://supertoom.github.io/dailyinfo/items/oogz5p5f77lmcquihlasv9b87</a></p>]]></description>
-      <category>漏洞与在野利用</category>
-      <pubDate>Thu, 17 Dec 2026 10:28:42 GMT</pubDate>
-      <guid isPermaLink="false">oogz5p5f77lmcquihlasv9b87</guid>
-      <author>noreply@192.168.2.208 (Rapid7 CVE 公告)</author>
-    </item>
-    <item>
-      <title><![CDATA[AuroraEx 骗局投放 GhostBroker Android 恶意软件，利用 133 个漏洞获取 root 权限]]></title>
-      <link>https://supertoom.github.io/dailyinfo/items/hmgo4vt8dz9vdqpyxp72r8ldr</link>
-      <description><![CDATA[<p>AuroraEx 虚假投资平台通过社交工程诱导受害者侧载 GhostBroker Android 恶意软件和伪装成免费 VPN 的 DarkSwordBroker iOS 恶意软件。</p>
-<p>🔗 <a href="https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/">阅读原文</a></p>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/items/hmgo4vt8dz9vdqpyxp72r8ldr">https://supertoom.github.io/dailyinfo/items/hmgo4vt8dz9vdqpyxp72r8ldr</a></p>]]></description>
-      <category>攻击活动</category>
-      <pubDate>Thu, 17 Dec 2026 10:00:00 GMT</pubDate>
-      <guid isPermaLink="false">hmgo4vt8dz9vdqpyxp72r8ldr</guid>
-      <author>noreply@192.168.2.208 (BleepingComputer)</author>
     </item>
   </channel>
 </rss>
