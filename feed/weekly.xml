@@ -9,6 +9,25 @@
     <ttl>180</ttl>
     <generator>DailyInfo (https://supertoom.github.io/dailyinfo/agent)</generator>
     <item>
+      <title><![CDATA[DailyInfo 周报 · 2026-W51 — 攻击者利用 Microsoft IIS 漏洞 CVE-2026-142748 投放 NemesIIS Autohunt 蠕虫]]></title>
+      <link>https://supertoom.github.io/dailyinfo/weekly/2026-W51</link>
+      <description><![CDATA[<p>边界设备与 Web 服务器漏洞成为在野攻击主线，Cisco、SAP、Microsoft IIS、FortiWeb 和 SonicWall 均遭利用，Linux 内核漏洞则带来提权与容器逃逸风险。攻击者借软件更新、假招聘和恶意网页扩大窃密范围，ARTEX 还将技术债务串联成批量入侵手段。各国同步强化执法与披露，CISA 一次性将 22 个已遭利用漏洞加入 KEV 目录。</p>
+<p><strong>漏洞与在野利用</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/y1zucuxini2c94x8ho7wkmjif">Cisco ASA 与 FTD 漏洞 CVE-2026-131524 已遭在野利用</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/e2fvy9b4f1qj6zl7jk3g3fcgu">攻击者利用 SAP NetWeaver CVE-2026-120017 伪造管理员登录</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/fy3jqzehkt9zf4kx6unn3p4rc">Microsoft IIS 漏洞 CVE-2026-142748 已被广泛利用，CVE-2026-105519 需另行更新</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/n1oxlx775r1waypv30jz1j2ly">攻击者利用 FortiWeb CVE-2026-142383 创建后门管理员账户</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/uf8s267ldsh1emj5r3dma1xp7">Linux 内核 Dirty Wrap 漏洞 CVE-2026-145930 可使普通本地用户获得 root 并逃逸容器</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/heidq3bmaysgiz7lz4uoi1lnn">Linux Kernel TCP 套接字状态转换 UAF 漏洞 CVE-2026-143204 致本地提权</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/o0alsyer599jismcmcvqv8r8u">CISA 将 VMware vCenter 与 ONLYOFFICE 两个已被在野利用的漏洞列入 KEV</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/oucuavlnncay00j0t9mfybtk2">SonicWall SMA 1000 漏洞 CVE-2026-152654 疑似遭到利用尝试</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/a4sqqfh4z9awgnklk1tp9utdf">Microsoft 365 SoftSeal 漏洞被用于冒充 101 个品牌发起钓鱼攻击</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/wi4gzwnher1ow2ivrqapf2kqr">CISA 将 Vite 远程代码执行漏洞 CVE-2026-140097 加入 KEV 目录并要求联邦机构修复</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/vdde69hzd8drdcbiz920l1fmx">Oracle Database Server XML DB 存在未授权远程代码执行漏洞 CVE-2026-127507</a></li></ul>
+<p><strong>攻击与威胁</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/ym80wofrdkmp2b1jkiktfm6gr">攻击者利用 Microsoft IIS 漏洞 CVE-2026-142748 投放 NemesIIS Autohunt 蠕虫</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/caf219fk2c6lpius19smeglxd">Deutz AG SerDia 软件供应链攻击波及数百家组织</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/bc11e3lso76fbgqficbg7kj3l">Europol 联合多国打击 Akira 勒索团伙，查获 300 余台服务器及 300 万欧元</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/y3pq1kjp0a2ntp69e0ry5c680">奇安信披露 Operation GOLDPAN：Lazarus 以假编程面试社工窃取加密钱包与 2FA 凭据</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/qcugucgtu09oafflllaanjsqe">英国认定 Russia FSB Centre 16 发动 6 月能源部门网络攻击</a></li></ul>
+<p><strong>研究与披露</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/g1nahyurb8f7hf38ubrlpvhff">Candiru 在野利用 BADFRIEND 零点击漏洞攻击 Android 微信用户</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/b3q0m0nw6ny2ymz30qq5vazpy">Ledger 旧版 Bitcoin App 签名随机数偏置漏洞与格攻击分析</a></li></ul>
+<p><strong>AI 安全</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/wzsans8onamsbqj7gqtlj6ges">ARTEX 自动化攻击平台利用技术债务入侵美国政府服务器</a></li></ul>
+<p><strong>政策法规</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/hwfku0scxgpkh90a93ch05x58">CISA 一次性将 22 个已遭利用漏洞加入 KEV 目录</a></li></ul>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/weekly/2026-W51">https://supertoom.github.io/dailyinfo/weekly/2026-W51</a></p>]]></description>
+      <pubDate>Mon, 21 Dec 2026 02:00:44 GMT</pubDate>
+      <guid isPermaLink="false">weekly-2026-W51</guid>
+      <author>noreply@192.168.2.208 (DailyInfo)</author>
+    </item>
+    <item>
       <title><![CDATA[DailyInfo 周报 · 2026-W50 — Microsoft .NET Framework ASP.NET 漏洞 CVE-2026-142748 已遭在野利用]]></title>
       <link>https://supertoom.github.io/dailyinfo/weekly/2026-W50</link>
       <description><![CDATA[<p>本周最突出的风险是 Microsoft 多项高危漏洞遭在野利用，覆盖 ASP.NET、Exchange Server、IIS、FortiManager 与 FortiAnalyzer，攻击者可借特制请求执行代码或绕过认证。攻击者同时扩大供应链与长期入侵范围，HashiCorp 凭据泄露、GitHub 内部仓库外泄及 PLUME CASTLE 间谍活动受到披露。研究端则聚焦服务模板注入、API 授权缺陷、任意代码执行及 Linux 提权。</p>

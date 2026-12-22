@@ -9,6 +9,23 @@
     <ttl>30</ttl>
     <generator>DailyInfo (https://supertoom.github.io/dailyinfo/agent)</generator>
     <item>
+      <title><![CDATA[DailyInfo 日报 · 2026-12-22 — 伍尔沃斯遭两次攻击致 1400 万客户数据泄露，线上业务停摆至 2027 年]]></title>
+      <link>https://supertoom.github.io/dailyinfo/daily/2026-12-22</link>
+      <description><![CDATA[<p>澳大利亚连锁超市运营商 Woolworths 遭 12 月 4 日和 12 月 8 日两次攻击，约 1400 万名澳大利亚客户的姓名、住址、联系方式和出生日期受影响，信用卡信息未被窃取，数据已在暗网出售的说法尚无法核实。</p>
+<p><strong>漏洞与在野利用</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/fgk8f51jlev0gb2u4i7rpqkw9">Docker Engine 因恶意 DNS 响应触发 insecure-registry 回退漏洞</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/l0343dw1qgjdbt3gyypq00so7">mysql2 在 NO_BACKSLASH_ESCAPES 模式下存在 SQL 注入，3.25.0 已修复</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/l0nqjtaz7g1gen14tnavo22pa">Keycloak 认证绕过漏洞 CVE-2026-127227 被疑用于接管账户</a></li></ul>
+<p><strong>攻击与威胁</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/nzlumaqnrw8buiikogkncw5p6">伍尔沃斯遭两次攻击致 1400 万客户数据泄露，线上业务停摆至 2027 年</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/bid3oz539o6924itqh855rtk5">攻击者通过未合并 PR 在 Gemini CLI 等开源项目构建中执行恶意代码</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/g1hugw2t4t8pxbojtm9mmpjsx">North Korea 关联 TraderTraitor 以假招聘攻击 DevOps 人员并窃取加密资产</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/f25uuvlv8noyu4vf8zckfheem">中国关联攻击者使用 ARTEX AI Agent 攻击近 300 个组织</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/jhkqgtcu7jg7swo1nubk6kr26">Okta 追踪 O-UNC-103 攻击活动：用 ARTEX 框架攻击美国芯片制造商与联邦机构</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/vovgpf2xd1h66umuuy69v9t3a">波兰 Orlen 遭勒索软件攻击，油气运输、交易及东欧加油站支付中断</a></li></ul>
+<p><strong>研究与披露</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/y3wjpky9wvz8oo0xjececxyri">密码敏捷性（一）：后AI密码时代的密码体系演进与架构分析</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/u6uwjeshzb7elppoa861wvozx">GPUScope 利用 GPU 侧信道推断其他浏览器标签页内容</a></li></ul>
+<p><strong>政策法规</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/pvx8z0qk01s22b87of0f5yiit">AT&amp;T两起数据泄露事件以5900万美元和解，涉及7000万条记录及用户通信数据</a></li></ul>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/daily/2026-12-22">https://supertoom.github.io/dailyinfo/daily/2026-12-22</a></p>]]></description>
+      <pubDate>Tue, 22 Dec 2026 00:00:11 GMT</pubDate>
+      <guid isPermaLink="false">daily-2026-12-22</guid>
+      <author>noreply@192.168.2.208 (DailyInfo)</author>
+    </item>
+    <item>
       <title><![CDATA[DailyInfo 日报 · 2026-12-21 — Samba 4.25.4、4.24.11 和 4.23.15 修复多个 AD DC 安全漏洞]]></title>
       <link>https://supertoom.github.io/dailyinfo/daily/2026-12-21</link>
       <description><![CDATA[<p>Samba 发布 4.25.4、4.24.11 和 4.23.15 安全版本，修复 14 个缺陷，其中多项可导致域接管、权限提升、内存泄露或远程代码执行。</p>
@@ -453,21 +470,6 @@
 <p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/daily/2026-11-23">https://supertoom.github.io/dailyinfo/daily/2026-11-23</a></p>]]></description>
       <pubDate>Mon, 23 Nov 2026 00:00:14 GMT</pubDate>
       <guid isPermaLink="false">daily-2026-11-23</guid>
-      <author>noreply@192.168.2.208 (DailyInfo)</author>
-    </item>
-    <item>
-      <title><![CDATA[DailyInfo 日报 · 2026-11-22 — CISA 将 Apache Roller、Cisco Expressway、SAP NetWeaver 和 VMware vCenter 四项漏洞列入 KEV]]></title>
-      <link>https://supertoom.github.io/dailyinfo/daily/2026-11-22</link>
-      <description><![CDATA[<p>CISA 将 Apache Roller、Cisco Expressway、SAP NetWeaver 和 VMware vCenter 的 4 个漏洞列入 KEV，依据是已发现活跃利用证据。</p>
-<p><strong>漏洞与在野利用</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/jbitkvf4i6iewvak8ejgx9cvb">CISA 将 Apache Roller、Cisco Expressway、SAP NetWeaver 和 VMware vCenter 四项漏洞列入 KEV</a></li></ul>
-<p><strong>攻击与威胁</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/lwn1awdsmrazlhsmt4r21vq0w">Microsoft Entra Connect Health 漏洞遭利用，租户数据被未授权访问</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/dbml5ujd9k2y3agezdbxfdnmx">BADBOX 3.0 botnet 回归，每日发起 40 亿次欺诈广告竞价请求</a></li></ul>
-<p><strong>研究与披露</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/dfh23lubzfof7rir61cxf0nq4">NebuSec 演示恶意网页劫持 Meta Muse 并读取私人聊天与记忆</a></li></ul>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/daily/2026-11-22">https://supertoom.github.io/dailyinfo/daily/2026-11-22</a></p>]]></description>
-      <pubDate>Sun, 22 Nov 2026 00:00:44 GMT</pubDate>
-      <guid isPermaLink="false">daily-2026-11-22</guid>
       <author>noreply@192.168.2.208 (DailyInfo)</author>
     </item>
   </channel>
