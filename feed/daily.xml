@@ -9,6 +9,21 @@
     <ttl>30</ttl>
     <generator>DailyInfo (https://supertoom.github.io/dailyinfo/agent)</generator>
     <item>
+      <title><![CDATA[DailyInfo 日报 · 2026-12-23 — Samba svcctl RPC 服务信息泄露漏洞 CVE-2026-125632 已复现]]></title>
+      <link>https://supertoom.github.io/dailyinfo/daily/2026-12-23</link>
+      <description><![CDATA[<p>Samba svcctl RPC 服务堆内存信息泄露漏洞 CVE-2026-125632 已被成功复现。攻击者无需认证或受害者配合，在默认配置下可远程构造恶意请求，单次最多泄露约 8 KiB 服务器堆内存，并可能触发堆内存越界读取。</p>
+<p><strong>漏洞与在野利用</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/ehgbkqeamca5h5ao8xe4bdpsh">Samba svcctl RPC 服务信息泄露漏洞 CVE-2026-125632 已复现</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/zpgze0cwxndlo0gnfp1t9hswa">Cisco Secure Firewall ASA/FTD VPN 堆缓冲区溢出漏洞 CVE-2026-131524 已复现并发现在野利用</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/r67tbu0cmhjegzxlnhp7xcerg">Apple 修复 iPhone 零日漏洞 CVE-2026-145459，疑遭定向攻击利用</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/lfgbzqpnvwxtpg8crzj8hfm38">PingIdentity PingAM 权限提升漏洞 CVE-2026-133146 影响至 8.1.1</a></li></ul>
+<p><strong>攻击与威胁</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/lc4poqeodzv8jyxgbqeka3g03">pymilvus 3.0.6 被植入凭据窃取恶意代码，攻击者借 Trusted Publishing 发布</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/l0uf0a96bsclgey7bg1p7lr8x">Kaspersky 发现 Coruna 与 DarkSword 利用工具窃取 iPhone 加密资产</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/wtgq74nbvfzp6srbid8vcsav1">Microsoft 将 Ivanti 凭据滥用关联至疑似 AI 辅助的 Storm-3429 活动</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/rupnqkzhxmr4x2tr2tps9lt7d">卡信息窃取工具借 WebRTC 绕过日志窃取支付数据</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/hrkwfzy5wp1w66vwkb5twzuds">AI Agent 攻击活动针对 130 多家国防与航天组织</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/r8bcmwyogana4grp3u4sieil3">SugarBabies dating 平台相关云存储泄露 2,183,802 张图片及 23,471 段视频</a></li></ul>
+<p><strong>研究与披露</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/eyxjnxm2qurtn362gw30tdx43">Landlock 路径型 UNIX 域套接字盲区与 .NET 跨沙箱逃逸分析</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/y3a9k9gz7vn8r0alf9kzlkw6g">Django ORM CVE-2026-132092 SQL 注入利用链与复现分析</a></li></ul>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/daily/2026-12-23">https://supertoom.github.io/dailyinfo/daily/2026-12-23</a></p>]]></description>
+      <pubDate>Wed, 23 Dec 2026 00:00:17 GMT</pubDate>
+      <guid isPermaLink="false">daily-2026-12-23</guid>
+      <author>noreply@192.168.2.208 (DailyInfo)</author>
+    </item>
+    <item>
       <title><![CDATA[DailyInfo 日报 · 2026-12-22 — 伍尔沃斯遭两次攻击致 1400 万客户数据泄露，线上业务停摆至 2027 年]]></title>
       <link>https://supertoom.github.io/dailyinfo/daily/2026-12-22</link>
       <description><![CDATA[<p>澳大利亚连锁超市运营商 Woolworths 遭 12 月 4 日和 12 月 8 日两次攻击，约 1400 万名澳大利亚客户的姓名、住址、联系方式和出生日期受影响，信用卡信息未被窃取，数据已在暗网出售的说法尚无法核实。</p>
@@ -453,23 +468,6 @@
 <p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/daily/2026-11-24">https://supertoom.github.io/dailyinfo/daily/2026-11-24</a></p>]]></description>
       <pubDate>Tue, 24 Nov 2026 00:00:30 GMT</pubDate>
       <guid isPermaLink="false">daily-2026-11-24</guid>
-      <author>noreply@192.168.2.208 (DailyInfo)</author>
-    </item>
-    <item>
-      <title><![CDATA[DailyInfo 日报 · 2026-11-23 — Artifex Ghostscript -dSAFER 沙箱绕过漏洞 CVE-2026-125396 已复现]]></title>
-      <link>https://supertoom.github.io/dailyinfo/daily/2026-11-23</link>
-      <description><![CDATA[<p>Artifex Ghostscript &lt; 10.08.0 的 -dSAFER 沙箱绕过漏洞 CVE-2026-125396 已被奇安信 CERT 复现，CVSS 4.0 分数为 8.5。</p>
-<p><strong>漏洞与在野利用</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/cpkja8bnlhxmi5kohgn7eye4s">VMware vCenter 认证绕过漏洞 CVE-2026-123890 已被在野利用</a></li></ul>
-<p><strong>攻击与威胁</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/i27aenxyu7ec3i7ftauologeu">攻击者利用 GL.iNet GoodCloud 漏洞感染路由器与 KVM 设备</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/atovtf3rgx78nodedw7k6h9cz">Cleverbridge 遭黑客入侵，支付卡号与 CVV/CVC 数据被窃</a></li></ul>
-<p><strong>研究与披露</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/s68hl88mb77wpvsqsv9cuf6as">Artifex Ghostscript -dSAFER 沙箱绕过漏洞 CVE-2026-125396 已复现</a></li></ul>
-<p><strong>AI 安全</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/m2rhspo6lynif9g168qaa6ue2">Researchers uncover months of prompt theft across three AI inference providers</a></li></ul>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/daily/2026-11-23">https://supertoom.github.io/dailyinfo/daily/2026-11-23</a></p>]]></description>
-      <pubDate>Mon, 23 Nov 2026 00:00:14 GMT</pubDate>
-      <guid isPermaLink="false">daily-2026-11-23</guid>
       <author>noreply@192.168.2.208 (DailyInfo)</author>
     </item>
   </channel>
