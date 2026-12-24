@@ -9,6 +9,23 @@
     <ttl>30</ttl>
     <generator>DailyInfo (https://supertoom.github.io/dailyinfo/agent)</generator>
     <item>
+      <title><![CDATA[DailyInfo 日报 · 2026-12-24 — ServiceNow AI Platform 零日漏洞 CVE-2026-138442 已被利用]]></title>
+      <link>https://supertoom.github.io/dailyinfo/daily/2026-12-24</link>
+      <description><![CDATA[<p>ServiceNow AI Platform 的沙箱逃逸漏洞 CVE-2026-138442 已被攻击者利用，未认证攻击者可绕过脚本沙箱限制并在未打补丁实例上执行任意代码。ServiceNow 已修复托管实例并向合作伙伴及自行托管客户提供更新，检测到利用规模有限，敦促客户尽快修补或升级。CISA 已将该漏洞加入 KEV，要求联邦机构在星期五前完成安全处置，并建议所有组织优先修复。</p>
+<p><strong>漏洞与在野利用</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/e6s29fwn6tz9ikbv7gmdl8oxv">ServiceNow AI Platform 零日漏洞 CVE-2026-138442 已被利用</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/qys3wy0k6hwfik7g5783hvioh">CISA 将 ServiceNow AI Platform 与 Apple iOS 和 iPadOS 漏洞列入 KEV</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/ctjfwysi8veobmjse682dxubg">Samba svcctl RPC 服务未授权堆内存泄露漏洞 CVE-2026-125632 影响 4.25.4 以下多个版本</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/cgx2yxwwjrmjqtio1ee4i7y60">Webmin 未授权认证绕过漏洞 CVE-2026-156569 已复现，CVSS 3.1 9.8</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/qni27rqe5olmp1rdacbu304o7">OpenAM Groovy 脚本沙箱逃逸可导致已认证 RCE</a></li></ul>
+<p><strong>攻击与威胁</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/z5f67hm5i2ub89v28d3d2nyfw">Nu HTML Checker 漏洞 GHSA-h42g-x9f9-rgvr 被用于攻破 W3C，CVSS 9.8</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/dnq0kp8uy1hov36a6u722vsiv">攻击者借 Vite 批量扫描 583 个目标并泄露 1,129 条凭据</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/b59zaudaqwu2ge819j150bftz">印度马哈拉施特拉邦银行疑遭数据库非法访问，9.25亿卢比客户资金被转走</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/fqx63oyy9wqavr2dg64l3jost">香港13家券商客户账户遭未授权交易，证监会要求12月24日前修复微软IIS漏洞</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/zhnwl4he5wry7lm9nlzs56x3n">至少 19 家新闻网站遭 CDN 注入投放 Coruna 与 DarkSword 攻击链</a></li></ul>
+<p><strong>研究与披露</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/cgf0hwso6g5gflbkpfbogtn1f">DNSSEC跨RFC形式化分析发现通配符缓存投毒等3项新缺陷</a></li></ul>
+<p><strong>蓝队与运营</strong></p>
+<ul><li><a href="https://supertoom.github.io/dailyinfo/items/xkkekp1qvpa4qo3oein0zr3z2">NemesIIS（CVE-2026-142748）在 Microsoft IIS 上被蠕虫利用，Snyk API &amp; Web 已加入外部检测</a></li></ul>
+<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/daily/2026-12-24">https://supertoom.github.io/dailyinfo/daily/2026-12-24</a></p>]]></description>
+      <pubDate>Thu, 24 Dec 2026 00:00:34 GMT</pubDate>
+      <guid isPermaLink="false">daily-2026-12-24</guid>
+      <author>noreply@192.168.2.208 (DailyInfo)</author>
+    </item>
+    <item>
       <title><![CDATA[DailyInfo 日报 · 2026-12-23 — Samba svcctl RPC 服务信息泄露漏洞 CVE-2026-125632 已复现]]></title>
       <link>https://supertoom.github.io/dailyinfo/daily/2026-12-23</link>
       <description><![CDATA[<p>Samba svcctl RPC 服务堆内存信息泄露漏洞 CVE-2026-125632 已被成功复现。攻击者无需认证或受害者配合，在默认配置下可远程构造恶意请求，单次最多泄露约 8 KiB 服务器堆内存，并可能触发堆内存越界读取。</p>
@@ -451,23 +468,6 @@
 <p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/daily/2026-11-25">https://supertoom.github.io/dailyinfo/daily/2026-11-25</a></p>]]></description>
       <pubDate>Wed, 25 Nov 2026 00:00:31 GMT</pubDate>
       <guid isPermaLink="false">daily-2026-11-25</guid>
-      <author>noreply@192.168.2.208 (DailyInfo)</author>
-    </item>
-    <item>
-      <title><![CDATA[DailyInfo 日报 · 2026-11-24 — GT13 攻击活动入侵 Check Point Security Management Servers，至少影响 22 家组织]]></title>
-      <link>https://supertoom.github.io/dailyinfo/daily/2026-11-24</link>
-      <description><![CDATA[<p>GreyNoise 发现 GT13 针对 Check Point Security Management Servers 的入侵活动，确认攻击发生于 2026 年 10 月 17 日至 11 月 2 日，至少影响全球 22 家组织，涉及 24 台受控服务器。</p>
-<p><strong>漏洞与在野利用</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/xq8xakipwwrrbp544jsizje8i">Azure API Management Classic 漏洞被用于窃取挪威能源公司密钥</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/k2zsycnny1ugsek91lkczs5fq">N-able 修复 Mail Assure 与 SpamExperts SSRF 漏洞 CVE-2026-134624</a></li></ul>
-<p><strong>攻击与威胁</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/iem1v1rdf735rh87a15ydka7e">GT13 攻击活动入侵 Check Point Security Management Servers，至少影响 22 家组织</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/zzi7f7xofm7gytvcqddw0dvqq">KEPCO 确认数据泄露，超过 150 万人信息被访问</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/msk8129yc8fadoi6jreqf6gt2">Google Ads 投放虚假 Codex 与 Claude Code 下载页面攻击 Mac 用户</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/lyf96vda5zff8pbjkukxgohx6">Bulgaria 发现持续五年的政府网络间谍活动，130 GB 文件被窃取</a></li><li><a href="https://supertoom.github.io/dailyinfo/items/q18h9n20h190vesq5m40qb6vd">GlobeTopper 遭黑客入侵，攻击者盗用 $70,000 礼品卡并造成约 $2.5 million 收入损失</a></li></ul>
-<p><strong>研究与披露</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/ysh9eoiejcit2sca72qq4z9j7">VirtualBox 进程加固绕过 CVE-2026-87268 与 .NET 代码完整性分析</a></li></ul>
-<p><strong>AI 安全</strong></p>
-<ul><li><a href="https://supertoom.github.io/dailyinfo/items/c8wjp58mjtg86cgal7wl3xraq">CERT-In 警告 AI 辅助攻击导致印度银行与金融科技机构发生未授权付款</a></li></ul>
-<p>via DailyInfo · <a href="https://supertoom.github.io/dailyinfo/daily/2026-11-24">https://supertoom.github.io/dailyinfo/daily/2026-11-24</a></p>]]></description>
-      <pubDate>Tue, 24 Nov 2026 00:00:30 GMT</pubDate>
-      <guid isPermaLink="false">daily-2026-11-24</guid>
       <author>noreply@192.168.2.208 (DailyInfo)</author>
     </item>
   </channel>
